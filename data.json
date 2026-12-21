@@ -13,6 +13,30 @@
 "maxHoras": 48.0,
 "items": [
 {
+"id": "XcO1mRjyrrg",
+"t": "DW Noticias 20 diciembre: Cuba promete \"el infierno en la tierra\" si es invadida",
+"s": 894,
+"p": 1797812231
+},
+{
+"id": "XMb5w07wLbk",
+"t": "Violentas protestas ponen a prueba al nuevo gobierno en Israel",
+"s": 122,
+"p": 1797809132
+},
+{
+"id": "B84jX0NBJhM",
+"t": "Sospechas sobre la inteligencia rusa marcan la investigación de la explosión industrial en Serbia",
+"s": 124,
+"p": 1797809117
+},
+{
+"id": "dTWGL2iw3oE",
+"t": "Por qué los ‘Patriot’ se están acabando y por qué es tan difícil reponerlos",
+"s": 932,
+"p": 1797797685
+},
+{
 "id": "iv1_ZwCcFJw",
 "t": "Las noticias del domingo 20 de diciembre en 10 minutos | RTVE Noticias",
 "s": 610,
@@ -56,7 +80,7 @@
 },
 {
 "id": "idUZU40JBJk",
-"t": "Javier Bardem da \"una nota de esperanza\" a España como país",
+"t": "Javier Bardem defiende la cultura ante el cambio de Gobierno",
 "s": 253,
 "p": 1797779852
 },
@@ -68,7 +92,7 @@
 },
 {
 "id": "1MMGzPrTOL0",
-"t": "El fuerte VIENTO deja una herida y obliga a cancelar el espectáculo de la SAGRADA FAMILIA",
+"t": "La SAGRADA FAMILIA se queda sin su espectáculo de luces por el TEMPORAL",
 "s": 39,
 "p": 1797769988
 },
@@ -80,9 +104,9 @@
 },
 {
 "id": "6BmMtq3DSTI",
-"t": "El presidente de Cuba responde a Trump: \"EE UU no tiene fundamento militar para una invasión\"",
+"t": "CUBA | Díaz-Canel Responde a Trump: \"No tienen fundamento para militar para una invasión\"",
 "s": 35,
-"p": 1797765714
+"p": 1797765923
 },
 {
 "id": "7MaRLE45kGk",
@@ -92,7 +116,7 @@
 },
 {
 "id": "vImZvoFlhJc",
-"t": "NETANYAHU lleva su oposición a las calles: enfrentamientos en Tel Aviv",
+"t": "NETANYAHU moviliza a miles de personas contra el nuevo GOBIERNO de ISRAEL",
 "s": 68,
 "p": 1797763564
 },
@@ -106,19 +130,19 @@
 "id": "w9yNmNVimGU",
 "t": "JD Vance reta a un abucheador a \"plantar su culo\" en el escenario y \"hablar por sí mismo\"",
 "s": 104,
-"p": 1797762114
+"p": 1797762323
 },
 {
 "id": "kpd_Lpz6nL8",
 "t": "David, desahuciado el mismo día que Maricarmen, sigue en lucha",
 "s": 309,
-"p": 1797758514
+"p": 1797758723
 },
 {
 "id": "9imTDjJH1wc",
 "t": "ENTREVISTA | Manuela Bergerot (Más Madrid): \"La única propuesta de Ayuso es reventar la convivencia\"",
 "s": 1482,
-"p": 1797758514
+"p": 1797758723
 },
 {
 "id": "wjHTveWS6r0",
@@ -131,6 +155,96 @@
 "t": "Organizaciones de madres buscadoras en México buscan a más de 100 mil desaparecidos",
 "s": 224,
 "p": 1797728357
+},
+{
+"id": "NsRQOciUHVs",
+"t": "Los restos de dos víctimas de la Guerra Civil exhumadas de Cuelgamuros vuelven con sus familias",
+"s": 82,
+"p": 1797726323
+},
+{
+"id": "KUnuZE2FjZo",
+"t": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si “respeta a Catalunya”",
+"s": 82,
+"p": 1797726323
+},
+{
+"id": "f88xktL8P3Y",
+"t": "Una seguidora de Lula da Silva le recrimina en tono burlesco la falta de dentistas en Brasil",
+"s": 70,
+"p": 1797726323
+},
+{
+"id": "3jDDT5S7LyI",
+"t": "Rajoy y Feijóo bromean en el vídeo navideño del PP gallego sobre un robo ficticio del botafumerio",
+"s": 201,
+"p": 1797726323
+},
+{
+"id": "jzSQ4_mIwMA",
+"t": "Puigdemont rompe a llorar en su regreso a Girona tras nueve años huido de España",
+"s": 81,
+"p": 1797726323
+},
+{
+"id": "Ilb1nuvsou0",
+"t": "CUBA | Trump insiste en sus amenazas a la isla y asegura ocurrirá algo \"muy dramático\"",
+"s": 99,
+"p": 1797726323
+},
+{
+"id": "Z-TxgosrOvU",
+"t": "Exploradores españoles llegan a la estatua de Lenin en la Antártida: “Esto es otro planeta”",
+"s": 71,
+"p": 1797726323
+},
+{
+"id": "Y9cUpmXxrrA",
+"t": "¿Son seguros los cascos con agujeros? | CAMPOBASE",
+"s": 126,
+"p": 1797726323
+},
+{
+"id": "mhIL4nqCcMA",
+"t": "Qué cambia y qué seguirá igual con el nuevo Gobierno de Eisenkot en Israel",
+"s": 752,
+"p": 1797726311
+},
+{
+"id": "Xdn6ZQQzyoY",
+"t": "Por qué las baterías de hierro-aire podrían ser el futuro del almacenamiento energético",
+"s": 776,
+"p": 1797726311
+},
+{
+"id": "xIK86nh03uA",
+"t": "El Gobierno de Bukele sepultó presos en fosas comunes, según la agencia AFP",
+"s": 1562,
+"p": 1797726311
+},
+{
+"id": "WMCRQmtcCC0",
+"t": "Las guardianas de semillas que protegen la alimentación del mañana",
+"s": 621,
+"p": 1797726311
+},
+{
+"id": "X2m6VbVZBWM",
+"t": "DW Noticias 18 diciembre: Alemania aprueba examinar la ilegalización de la ultraderechista AfD",
+"s": 1625,
+"p": 1797726311
+},
+{
+"id": "_vZBFodIqvY",
+"t": "Perú busca sobrevivientes entre toneladas de lodo y rocas en Huancavelica",
+"s": 145,
+"p": 1797726311
+},
+{
+"id": "m8trAemeUf4",
+"t": "Rusia afronta nuevas denuncias de reclutamiento forzoso",
+"s": 251,
+"p": 1797726311
 },
 {
 "id": "-KWjITBxYbM",
@@ -149,150 +263,6 @@
 "t": "29 policías heridos y decenas de manifestantes detenidos deja marcha pro Netanyahu en Israel",
 "s": 170,
 "p": 1797724477
-},
-{
-"id": "mhIL4nqCcMA",
-"t": "Qué cambia y qué seguirá igual con el nuevo Gobierno de Eisenkot en Israel",
-"s": 752,
-"p": 1797714634
-},
-{
-"id": "NsRQOciUHVs",
-"t": "Las familias reciben en Bilbao restos de dos víctimas de la Guerra Civil exhumadas de Cuelgamuros",
-"s": 82,
-"p": 1797708114
-},
-{
-"id": "KUnuZE2FjZo",
-"t": "Illa se muestra dispuesto a colaborar con el futuro Gobierno de Feijóo si “respeta a Catalunya”",
-"s": 82,
-"p": 1797708114
-},
-{
-"id": "f88xktL8P3Y",
-"t": "Una seguidora de Lula da Silva le recrimina en tono burlesco la falta de dentistas en Brasil",
-"s": 70,
-"p": 1797708114
-},
-{
-"id": "3jDDT5S7LyI",
-"t": "Rajoy y Feijóo bromean en el vídeo navideño del PP gallego sobre un robo ficticio del botafumerio",
-"s": 201,
-"p": 1797708114
-},
-{
-"id": "jzSQ4_mIwMA",
-"t": "Puigdemont se emociona al hablar en el Ayuntamiento de Girona en su regreso a la ciudad",
-"s": 81,
-"p": 1797708114
-},
-{
-"id": "Ilb1nuvsou0",
-"t": "Trump insiste en sus amenazas a Cuba y asegura que algo “muy dramático” ocurrirá antes de dos años",
-"s": 99,
-"p": 1797708114
-},
-{
-"id": "Z-TxgosrOvU",
-"t": "Exploradores españoles llegan hasta la estatua de Lenin en el punto más remoto de la Antártida",
-"s": 71,
-"p": 1797708114
-},
-{
-"id": "Y9cUpmXxrrA",
-"t": "¿Son seguros los cascos con agujeros? | CAMPOBASE",
-"s": 126,
-"p": 1797708114
-},
-{
-"id": "Eb2KhYmDnRg",
-"t": "Así ha sido la llegada de Puigdemont al Ayuntamiento de Girona 9 años después",
-"s": 218,
-"p": 1797708114
-},
-{
-"id": "3L7fnuw1rio",
-"t": "Una nueva marea verde inunda Madrid en apoyo a los profesores en huelga",
-"s": 61,
-"p": 1797708114
-},
-{
-"id": "gsNVfB-RPOA",
-"t": "Mundial 2030: por qué una final en Marruecos desataría un conflicto diplomático con España",
-"s": 512,
-"p": 1797708109
-},
-{
-"id": "xIK86nh03uA",
-"t": "El Gobierno de Bukele sepultó presos en fosas comunes, según la agencia AFP",
-"s": 1562,
-"p": 1797708097
-},
-{
-"id": "WMCRQmtcCC0",
-"t": "Las guardianas de semillas que protegen la alimentación del mañana",
-"s": 621,
-"p": 1797708097
-},
-{
-"id": "X2m6VbVZBWM",
-"t": "DW Noticias 18 diciembre: Alemania aprueba examinar la ilegalización de la ultraderechista AfD",
-"s": 1625,
-"p": 1797708097
-},
-{
-"id": "_vZBFodIqvY",
-"t": "Perú busca sobrevivientes entre toneladas de lodo y rocas en Huancavelica",
-"s": 145,
-"p": 1797708097
-},
-{
-"id": "m8trAemeUf4",
-"t": "Rusia afronta nuevas denuncias de reclutamiento forzoso",
-"s": 251,
-"p": 1797708097
-},
-{
-"id": "V4iNGP1-vPk",
-"t": "Colombia busca revitalizar sus exportaciones de esmeraldas con el acuerdo con EE. UU.",
-"s": 320,
-"p": 1797708097
-},
-{
-"id": "n6ZbwPWbySY",
-"t": "Trump vuelve a amenazar a Cuba mientras colapsa la economía de la isla",
-"s": 334,
-"p": 1797708097
-},
-{
-"id": "l5jFCJgEjFM",
-"t": "Rusia reporta nuevo ataque de Ucrania contra el estratégico puente de Crimea",
-"s": 123,
-"p": 1797708097
-},
-{
-"id": "706zE7RNJnU",
-"t": "A 25 años del estallido en Argentina, las fábricas vuelven a cerrar",
-"s": 161,
-"p": 1797708097
-},
-{
-"id": "qMaAUnsPF-k",
-"t": "Donald Trump sufre una derrota sin precedentes en el Congreso por el caso Epstein",
-"s": 1561,
-"p": 1797708097
-},
-{
-"id": "4ouniztqSn0",
-"t": "EE. UU. aprueba una ley que prohíbe importar y vender vehículos hechos o diseñados en China",
-"s": 1562,
-"p": 1797708097
-},
-{
-"id": "Xdn6ZQQzyoY",
-"t": "Por qué las baterías de hierro-aire podrían ser el futuro del almacenamiento energético",
-"s": 776,
-"p": 1797707061
 },
 {
 "id": "a-j1bGXkn7s",
@@ -323,12 +293,6 @@
 "t": "La lupa se fija en la extrema derecha I Enfoque Enric Juliana",
 "s": 606,
 "p": 1797656431
-},
-{
-"id": "9MhJVgzYLFQ",
-"t": "¿Cómo funciona el reloj de la Puerta del Sol? Su relojero revela cómo evitan fallos en Nochevieja",
-"s": 460,
-"p": 1797624014
 }
 ]
 },
@@ -345,13 +309,13 @@
 "items": [
 {
 "id": "9dLZ1L-E5c0",
-"t": "El Shepherd's Pie definitivo",
+"t": "The Ultimate Shepherd's Pie",
 "s": 482,
 "p": 1797521424
 },
 {
 "id": "Gt91LKg7V9Q",
-"t": "How an NYC Gas Station Became a Viral Soul Food Spot | Behind the Hype | Bon Appétit",
+"t": "The NYC Gas Station Making Viral Soul Food | Behind the Hype | Bon Appétit",
 "s": 1316,
 "p": 1797526811
 },
@@ -381,7 +345,7 @@
 },
 {
 "id": "JuNzQK9fLXo",
-"t": "76-Year-Old Nonna Pina Fries a Christmas Feast Like No Other",
+"t": "Discover Piemonte's Christmas Tradition: Fritto Misto",
 "s": 782,
 "p": 1797618601
 },
@@ -399,7 +363,7 @@
 },
 {
 "id": "XyaL3WZiZYw",
-"t": "A Dark Mid-Winter Day | Homemade Remedies, Candle Making & Comfort Food Recipes",
+"t": "An Old-Fashioned Winter | Homemade Gifts, Making Candles & Festive Recipes",
 "s": 1676,
 "p": 1797274824
 },
@@ -470,7 +434,7 @@
 },
 {
 "id": "m_z85nRDSHE",
-"t": "Et si on changeait de la bûche ? Un dessert de Noël léger comme un nuage !",
+"t": "Cette tarte au fromage blanc est un nuage ! Mes astuces pour la réussir",
 "s": 480,
 "p": 1797589803
 },
@@ -481,7 +445,7 @@
 },
 {
 "id": "ffGusdWonZY",
-"t": "El mejor ramen cremoso en 15 minutos",
+"t": "The Best Creamy Ramen in 15 Minutes",
 "s": 477,
 "p": 1796830231
 },
@@ -517,7 +481,7 @@
 },
 {
 "id": "vxQ23L74Hvk",
-"t": "The Sardinian Sauce You Can Eat with Pasta or as a Dessert",
+"t": "The Sardinian Dish You Won't Find in Restaurants",
 "s": 626,
 "p": 1797013827
 },
@@ -606,7 +570,7 @@
 },
 {
 "id": "rxCqS0tYyRM",
-"t": "BÛCHE DE NOËL façon MONT-BLANC : crème de marrons, vanille et meringue !",
+"t": "La plus gourmande des bûches de Noël aux marrons façon Mont-Blanc",
 "s": 570,
 "p": 1796985030
 },
@@ -617,7 +581,7 @@
 },
 {
 "id": "8vpN5ILAK0Q",
-"t": "Rice Krispies Treats, pero mejores FINAL",
+"t": "Rice Krispie Treats But Better",
 "s": 501,
 "p": 1795624212
 },
@@ -791,7 +755,7 @@
 "id": "XbMUqwCfFAU",
 "t": "84-years-old Filomena makes obscure pasta from Sardinia",
 "s": 487,
-"p": 1795980109
+"p": 1795998315
 },
 {
 "id": "6fbgHgTajUQ",
@@ -888,7 +852,7 @@
 },
 {
 "id": "uuMrKIavYKk",
-"t": "El Tonkatsu más crujiente en casa",
+"t": "The Crispiest Tonkatsu At Home",
 "s": 778,
 "p": 1794411016
 },
@@ -925,8 +889,7 @@
 {
 "id": "FFeoWmLEpNw",
 "t": "Four Italian Grandmothers make Homemade Cannelloni",
-"s": 526,
-"p": 1795375309
+"s": 526
 },
 {
 "id": "0PhM9wry8zc",
@@ -1023,7 +986,7 @@
 },
 {
 "id": "-H3pjmp_aDg",
-"t": "El sándwich de queso a la plancha definitivo",
+"t": "The Grilled Cheese To End All Grilled Cheeses",
 "s": 678,
 "p": 1793806224
 },
@@ -1031,7 +994,7 @@
 "id": "dxgIiH2O-tk",
 "t": "Fallow Chefs Work a Shift at One of NYC’s Busiest Diners | Help Wanted | Bon Appétit",
 "s": 1081,
-"p": 1796584901
+"p": 1796603108
 },
 {
 "id": "J4OYpIzVU4U",
@@ -1156,7 +1119,7 @@
 },
 {
 "id": "kd6lUmbj5ig",
-"t": "Sopa de cebolla francesa que todos tienen que preparar",
+"t": "French Onion Soup Everyone Needs To Make",
 "s": 498,
 "p": 1793197820
 },
@@ -1164,7 +1127,7 @@
 "id": "g4ooow5vpYM",
 "t": "The Best Pancakes in NYC Use a Secret Ingredient | Made to Order | Bon Appétit",
 "s": 507,
-"p": 1796584901
+"p": 1796603108
 },
 {
 "id": "aYhWW75X52g",
@@ -1188,7 +1151,7 @@
 "id": "wX5KY-9KdcM",
 "t": "Cómo la nueva panadería de moda en Chicago prepara su croissant de hot dog — Los expertos",
 "s": 991,
-"p": 1795375308
+"p": 1795393514
 },
 {
 "id": "BjYC71NSipw",
@@ -1239,7 +1202,7 @@
 "id": "6FvCZqXEO_8",
 "t": "Tiramisú, pero en versión mini galleta | Samantha Seneviratne | Semana de las Galletas | NYT Cooking",
 "s": 594,
-"p": 1796584925
+"p": 1796603135
 },
 {
 "id": "ke73XxAGkFU",
@@ -1289,7 +1252,7 @@
 },
 {
 "id": "7YmQDbJOelY",
-"t": "Los mejores biscuits hojaldrados de todos los tiempos",
+"t": "The Best Flaky Biscuits Ever",
 "s": 605,
 "p": 1792679415
 },
@@ -1297,7 +1260,7 @@
 "id": "wcyyhN_KIkU",
 "t": "Testing Every Secret Ingredient You Can Add to Scrambled Eggs | Bon Appétit",
 "s": 1068,
-"p": 1795980101
+"p": 1795998308
 },
 {
 "id": "wIsea8L3L9Y",
@@ -1370,7 +1333,7 @@
 "id": "qqBWZdZFAjI",
 "t": "La galleta para el antojo de medianoche de Samin Nosrat | Semana de las galletas | NYT Cooking",
 "s": 462,
-"p": 1796584925
+"p": 1796603135
 },
 {
 "id": "Z_eHCojri3w",
@@ -1420,7 +1383,7 @@
 },
 {
 "id": "mjJQetAQwW4",
-"t": "La lasaña más quesosa de todas",
+"t": "The Cheesiest Lasagna Ever",
 "s": 576,
 "p": 1791988230
 },
@@ -1428,13 +1391,13 @@
 "id": "--XDvCsncuo",
 "t": "Pro Chefs Blind Taste Test Every Chicken Pot Pie | The Taste Panel | Bon Appétit",
 "s": 1614,
-"p": 1795980101
+"p": 1795998308
 },
 {
 "id": "uGu7KpoGZzI",
 "t": "Miso Brown Butter Belongs in Mashed Sweet Potato | Warm & Koji Thanksgiving",
 "s": 724,
-"p": 1795375302
+"p": 1795393509
 },
 {
 "id": "qBPq3VQLIwM",
@@ -1500,7 +1463,7 @@
 "id": "lFeZ3eZfgqc",
 "t": "Polvorones de pistacho que se deshacen en la boca | Vaughn Vreeland | Semana de las galletas | NY...",
 "s": 444,
-"p": 1796584925
+"p": 1796603135
 },
 {
 "id": "K5mIIDkg_6E",
@@ -1550,7 +1513,7 @@
 },
 {
 "id": "ILArlisjE3k",
-"t": "El Egg McMuffin de McDonald's, pero mejor",
+"t": "The McDonald's Egg McMuffin But Better",
 "s": 741,
 "p": 1791383424
 },
@@ -1563,7 +1526,7 @@
 "id": "rImHFJmeABI",
 "t": "Tarte Tatin de manzana con caramelo de miso | Acción de Gracias cálido y koji",
 "s": 989,
-"p": 1795375302
+"p": 1795393509
 },
 {
 "id": "9TCdCqA-Ye8",
@@ -1629,7 +1592,7 @@
 "id": "435Z0QFi554",
 "t": "‘It Is Incredibly Hard to Make a Sandwich’ | Sandwich City | NYT Cooking",
 "s": 827,
-"p": 1795980125
+"p": 1795998335
 },
 {
 "id": "8DfItei4cq0",
@@ -1678,7 +1641,7 @@
 },
 {
 "id": "TR6wp5pB1CQ",
-"t": "Tiramisú en 10 minutos",
+"t": "10 Minute Tiramisu",
 "s": 569,
 "p": 1790778616
 },
@@ -1756,7 +1719,7 @@
 "id": "jFziB2c-334",
 "t": "Amy Poehler and Geraldine Viswanathan: The Pizza Interview | NYT Cooking",
 "s": 1266,
-"p": 1795980125
+"p": 1795998335
 },
 {
 "id": "yvz8z83aQBs",
@@ -1805,7 +1768,7 @@
 },
 {
 "id": "CPM_pP9V5GU",
-"t": "Wontons picantes con chile y ajo hechos en casa",
+"t": "Spicy Chili Garlic Wontons At Home",
 "s": 649,
 "p": 1790173821
 },
@@ -1931,7 +1894,7 @@
 },
 {
 "id": "iFZwO4MqyiY",
-"t": "El mejor chopped cheese hecho en casa",
+"t": "The Best Chopped Cheese At Home",
 "s": 1114,
 "p": 1789569010
 },
@@ -1998,7 +1961,7 @@
 "id": "jYw-iWjMAkA",
 "t": "Patitas de Puerco en Vinagre | Una Receta Bien Sabrosa De Mi Rancho",
 "s": 283,
-"p": 1795375321
+"p": 1795393529
 },
 {
 "id": "IJHvWRqENtU",
@@ -2057,7 +2020,7 @@
 },
 {
 "id": "Xo-DWTwumI8",
-"t": "Salsas de comida rápida pero mejor",
+"t": "Fast Food Sauces But Better",
 "s": 1685,
 "p": 1788964211
 },
@@ -2178,7 +2141,7 @@
 },
 {
 "id": "njNUwh3Yu2A",
-"t": "Los mejores brownies chiclosos que probarás en tu vida",
+"t": "The Best Chewy Brownies You'll Ever Eat",
 "s": 317
 },
 {
@@ -2297,7 +2260,7 @@
 },
 {
 "id": "f0e9cuhGiPg",
-"t": "El burrito de desayuno perfecto",
+"t": "The Perfect Breakfast Burrito",
 "s": 849
 },
 {
@@ -2339,7 +2302,7 @@
 "id": "8OedVOdO-W8",
 "t": "Ideas para una NAVIDAD VEGETARIANA Jamie Oliver",
 "s": 3446,
-"p": 1795980114
+"p": 1795998322
 },
 {
 "id": "XTgqATMAVUw",
@@ -2413,7 +2376,7 @@
 },
 {
 "id": "doEnG5E8Hh4",
-"t": "Los mejores sándwiches cubanos en casa (Cubanos)",
+"t": "The Ultimate Cuban Sandwiches At Home (Cubanos)",
 "s": 970
 },
 {
@@ -2455,7 +2418,7 @@
 "id": "nqu4h13LJs4",
 "t": "La mejor receta de pavo de la historia | Jamie Oliver",
 "s": 572,
-"p": 1795375314
+"p": 1795393522
 },
 {
 "id": "ulDDbH5OhJo",
@@ -2529,7 +2492,7 @@
 },
 {
 "id": "fWQzaXMOBU8",
-"t": "El mejor pollo a la parmesana de la historia",
+"t": "The Best Chicken Parmesan Ever",
 "s": 1013
 },
 {
@@ -2644,7 +2607,7 @@
 },
 {
 "id": "PVr4J6Rsnx8",
-"t": "Las mejores alitas de pollo en casa (3 niveles)",
+"t": "The Best Chicken Wings At Home (3 Levels)",
 "s": 828
 },
 {
@@ -2759,7 +2722,7 @@
 },
 {
 "id": "TnIO6qYh3sY",
-"t": "El cheesecake más cremoso en casa (súper fácil)",
+"t": "The Creamiest Cheesecake At Home (Super Easy)",
 "s": 598
 },
 {
@@ -2874,7 +2837,7 @@
 },
 {
 "id": "p2ynn-fvbyw",
-"t": "Pollo a la naranja perfecto en casa (estilo comida para llevar)",
+"t": "Perfect Orange Chicken At Home (Takeout Style)",
 "s": 770
 },
 {
@@ -2989,7 +2952,7 @@
 },
 {
 "id": "m5T1a6_Q4G8",
-"t": "Utensilios de cocina que todos necesitan",
+"t": "Cooking Tools Everyone Needs",
 "s": 1204
 },
 {
@@ -3104,7 +3067,7 @@
 },
 {
 "id": "7SixjIlfnIw",
-"t": "Sándwiches de tienda de conveniencia japonesa en casa",
+"t": "Japanese Convenience Store Sandwiches At Home",
 "s": 689
 },
 {
@@ -3219,7 +3182,7 @@
 },
 {
 "id": "mKu7Qg8wFKQ",
-"t": "El mejor pollo frito picante hecho en casa (estilo Nashville)",
+"t": "The Best Spicy Fried Chicken At Home (Nashville Hot)",
 "s": 581
 },
 {
@@ -3334,7 +3297,7 @@
 },
 {
 "id": "i9X04odxzsM",
-"t": "Los tacos de QuesaBirria más jugosos hechos en casa (auténticos)",
+"t": "The Juiciest QuesaBirria Tacos At Home (Authentic)",
 "s": 728
 },
 {
@@ -3449,7 +3412,7 @@
 },
 {
 "id": "rAg-4JyZ0vc",
-"t": "El mejor sándwich French dip de la historia",
+"t": "The Best French Dip Sandwich Ever",
 "s": 880
 },
 {
@@ -3564,7 +3527,7 @@
 },
 {
 "id": "7TIrZDzLnAQ",
-"t": "3 recetas de pasta para gente floja (15 minutos)",
+"t": "3 Lazy Pasta Recipes (15 mins)",
 "s": 991
 },
 {
@@ -3679,7 +3642,7 @@
 },
 {
 "id": "79vyiI89gpc",
-"t": "Cómo cocinar con hierro fundido",
+"t": "How To Cook With Cast Iron",
 "s": 741
 },
 {
@@ -3794,7 +3757,7 @@
 },
 {
 "id": "eBSG7OqYegc",
-"t": "El sándwich de bistec perfecto para preparar en casa.",
+"t": "The Perfect Steak Sandwich At Home",
 "s": 678
 },
 {
@@ -3909,7 +3872,7 @@
 },
 {
 "id": "0K_PLf6SMYk",
-"t": "Pollo y arroz estilo Halal Guys, pero mejor",
+"t": "Halal Guys Chicken And Rice But Better",
 "s": 829
 },
 {
@@ -4024,7 +3987,7 @@
 },
 {
 "id": "3XALaSzkUro",
-"t": "Habilidades con el cuchillo que todos deberían conocer",
+"t": "Knife Skills Everyone Should Know",
 "s": 1258
 },
 {
@@ -4139,7 +4102,7 @@
 },
 {
 "id": "lQYvvh-ANKQ",
-"t": "El plato definitivo de tiras de pollo en casa.",
+"t": "The Ultimate Chicken Tender Plate At Home",
 "s": 869
 },
 {
@@ -4254,7 +4217,7 @@
 },
 {
 "id": "GvxeLBWBYZc",
-"t": "Las mejores patatas fritas caseras",
+"t": "The Best Homemade Tater Tots",
 "s": 736
 },
 {
@@ -4369,7 +4332,7 @@
 },
 {
 "id": "DGb5Vn0PkcQ",
-"t": "Fideos hechos a mano que todos deberían preparar",
+"t": "Hand Ripped Noodles That Everyone Should Make",
 "s": 1166
 },
 {
@@ -4484,7 +4447,7 @@
 },
 {
 "id": "FSFTqzmuzy8",
-"t": "Las salsas que todo el mundo debe conocer",
+"t": "The Sauces Everyone Needs to Know",
 "s": 1558
 },
 {
@@ -4599,7 +4562,7 @@
 },
 {
 "id": "WGVaDl1RRkc",
-"t": "Sándwiches De Comida Callejera Mexicana En Casa (Torta De Milanesa)",
+"t": "Mexican Street Food Sandwiches At Home (Torta De Milanesa)",
 "s": 923
 },
 {
@@ -4714,7 +4677,7 @@
 },
 {
 "id": "N3QgxolJbNE",
-"t": "Los mejores rollos de canela caseros",
+"t": "The Best Cinnamon Buns At Home",
 "s": 875
 },
 {
@@ -4944,7 +4907,7 @@
 },
 {
 "id": "KJ5CW1Hsums",
-"t": "Desayuno chino auténtico en casa (Jianbing)",
+"t": "Authentic Chinese Breakfast At Home (Jianbing)",
 "s": 907
 },
 {
@@ -5059,7 +5022,7 @@
 },
 {
 "id": "-2RjqDwbrZQ",
-"t": "El plato vietnamita más subestimado (Bun Cha Hanoi)",
+"t": "The Most Underrated Vietnamese Dish (Bun Cha Hanoi)",
 "s": 823
 },
 {
@@ -5404,7 +5367,7 @@
 },
 {
 "id": "oniAMAulMgU",
-"t": "La mejor pasta Alfredo baja en calorías de la historia",
+"t": "The Best Low Calorie Alfredo Pasta Ever",
 "s": 524
 },
 {
@@ -5519,7 +5482,7 @@
 },
 {
 "id": "5BzvDJ9I4jg",
-"t": "El Beef Wellington más fácil",
+"t": "The Easiest Beef Wellington",
 "s": 843
 },
 {
@@ -5634,7 +5597,7 @@
 },
 {
 "id": "lLNH-JnbigM",
-"t": "Cómo hacer que la comida tenga buen sabor",
+"t": "How To Make Food Taste Good",
 "s": 914
 },
 {
@@ -5701,7 +5664,7 @@
 "id": "mX6m-B3onbY",
 "t": "¡La receta de lentejas de 30 minutos que hago una y otra vez!",
 "s": 591,
-"p": 1797792723
+"p": 1797810932
 },
 {
 "id": "TL9WQqyILY8",
@@ -5750,7 +5713,7 @@
 },
 {
 "id": "ZruAfXHBrNk",
-"t": "Los mejores fideos con chile y ajo de la historia",
+"t": "The Best Chili Garlic Noodles Ever",
 "s": 594
 },
 {
@@ -5865,7 +5828,7 @@
 },
 {
 "id": "uNM5ZvNkN1U",
-"t": "La mejor hamburguesa baja en calorías de la historia",
+"t": "The Best Low Calorie Burger Ever",
 "s": 603
 },
 {
@@ -5980,7 +5943,7 @@
 },
 {
 "id": "Uj5ZggWHYU4",
-"t": "El mejor shawarma en casa",
+"t": "The Best Shawarma At Home",
 "s": 838
 },
 {
@@ -6022,7 +5985,7 @@
 "id": "Wn0N45wBIqg",
 "t": "¿De verdad se pueden hacer pierogi en 20 minutos? Jamie vs. Sorted Food | The Tuesday 20",
 "s": 1247,
-"p": 1797793314
+"p": 1797811522
 },
 {
 "id": "ZTrUPrXwISQ",
@@ -6096,7 +6059,7 @@
 },
 {
 "id": "0ZMRL8blTsY",
-"t": "Los Poke Bowls más saludables en casa",
+"t": "The Healthiest Poke Bowls at Home",
 "s": 842
 },
 {
@@ -6211,7 +6174,7 @@
 },
 {
 "id": "4r7Yl15-F7c",
-"t": "Los mejores panqueques esponjosos (2 maneras)",
+"t": "The Best Fluffy Pancakes (2 Ways)",
 "s": 527
 },
 {
@@ -6326,7 +6289,7 @@
 },
 {
 "id": "ZLULwy2cXVE",
-"t": "Las mejores galletas con chispas de chocolate de la historia",
+"t": "The Best Chocolate Chip Cookies Ever",
 "s": 550
 },
 {
@@ -6441,7 +6404,7 @@
 },
 {
 "id": "h_ZWXncC0CI",
-"t": "Pollo con mantequilla perfecto en casa",
+"t": "Perfect Butter Chicken at Home",
 "s": 875
 },
 {
@@ -6556,7 +6519,7 @@
 },
 {
 "id": "kzBOTkQRp0A",
-"t": "El mejor chocolate caliente de la historia (2 maneras)",
+"t": "The Best Hot Chocolate Ever (2 Ways)",
 "s": 492
 },
 {
@@ -6671,7 +6634,7 @@
 },
 {
 "id": "KAfbkuBF6L0",
-"t": "Arroz glutinoso con mango perfecto en casa",
+"t": "Perfect Mango Sticky Rice At Home",
 "s": 581
 },
 {
@@ -6786,7 +6749,7 @@
 },
 {
 "id": "qEHvmINXUfk",
-"t": "El mejor pollo frito casero",
+"t": "The Best Fried Chicken at Home",
 "s": 722
 },
 {
@@ -6901,7 +6864,7 @@
 },
 {
 "id": "aPqG4RkvyMw",
-"t": "Cómo convertir cualquier cosa en sopa",
+"t": "How to Turn Anything to Soup",
 "s": 806
 },
 {
@@ -6968,7 +6931,7 @@
 "id": "ObPZkC0i8jA",
 "t": "¡3 Deliciosas recetas de arroz que puedes hacer hoy mismo!",
 "s": 1051,
-"p": 1797535323
+"p": 1797553532
 },
 {
 "id": "t61GwwSHPeE",
@@ -7017,7 +6980,7 @@
 },
 {
 "id": "kSspDhrvNok",
-"t": "Las dos mejores maneras de preparar puré de papas",
+"t": "The Best Mashed Potatoes 2 Ways",
 "s": 793
 },
 {
@@ -7132,7 +7095,7 @@
 },
 {
 "id": "dxZgcuxQTFs",
-"t": "Burritos de pollo perfectos en casa",
+"t": "Perfect Chicken Burritos At Home",
 "s": 785
 },
 {
@@ -7247,7 +7210,7 @@
 },
 {
 "id": "_tx6VaBC_Bc",
-"t": "El mejor sándwich club en casa",
+"t": "The Ultimate Club Sandwich At Home",
 "s": 839
 },
 {
@@ -7357,7 +7320,7 @@
 },
 {
 "id": "6bk4a4_ORfI",
-"t": "Los mejores bagels caseros de Nueva York",
+"t": "The Best Homemade New York Bagels",
 "s": 728
 },
 {
@@ -7467,7 +7430,7 @@
 },
 {
 "id": "urECpujNgcM",
-"t": "El mejor pollo frito coreano en casa",
+"t": "The Best Korean Fried Chicken At Home",
 "s": 772
 },
 {
@@ -7577,7 +7540,7 @@
 },
 {
 "id": "oFSgLH8AN7w",
-"t": "La hamburguesa perfecta en casa (2 maneras)",
+"t": "The Perfect Hamburger at Home (2 Ways)",
 "s": 499
 },
 {
@@ -7687,7 +7650,7 @@
 },
 {
 "id": "TveUI2jD_2c",
-"t": "Focaccia ultra aireada de 51 horas en casa",
+"t": "51 Hour Ultra Airy Focaccia at Home",
 "s": 686
 },
 {
@@ -7797,7 +7760,7 @@
 },
 {
 "id": "UhByCuLYt2g",
-"t": "Los mejores macarrones con queso caseros (2 opciones)",
+"t": "The Best Mac And Cheese At Home (2 Ways)",
 "s": 529
 },
 {
@@ -7907,7 +7870,7 @@
 },
 {
 "id": "3iNyUwPKrXQ",
-"t": "Pollo Peri Peri Perfecto en Casa",
+"t": "Perfect Peri Peri Chicken at Home",
 "s": 926
 },
 {
@@ -8017,7 +7980,7 @@
 },
 {
 "id": "qDRrXpKCk8M",
-"t": "Nuggets de pollo fáciles en casa",
+"t": "Easy Chicken Nuggets at Home",
 "s": 657
 },
 {
@@ -8122,7 +8085,7 @@
 },
 {
 "id": "AFzx37MGW6o",
-"t": "Auténtico pollo jerk en casa",
+"t": "Authentic Jerk Chicken at Home",
 "s": 879
 },
 {
@@ -8227,7 +8190,7 @@
 },
 {
 "id": "u-_FnU9FaeA",
-"t": "Cómo cocinar con acero inoxidable",
+"t": "How to Cook With Stainless Steel",
 "s": 1127
 },
 {
@@ -8332,7 +8295,7 @@
 },
 {
 "id": "0aS89GsHIBQ",
-"t": "Los mejores tacos de carne en casa",
+"t": "The Best Steak Tacos at Home",
 "s": 729
 },
 {
@@ -8437,7 +8400,7 @@
 },
 {
 "id": "ldVuxgEc1m0",
-"t": "Rollitos Primavera Crujientes En Casa (Lumpia)",
+"t": "Crispy Spring Rolls At Home (Lumpia)",
 "s": 763
 },
 {
@@ -9277,7 +9240,7 @@
 },
 {
 "id": "bBqwT03GlrQ",
-"t": "Khao Soi perfecto en casa",
+"t": "Perfect Khao Soi At Home",
 "s": 730
 },
 {
@@ -9382,7 +9345,7 @@
 },
 {
 "id": "6yC2kEr9m-o",
-"t": "El mejor panceta crujiente en casa (Siu Yuk)",
+"t": "The Best Crispy Pork Belly At Home (Siu Yuk)",
 "s": 673
 },
 {
@@ -9487,7 +9450,7 @@
 },
 {
 "id": "BIueul4H8B0",
-"t": "Ragú de costillas casero",
+"t": "Short Rib Ragu At Home",
 "s": 941
 },
 {
@@ -9592,7 +9555,7 @@
 },
 {
 "id": "7TSexgaX8SY",
-"t": "Filete con patatas fritas perfecto en casa",
+"t": "Perfect Steak Frites At Home",
 "s": 1077
 },
 {
@@ -11631,7 +11594,7 @@
 },
 {
 "id": "vTDiqG7h81E",
-"t": "El MATAVIEJAS: el asesino en serie que sentía ATRACCIÓN y ODIO por las ancianas | Beatriz de Vicente",
+"t": "La enfermiza OBSESIÓN del MATAVIEJAS con las ancianas | Bea de Vicente lo cuenta",
 "s": 673,
 "p": 1797776111
 },
@@ -11645,7 +11608,7 @@
 "id": "_qBDmjZg2gQ",
 "t": "TRAUMAS 110 - “MI PAPÁ SECUESTRÓ A MI HERMANO CON SU AMANTE\" - 🇭🇳HONDURAS🇭🇳",
 "s": 1186,
-"p": 1796757697
+"p": 1796775907
 },
 {
 "id": "IeH-6CWE1XU",
@@ -11661,7 +11624,7 @@
 },
 {
 "id": "jJHOLBq2x4g",
-"t": "El falso MAESTRO SHAOLIN que en realidad era un ASESINO EN SERIE - Bea de Vicente lo narra",
+"t": "Se hacía pasar por MAESTRO SHAOLIN… pero en realidad era un ASESINO EN SERIE | Bea de Vicente",
 "s": 1022,
 "p": 1797773675
 },
@@ -11675,7 +11638,7 @@
 "id": "kkhGtYkOxuQ",
 "t": "TRAUMAS 109 - “LA ESPOSA DE MI NOVIO ME HIZO BRUJERÍA\" - 🇬🇹GUATEMALA 🇬🇹",
 "s": 734,
-"p": 1796584897
+"p": 1796603107
 },
 {
 "id": "Nj-nkhCW0ME",
@@ -11705,7 +11668,7 @@
 "id": "93RNdTWYsCE",
 "t": "TRAUMAS 108 - “MI PAPÁ ME ABANDONÓ DOS VECES\" - 🇬🇹GUATEMALA 🇬🇹",
 "s": 682,
-"p": 1795980097
+"p": 1795998307
 },
 {
 "id": "DTGid_ZAB50",
@@ -11720,7 +11683,7 @@
 },
 {
 "id": "xW4T-QmSdek",
-"t": "16 HORAS cara a cara con un ASESINO EN SERIE: el escalofriante relato de una criminóloga",
+"t": "¿Cómo es un ASESINO EN SERIE en las distancias cortas? Esta criminóloga pasó 16 horas con uno",
 "s": 806,
 "p": 1797697699
 },
@@ -11728,7 +11691,7 @@
 "id": "LEt6CiEleeY",
 "t": "La alta cocina vs los gustos cotidianos - EP #778",
 "s": 3781,
-"p": 1796584896
+"p": 1796603106
 },
 {
 "id": "HK_u0TlwMAI",
@@ -11756,7 +11719,7 @@
 "id": "rv8ANETOwMw",
 "t": "¿Por qué es más fácil resolver problemas ajenos que propios? - EP #777",
 "s": 3634,
-"p": 1795980096
+"p": 1795998306
 },
 {
 "id": "I87U6tyiJyI",
@@ -11776,7 +11739,7 @@
 },
 {
 "id": "vEu2ujPCOZ8",
-"t": "Superviviente del 11-S revela lo que se encontró justo DESPUÉS de caer las Torres Gemelas…",
+"t": "¿Qué quedó de las Torres Gemelas? El escalofriante testimonio de un superviviente del 11-S",
 "s": 350,
 "p": 1797444131
 },
@@ -11784,7 +11747,7 @@
 "id": "odSN8SVBvX8",
 "t": "¿Internet nos está avisando que se acerca algo horrible? - EP #776",
 "s": 3689,
-"p": 1795980096
+"p": 1795998306
 },
 {
 "id": "U_4upf36-z0",
@@ -11803,7 +11766,7 @@
 },
 {
 "id": "0Vobs34TWBE",
-"t": "¿Qué se siente cuando una torre se desploma detrás de ti? Un superviviente del 11-S lo cuenta",
+"t": "El ÚLTIMO en salir con vida de las Torres Gemelas recuerda cómo se derrumbó a sus espaldas | 11-S",
 "s": 629,
 "p": 1797443404
 },
@@ -11811,7 +11774,7 @@
 "id": "IF7QyxBI7z8",
 "t": "¿Qué es el estoicismo y por qué está de moda en internet? - EP #775",
 "s": 3674,
-"p": 1795375296
+"p": 1795393506
 },
 {
 "id": "JHwVIAEmxAI",
@@ -11910,7 +11873,7 @@
 "id": "fPzAkFtF2ho",
 "t": "Superviviente del 11-S detalla las secuelas físicas que le han quedado del atentado",
 "s": 313,
-"p": 1797276102
+"p": 1797294312
 },
 {
 "id": "-J8H0fmo-7M",
@@ -11934,9 +11897,9 @@
 },
 {
 "id": "rH6JUtcOM2o",
-"t": "Superviviente del 11-S demandó al Presidente de los ESTADOS UNIDOS y explica el motivo",
+"t": "¿Por qué este superviviente del 11-S demandó al Presidente de USA? Él mismo lo explica",
 "s": 383,
-"p": 1797276102
+"p": 1797294312
 },
 {
 "id": "djJ4ie4zZJE",
@@ -11962,7 +11925,7 @@
 "id": "euprim1DJSw",
 "t": "El limpiador de las Torres Gemelas que salvó vidas el 11-S gracias a su LLAVE MAESTRA",
 "s": 230,
-"p": 1797189702
+"p": 1797207912
 },
 {
 "id": "eVQPfHW8HOQ",
@@ -11988,7 +11951,7 @@
 "id": "9yrPMCGHeU8",
 "t": "Superviviente del 11-S se hunde al recordar a sus amigos fallecidos en el atentado",
 "s": 457,
-"p": 1797189702
+"p": 1797207912
 },
 {
 "id": "2gNda5kA91c",
@@ -12014,7 +11977,7 @@
 "id": "TZsR5Ileqos",
 "t": "Jordi Wild lanza la pregunta más INCÓMODA a un héroe del 11-S: «¿Tienes miedo de que te silencien?»",
 "s": 498,
-"p": 1797189702
+"p": 1797207912
 },
 {
 "id": "2CYu5Y_pKzk",
@@ -12038,9 +12001,9 @@
 },
 {
 "id": "SJmis1i8xnU",
-"t": "Héroe del 11-S deja caer que BIN LADEN fue un agente doble y que el atentado pudo ser un inside job",
+"t": "Héroe del 11-S insinúa que Bin Laden era un AGENTE DOBLE y plantea un posible «inside job»",
 "s": 725,
-"p": 1797103302
+"p": 1797121512
 },
 {
 "id": "tNSY2uNQMN0",
@@ -12066,7 +12029,7 @@
 "id": "FBgnmQoOLlM",
 "t": "Mago dobla una cuchara de Jordi Wild en directo con solo frotarla...",
 "s": 162,
-"p": 1797103302
+"p": 1797121512
 },
 {
 "id": "uF-1xwqsOzI",
@@ -12092,7 +12055,7 @@
 "id": "sbDNHBtuqs8",
 "t": "Superviviente del 11-S narra el minuto a minuto de lo que se vivió dentro de las Torres Gemelas",
 "s": 3474,
-"p": 1797103302
+"p": 1797121512
 },
 {
 "id": "BSGQnECCywE",
@@ -12118,7 +12081,7 @@
 "id": "wkQ1IkOyOE4",
 "t": "Superviviente del 11-S explica cómo se sintió el PRIMER IMPACTO de avión dentro de la TORRE NORTE",
 "s": 494,
-"p": 1797016902
+"p": 1797035112
 },
 {
 "id": "nOv75PPsoWw",
@@ -12144,7 +12107,7 @@
 "id": "tsD426KQf-I",
 "t": "Un superviviente del 11-S asegura que oyó varias explosiones ANTES del impacto del primer avión",
 "s": 912,
-"p": 1797016902
+"p": 1797035112
 },
 {
 "id": "m7-P31xR5WQ",
@@ -12170,7 +12133,7 @@
 "id": "l6nu7b6y4EU",
 "t": "Jordi Wild pregunta a superviviente del 11-S que le hubiera hecho a Bin Laden si lo tuviera delante",
 "s": 274,
-"p": 1797016902
+"p": 1797035112
 },
 {
 "id": "gx6xFuDSFHk",
@@ -12194,9 +12157,9 @@
 },
 {
 "id": "6VmyeOBqE9Q",
-"t": "The Wild Project #396 - William Rodríguez | Superviviente y Héroe del atentado del 11-S",
+"t": "The Wild Project #396 - William Rodríguez | 11-S: El Último Hombre en salir de las Torres Gemelas",
 "s": 9057,
-"p": 1796930502
+"p": 1796948712
 },
 {
 "id": "lQiRdSYVFjo",
@@ -12222,7 +12185,7 @@
 "id": "8ToDS4K9p78",
 "t": "¿Era tan buen curro como parecía? Dos veteranos de Hobby Consolas recuerdan sus inicios",
 "s": 992,
-"p": 1796844102
+"p": 1796862312
 },
 {
 "id": "A3BfrQeZUd4",
@@ -12248,7 +12211,7 @@
 "id": "WA-5MDbzYnA",
 "t": "Viajes a TODO LUJO en la prensa de videojuegos - Así era la ÉPOCA DORADA cuando había MUCHO dinero",
 "s": 846,
-"p": 1796844102
+"p": 1796862312
 },
 {
 "id": "wlnGsPUk0VA",
@@ -12274,7 +12237,7 @@
 "id": "ybVVKywME-Q",
 "t": "¿Se ARREPENTIRÁ SONY de su decisión de terminar con los discos? - Bruno Sol y Dani Quesada hablan",
 "s": 526,
-"p": 1796844102
+"p": 1796862312
 },
 {
 "id": "bU2X3zS5TwE",
@@ -12300,7 +12263,7 @@
 "id": "KxZSDYLTVD0",
 "t": "¿Cómo es posible que HOBBYCONSOLAS se sigue vendiendo en físico? - Redactor sorprende a Jordi Wild",
 "s": 398,
-"p": 1796844102
+"p": 1796862312
 },
 {
 "id": "lgPOXQxOnME",
@@ -12326,7 +12289,7 @@
 "id": "HHm3eOGiDN0",
 "t": "Bruno Sol y Dani Quesada revelan cuánto dinero ganaban en la mejor época de Hobby Consolas",
 "s": 845,
-"p": 1796757702
+"p": 1796775912
 },
 {
 "id": "T8aq18hZXlM",
@@ -12352,7 +12315,7 @@
 "id": "hN7z03tzjpM",
 "t": "Estos son los MEJORES JUEGOS DE LA HISTORIA por dos leyendas de la prensa de videojuegos",
 "s": 535,
-"p": 1796757702
+"p": 1796775912
 },
 {
 "id": "k-d0FPLqiZs",
@@ -12378,7 +12341,7 @@
 "id": "Lj2YEYJkXG0",
 "t": "\"Engaña a todos...\": Así es HIDEO KOJIMA en persona por un periodista que lo ha tratado varias veces",
 "s": 711,
-"p": 1796757702
+"p": 1796775912
 },
 {
 "id": "0D8xydh8Lyw",
@@ -12404,7 +12367,7 @@
 "id": "rGg7ukjS1a0",
 "t": "“GOOGLE ES UN TIRANO”: Redactor de HobbyConsolas sobre el SEO y las webs de videojuegos",
 "s": 425,
-"p": 1796757702
+"p": 1796775912
 },
 {
 "id": "4U21eLbU9a4",
@@ -12430,7 +12393,7 @@
 "id": "X0UBIVFBH1E",
 "t": "Leyenda de la prensa de los videojuegos revela el juego más CARO que ha tenido jamás",
 "s": 817,
-"p": 1796671302
+"p": 1796689512
 },
 {
 "id": "yRKNim5llfc",
@@ -12456,7 +12419,7 @@
 "id": "saucgGAFYt0",
 "t": "Jordi Wild no se lo puede creer - Así eran las putadas en las redacción de HobbyConsolas en los 90",
 "s": 612,
-"p": 1796671302
+"p": 1796689512
 },
 {
 "id": "bw8t2rKju88",
@@ -12482,7 +12445,7 @@
 "id": "rvaKtf92xu8",
 "t": "TIERLIST DEFINITIVO DE LAS MEJORES CONSOLAS DE LA HISTORIA | Jordi Wild, Bruno Sol y Dani Quesada",
 "s": 3481,
-"p": 1796671302
+"p": 1796689512
 },
 {
 "id": "vejK-pvbpBs",
@@ -12508,7 +12471,7 @@
 "id": "qhi-lt9Wtjw",
 "t": "¿Pagaba SONY por buenas notas en la Revista Oficial PlayStation? Un exredactor responde",
 "s": 308,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "F5Tr_mVE9hM",
@@ -12534,7 +12497,7 @@
 "id": "r--YX3ThuBY",
 "t": "Se tuvieron que DESTRUIR juegos y consolas que hoy valdrían millones - Jordi Wild alucina",
 "s": 681,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "fM4Rqw00TeQ",
@@ -12560,7 +12523,7 @@
 "id": "_6QVkY3XSng",
 "t": "Redactores de HOBBYCONSOLAS revelan un gran secreto: ¿QUIÉN ERA YEN REALMENTE?",
 "s": 282,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "alvaasjRrB8",
@@ -12586,7 +12549,7 @@
 "id": "v1MBWKdjOE8",
 "t": "Jordi Wild cuestiona a redactor de HOBBYCONSOLAS por su 98 a CYBERPUNK 2077",
 "s": 492,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "Q56s3Y2SzrY",
@@ -12612,7 +12575,7 @@
 "id": "IsT-hoM2q4A",
 "t": "Jordi Wild lanza la pregunta más INCÓMODA a dos redactores de HOBBYCONSOLAS: ¿Y los MALETINES qué?",
 "s": 1005,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "tCEgmT_UnAQ",
@@ -12638,7 +12601,7 @@
 "id": "NglSJMjiXmA",
 "t": "La GUERRA SUCIA entre HOBBYCONSOLAS y SUPERJUEGOS que no te han contado - Bruno Sol y Dani Quesada",
 "s": 855,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "BkONR-OH1ug",
@@ -12664,7 +12627,7 @@
 "id": "Tzx5vq6fTcY",
 "t": "Leyendas de la prensa del videojuego sobre la BURBUJA DEL COLECCIONISMO",
 "s": 668,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "Dh1VeL_NR4w",
@@ -12690,7 +12653,7 @@
 "id": "MPDdSJS0o9M",
 "t": "Jordi Wild enfrenta a dos redactores de HOBBYCONSOLAS por sus notas más polémicas",
 "s": 804,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "0yCPJpaaZMk",
@@ -12716,7 +12679,7 @@
 "id": "1q9Ph7qtiNU",
 "t": "El gran ENFADO del RUBIUS con HOBBYCONSOLAS - Redactor de la revista explica qué pasó",
 "s": 302,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "iq70L3LCgBY",
@@ -12742,7 +12705,7 @@
 "id": "zQomNQCtzb4",
 "t": "\"Chicas PLAYBOY, Terror...\": Las anécdotas más locas de los redactores de HOBBYCONSOLAS en los E3",
 "s": 955,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "ITZzdr0tZTA",
@@ -12768,7 +12731,7 @@
 "id": "25Jpwjgy5hs",
 "t": "The Wild Project #395 - Bruno Sol & Dani Quesada | ¿Se compran NOTAS en la prensa de videojuegos?",
 "s": 19357,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "RzmVlxCIrLs",
@@ -12794,7 +12757,7 @@
 "id": "Cw3ZOTeLPCw",
 "t": "¿Son los coches el PUNTO DÉBIL de GTA 6? Jordi Wild habla claro",
 "s": 721,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "2K-huuFuppo",
@@ -12820,7 +12783,7 @@
 "id": "Qn0TA3rkMkk",
 "t": "¿Es INJUSTO que GTA 6 esté en los GOTY de este año? - Jordi Wild lo tiene claro",
 "s": 520,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "RQ4KVzQysh4",
@@ -12846,7 +12809,7 @@
 "id": "-L9hN0IiL5I",
 "t": "GTA+: LA GRAN POLÉMICA DE GTA 6 Y ROCKSTAR POR SU AVARICIA",
 "s": 763,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "P34goJTWqwQ",
@@ -12872,7 +12835,7 @@
 "id": "qbqlspNpF0k",
 "t": "Jordi Wild pone NOTA a la HISTORIA de GTA 6 ¿Está al nivel de los otros de la saga?",
 "s": 476,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "RQvLNktmcFU",
@@ -12898,7 +12861,7 @@
 "id": "ZQx_-xukJEU",
 "t": "¿Va a SALIR la EDICIÓN FÍSICA de GTA 6? - Jordi Wild tiene alguna esperanza (pero poca)",
 "s": 294,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "ZpxSRzgZXu0",
@@ -12924,7 +12887,7 @@
 "id": "OOvN7eqd9_o",
 "t": "¿QUIÉN ES MEJOR PROTAGONISTA EN GTA 6: JASON O LUCÍA? Jordi Wild se moja",
 "s": 1222,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "tBxXyR7DG5A",
@@ -12950,7 +12913,7 @@
 "id": "ITJGe-tdgUE",
 "t": "LO QUE MENOS ME GUSTA DEL GTA 6: Jordi Wild enumera los puntos \"débiles\" para él",
 "s": 396,
-"p": 1796584902
+"p": 1796603112
 },
 {
 "id": "HmrRkHUq8-k",
@@ -12976,7 +12939,7 @@
 "id": "Bm4GJH46MgU",
 "t": "CYBERLEEK FILTRA EL EJECUTABLE DE GTA 6 PARA XBOX | ¿La versión pirata para PC está cerca?",
 "s": 585,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "Ige1uXa3ai8",
@@ -13002,7 +12965,7 @@
 "id": "eiWuin1pCCU",
 "t": "GTA 6 tiene un 99 en METACRITIC, pero la nota de USUARIOS no llega al 6 - ¿Qué pasa aquí?",
 "s": 1182,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "TR4ecZfnmeQ",
@@ -13028,7 +12991,7 @@
 "id": "sFeds1QlnDI",
 "t": "ROCKSTAR ELIMINA LA PROSTITUCIÓN Y LA INFIDELIDAD EN GTA 6 - La polémica por la decisión",
 "s": 744,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "Edyf4Hzuh8c",
@@ -13054,7 +13017,7 @@
 "id": "_MMBYt3Vc6A",
 "t": "JORDI WILD LE PONE NOTA A GTA 6",
 "s": 379,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "GzN8s2gKdxg",
@@ -13080,7 +13043,7 @@
 "id": "XgUO5ln8bCM",
 "t": "Jordi Wild hace su TOP HISTÓRICO de protagonistas de los GTA",
 "s": 158,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "fIvxE8t_LwI",
@@ -13106,7 +13069,7 @@
 "id": "V1jcwy4eUdI",
 "t": "Jordi Wild vota en directo en los GOTY: ¿GTA 6 u OCARINA OF TIME?",
 "s": 1968,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "jaOyCp5nxC8",
@@ -13132,7 +13095,7 @@
 "id": "QVYVO2mgNJk",
 "t": "Jordi Wild tiene una gran QUEJA con la BANDA SONORA de GTA 6...",
 "s": 644,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "3cCUxyM8fFU",
@@ -13158,7 +13121,7 @@
 "id": "6My7EcNmpeY",
 "t": "¿ES MANDY UNA ASESINA? - Todo sobre el personaje más VIRAL de GTA 6",
 "s": 415,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "6MCIpEL06h8",
@@ -13179,7 +13142,7 @@
 "id": "LfUAqgg8kWo",
 "t": "NO HE VISTO NADA TAN INCREÍBLE EN MI VIDA: Jordi Wild alucina con el mundo abierto de GTA 6",
 "s": 696,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "E-14TN5neKo",
@@ -13200,7 +13163,7 @@
 "id": "InALXDCq3U0",
 "t": "Quizás ESTE es el punto débil de GTA 6 - Jordi Wild señala el apartado más flojo del juego",
 "s": 924,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "7Y431mTBVJk",
@@ -13221,7 +13184,7 @@
 "id": "jzEgMV0e3VU",
 "t": "ES LO MÁS BESTIA QUE HE VISTO EN MI VIDA - Jordi Wild no puede creerse los gráficos de GTA 6",
 "s": 1144,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "L6CjF8b1z08",
@@ -13242,7 +13205,7 @@
 "id": "IuV5Sed5X0Q",
 "t": "\"GTA 6 es un simulador de novia\" - Jordi Wild es clarísimo con la polémica WOKE",
 "s": 612,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "BLd1vQhSeGw",
@@ -13263,7 +13226,7 @@
 "id": "oUFhQzNMx1A",
 "t": "Jordi Wild hace su TIERLIST DEFINITVA de todos los GTA de la historia",
 "s": 676,
-"p": 1795980102
+"p": 1795998312
 },
 {
 "id": "hQjLPnEdvns",
@@ -13731,7 +13694,7 @@
 },
 {
 "id": "wXaHKewbQ2U",
-"t": "Questlove: \"The Most Perfect Beat You Can Loop\" #drumeo #clydestubblefield #jamesbrown",
+"t": "Questlove: \"El ritmo más perfecto que puedes loopear\" #drumeo #clydestubblefield #jamesbrown",
 "s": 59,
 "p": 1797793415
 },
@@ -13877,7 +13840,7 @@
 "id": "OewpATkgT1c",
 "t": "Fip en Trans : Brother Wallace",
 "s": 259,
-"p": 1796930499
+"p": 1796948710
 },
 {
 "id": "sRWYgvtAmbA",
@@ -13889,7 +13852,7 @@
 "id": "ANM2bWCFc60",
 "t": "El baterista de Lorna Shore toca una de las canciones más brutales de todos los tiempos",
 "s": 948,
-"p": 1797016905
+"p": 1797035114
 },
 {
 "id": "4cuUkXm5zSc",
@@ -13955,7 +13918,7 @@
 "id": "FcIWWiYttTI",
 "t": "Club Jazzafip : corto.alto",
 "s": 1349,
-"p": 1796844099
+"p": 1796862310
 },
 {
 "id": "cECLSgZUL0w",
@@ -13967,7 +13930,7 @@
 "id": "W5xWFLLQbxE",
 "t": "Sorteamos 5 baterías (Premios Drumeo 2026)",
 "s": 28,
-"p": 1796930505
+"p": 1796948714
 },
 {
 "id": "z1Lx4nhEVik",
@@ -14033,7 +13996,7 @@
 "id": "ScCXgTlfARk",
 "t": "Fip en Trans : Naga Kirana",
 "s": 299,
-"p": 1796584899
+"p": 1796603110
 },
 {
 "id": "4L3A7D1-Yy0",
@@ -14045,7 +14008,7 @@
 "id": "c7aJrFqtgMw",
 "t": "Baterista de jueves escucha a Chicago por primera vez",
 "s": 903,
-"p": 1796757705
+"p": 1796775914
 },
 {
 "id": "AxLqdGme5nc",
@@ -14111,19 +14074,19 @@
 "id": "c20JxBZMunE",
 "t": "Fip en Trans : Arsenal Mikebe",
 "s": 288,
-"p": 1796584899
+"p": 1796603110
 },
 {
 "id": "rB63mxCXxBM",
 "t": "\"tell me what you want\" Letra oficial y significado VERIFICADOS por Sasha Keable | @genius",
 "s": 368,
-"p": 1796844103
+"p": 1796862312
 },
 {
 "id": "HqrTSa1IwlU",
 "t": "El baterista de Janet Jackson no se esperaba la prueba de coeficiente intelectual para bateristas",
 "s": 422,
-"p": 1796584905
+"p": 1796603114
 },
 {
 "id": "JY9f4XylZpo",
@@ -14141,7 +14104,7 @@
 "id": "tYHlzohyvhU",
 "t": "Àbáse & Kacsó Hanga - Búsulni Nem Tudtam / Learning Sorrow | A COLORS SHOW",
 "s": 161,
-"p": 1796671309
+"p": 1796689522
 },
 {
 "id": "i8ESrxjhcIs",
@@ -14183,25 +14146,25 @@
 "id": "_l1DbqVacBc",
 "t": "Will Liverman: Concierto Tiny Desk",
 "s": 1360,
-"p": 1795980098
+"p": 1795998308
 },
 {
 "id": "fUHFB_HGVt4",
 "t": "Fip en Trans : TeddyBear",
 "s": 224,
-"p": 1796584899
+"p": 1796603110
 },
 {
 "id": "2ylTY6ZnFWc",
 "t": "Letra y significado oficial de “La Nieve” VERIFICADO por Guitarricadelafuente | @genius",
 "s": 342,
-"p": 1796584903
+"p": 1796603112
 },
 {
 "id": "IsV81xoisms",
 "t": "Volamos a Berlín para grabar al baterista de Rammstein",
 "s": 5267,
-"p": 1796584905
+"p": 1796603114
 },
 {
 "id": "sVJij94KHmw",
@@ -14219,7 +14182,7 @@
 "id": "CEKj4l2imOw",
 "t": "Angèle - MAKING OF ON VERRA | NEIRO 音色 | A COLORS SERIES",
 "s": 350,
-"p": 1796584909
+"p": 1796603122
 },
 {
 "id": "z_b24HDvEAQ",
@@ -14249,7 +14212,7 @@
 "id": "yjPk5K20wPo",
 "t": "Obscura, live at Hellfest Open Air 2026 – ARTE Concert",
 "s": 2486,
-"p": 1797276121
+"p": 1797294333
 },
 {
 "id": "ljwjiaG1ZgY",
@@ -14266,19 +14229,19 @@
 "id": "ABh6gOUoSto",
 "t": "Live à fip : Guappecarto",
 "s": 648,
-"p": 1796584899
+"p": 1796603110
 },
 {
 "id": "oJPizFpXANI",
-"t": "Arin Ray - “Cheap Champagne” (Live) @genius | Open Mic Performance",
+"t": "Arin Ray - “Cheap Champagne” (Live) | @genius Open Mic",
 "s": 210,
-"p": 1796584903
+"p": 1796603112
 },
 {
 "id": "coiw0Lphol0",
 "t": "Las 12 partes de batería más icónicas de KoRn",
 "s": 2094,
-"p": 1796584905
+"p": 1796603114
 },
 {
 "id": "HDxUFtOezUw",
@@ -14296,7 +14259,7 @@
 "id": "nwJUQphsDbU",
 "t": "Angèle - On Verra | NEIRO 音色 | A COLORS SERIES",
 "s": 266,
-"p": 1796584909
+"p": 1796603122
 },
 {
 "id": "WpRFB---lDI",
@@ -14325,7 +14288,7 @@
 "id": "n5uKZeluAuA",
 "t": "Angus & Julia Stone : live at the Château d’Hérouville - ARTE Folk You - ARTE Concert",
 "s": 3863,
-"p": 1797276121
+"p": 1797294333
 },
 {
 "id": "FMfPYdts_yI",
@@ -14341,19 +14304,19 @@
 "id": "qt2l8nJuKLY",
 "t": "Club Jazzafip : Adrien Soleiman et son BelleJazzClub avec Charlotte Isenmann",
 "s": 810,
-"p": 1795980099
+"p": 1795998310
 },
 {
 "id": "T-vC63CcI_E",
 "t": "Rex Orange County “Hannah Montana” (Presentación en vivo) | Open Mic",
 "s": 231,
-"p": 1796584903
+"p": 1796603112
 },
 {
 "id": "OP23asr9lJE",
 "t": "Brandon Toews – Live At The UK Drum Show 2026",
 "s": 1484,
-"p": 1796584905
+"p": 1796603114
 },
 {
 "id": "_dUxqxVoqM4",
@@ -14371,7 +14334,7 @@
 "id": "u84PvIAij50",
 "t": "A COLORS SERIES",
 "s": 60,
-"p": 1796584909
+"p": 1796603122
 },
 {
 "id": "SpgKYkQLYuo",
@@ -14400,7 +14363,7 @@
 "id": "orkR9HEXjtQ",
 "t": "Kneecap, live in Paris - ARTE Concert Festival 2026",
 "s": 4734,
-"p": 1797276121
+"p": 1797294333
 },
 {
 "id": "Ahl9qCp8DUM",
@@ -14416,19 +14379,19 @@
 "id": "z42eoirBYJ4",
 "t": "Club Jazzafip : Adrien Soleiman et son BelleJazzClub",
 "s": 434,
-"p": 1795375299
+"p": 1795393510
 },
 {
 "id": "AXY19gEw7q0",
 "t": "Mahalia “the 5 stages of heartbreak” Letra oficial y significado | Genius Verified",
 "s": 422,
-"p": 1796584903
+"p": 1796603112
 },
 {
 "id": "yvw0kz9T69s",
 "t": "\"Sigo siendo pésimo tocando la batería\" (Black Friday 2026)",
 "s": 52,
-"p": 1795980105
+"p": 1795998314
 },
 {
 "id": "XBLXmwxSd-0",
@@ -14446,7 +14409,7 @@
 "id": "Q1M5Z_S_4CU",
 "t": "BOY SODA - Favor | A COLORS SHOW",
 "s": 192,
-"p": 1796584909
+"p": 1796603122
 },
 {
 "id": "szEJtffgaFc",
@@ -14475,7 +14438,7 @@
 "id": "ONxVrwUCzKA",
 "t": "\"Radioactivity\" (Kraftwerk Cover) by Miel de Montagne - ARTE Concert",
 "s": 169,
-"p": 1797276121
+"p": 1797294333
 },
 {
 "id": "BXhJtPJJpm4",
@@ -14496,13 +14459,13 @@
 "id": "h0eUCa-jzKI",
 "t": "Gabriel Jacoby \"be alright\" (Presentación en vivo) | Micrófono abierto",
 "s": 241,
-"p": 1795980103
+"p": 1795998312
 },
 {
 "id": "rq_HHz9teYI",
 "t": "El legendario baterista Steve Ferrone escucha \"Bring Me To Life\" por primera vez.",
 "s": 853,
-"p": 1795980105
+"p": 1795998314
 },
 {
 "id": "3dQQ2Bmh5W0",
@@ -14520,7 +14483,7 @@
 "id": "3O7ke49wUR0",
 "t": "Niko Rubio - tokyo | A PERFORMANCE ON COLORS",
 "s": 206,
-"p": 1795980109
+"p": 1795998322
 },
 {
 "id": "yvr52_QhBeQ",
@@ -14549,7 +14512,7 @@
 "id": "GW0jVTOikI4",
 "t": "Camille Saint-Saëns : Oratorio de Noël - ARTE Concert",
 "s": 2833,
-"p": 1797189721
+"p": 1797207933
 },
 {
 "id": "w-7eTdilFKc",
@@ -14570,13 +14533,13 @@
 "id": "kYt3AN51wdo",
 "t": "Molly Santana: Letra y significado de “A Girl Is A Gun” | Genius Verified",
 "s": 327,
-"p": 1795980103
+"p": 1795998312
 },
 {
 "id": "pjhJi9QlVgk",
 "t": "Ray Luzier & Gregg Bissonette Play Van Halen's \"Jump\"",
 "s": 291,
-"p": 1795980105
+"p": 1795998314
 },
 {
 "id": "Bs-eWa0Y1MM",
@@ -14594,7 +14557,7 @@
 "id": "rFCSqbW5di8",
 "t": "2 Chainz | A COLORS INTERVIEW",
 "s": 238,
-"p": 1795980109
+"p": 1795998322
 },
 {
 "id": "42rXjzzDsBQ",
@@ -14623,7 +14586,7 @@
 "id": "ygdkBu0fKIE",
 "t": "Daniel Hope & Friends à New York - ARTE Concert",
 "s": 2607,
-"p": 1797189721
+"p": 1797207933
 },
 {
 "id": "wnKzRje8WEc",
@@ -14649,7 +14612,7 @@
 "id": "7cmip1o-tMg",
 "t": "El baterista de deathcore Austin Archey no esperaba que el test de IQ para bateristas fuera tan d...",
 "s": 456,
-"p": 1795375305
+"p": 1795393514
 },
 {
 "id": "AVrXn4Hu95w",
@@ -14667,13 +14630,13 @@
 "id": "6PqQctZq_78",
 "t": "2 Chainz - A Week In Paris | A COLORS SHOW",
 "s": 192,
-"p": 1795980109
+"p": 1795998322
 },
 {
 "id": "3087sosf8Ac",
 "t": "Kelsey Lu - Corriendo hacia el dolor (En vivo en KEXP)",
 "s": 252,
-"p": 1797362514
+"p": 1797380726
 },
 {
 "id": "MmBWmTm2ZGE",
@@ -14696,7 +14659,7 @@
 "id": "0Tqv1TuFY-8",
 "t": "UCHE YARA, live in Paris - ARTE Concert Festival 2026",
 "s": 3408,
-"p": 1797016921
+"p": 1797035133
 },
 {
 "id": "7K9H6eluKwA",
@@ -14722,7 +14685,7 @@
 "id": "_oPzlAPCAMk",
 "t": "Profesor de jazz de Juilliard pone a prueba su coeficiente intelectual de batería",
 "s": 446,
-"p": 1795375305
+"p": 1795393514
 },
 {
 "id": "rVOT9v2zCME",
@@ -14740,13 +14703,13 @@
 "id": "kVqJg2UfNbc",
 "t": "Yazeed Fahad - Um Alayal | A COLORS SHOW",
 "s": 192,
-"p": 1795980109
+"p": 1795998322
 },
 {
 "id": "Hz5XfhBeaNo",
 "t": "Kelsey Lu - Only The Lonely (En vivo en KEXP)",
 "s": 271,
-"p": 1797362514
+"p": 1797380726
 },
 {
 "id": "pWsh02q1Ku4",
@@ -14769,7 +14732,7 @@
 "id": "Y6Trh48KdY4",
 "t": "Arlo Parks, live in Paris - ARTE Concert",
 "s": 5240,
-"p": 1797016921
+"p": 1797035133
 },
 {
 "id": "4sZG-S8xoA8",
@@ -14811,13 +14774,13 @@
 "id": "qf70I9Obtu8",
 "t": "Milo J | A COLORS INTERVIEW",
 "s": 219,
-"p": 1795375309
+"p": 1795393522
 },
 {
 "id": "LvMOxdOpAjg",
 "t": "Kelsey Lu - Cortándole la cabeza a un fantasma (En vivo en KEXP)",
 "s": 230,
-"p": 1797362514
+"p": 1797380726
 },
 {
 "id": "OEoA3Xr9V2g",
@@ -14839,7 +14802,7 @@
 "id": "AzxkM7Jo6Ac",
 "t": "Feu! Chatterton, live session dans la carrière Sarragan - ARTE Concert",
 "s": 2912,
-"p": 1796844121
+"p": 1796862333
 },
 {
 "id": "DKm5R7WbXLg",
@@ -14885,7 +14848,7 @@
 "id": "uWdjhz7oIZs",
 "t": "Fruit Bats - Presentación completa (En vivo en KEXP)",
 "s": 1601,
-"p": 1797276114
+"p": 1797294326
 },
 {
 "id": "Z9hfHCvtLks",
@@ -14906,7 +14869,7 @@
 "id": "gRF29Osnfog",
 "t": "Benjamin Britten : War Requiem - ARTE Concert",
 "s": 5262,
-"p": 1796757721
+"p": 1796775933
 },
 {
 "id": "qtf9Qn22RCo",
@@ -14952,7 +14915,7 @@
 "id": "SaYjIbLD5Fo",
 "t": "Fruit Bats - Un amor persistente (En vivo en KEXP)",
 "s": 221,
-"p": 1797276114
+"p": 1797294326
 },
 {
 "id": "u5T93Aos78Y",
@@ -14973,7 +14936,7 @@
 "id": "nG6hpdbRZOg",
 "t": "\"What's Going On\" (Marvin Gaye Cover) by Gildaa - ARTE Concert",
 "s": 276,
-"p": 1796671321
+"p": 1796689533
 },
 {
 "id": "f3rrlyiQU-A",
@@ -15019,7 +14982,7 @@
 "id": "oEATjOgV3DY",
 "t": "Fruit Bats - Hummingbird Sage (En vivo en KEXP)",
 "s": 259,
-"p": 1797276114
+"p": 1797294326
 },
 {
 "id": "1gINATB2Eik",
@@ -15040,7 +15003,7 @@
 "id": "3QMHj2ClXXg",
 "t": "Jaap van Zweden conducts Brahms and Berlioz - ARTE Concert",
 "s": 5974,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "fzK8V3nfHvo",
@@ -15086,7 +15049,7 @@
 "id": "rOWFKrO2K9g",
 "t": "Fruit Bats - Ese Maldito Sol (En vivo en KEXP)",
 "s": 195,
-"p": 1797276114
+"p": 1797294326
 },
 {
 "id": "PavxkOGhGIk",
@@ -15107,7 +15070,7 @@
 "id": "qm-gPRc6LHw",
 "t": "Sarāb, live at the Prix Joséphine 2026 - ARTE Concert",
 "s": 562,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "jZixTe8Py7o",
@@ -15153,7 +15116,7 @@
 "id": "5pBl3tw84Ww",
 "t": "Fruit Bats - Wild Pony Tower Moment (En vivo en KEXP)",
 "s": 216,
-"p": 1797276114
+"p": 1797294326
 },
 {
 "id": "IfSVhOa5SE0",
@@ -15174,7 +15137,7 @@
 "id": "EMtpf_myT8U",
 "t": "LinLin, live at the Prix Joséphine 2026 - ARTE Concert",
 "s": 223,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "MAkW607fgE8",
@@ -15220,7 +15183,7 @@
 "id": "7GkM0JhuLF4",
 "t": "Fruit Bats - Think Aboutcha (En vivo en KEXP)",
 "s": 179,
-"p": 1797276114
+"p": 1797294326
 },
 {
 "id": "4m9Lx0Ncu5k",
@@ -15241,7 +15204,7 @@
 "id": "0Xq5Rc-1vMc",
 "t": "Lynn - Prix Joséphine 2026 - ARTE Concert",
 "s": 462,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "yyCZLoTFIB4",
@@ -15287,7 +15250,7 @@
 "id": "PgKpiGBrWHc",
 "t": "Grace Cummings - Presentación completa (En vivo en KEXP)",
 "s": 2504,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "gdJ1cm-gWzQ",
@@ -15308,7 +15271,7 @@
 "id": "6mL60xGLgzk",
 "t": "Shygirl, live in Paris - ARTE Concert Festival 2026",
 "s": 3359,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "3vbItFOxMt4",
@@ -15354,7 +15317,7 @@
 "id": "nXWvjQctc3o",
 "t": "Grace Cummings - Judy's Pool (En vivo en KEXP)",
 "s": 265,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "_qvERtZ5_pA",
@@ -15375,7 +15338,7 @@
 "id": "dYjYG8se-JE",
 "t": "FKA twigs - \"Stereo Boy\" – ARTE Concert",
 "s": 35,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "JxkyBQaEvvc",
@@ -15421,7 +15384,7 @@
 "id": "3eH2UltrzVU",
 "t": "Grace Cummings - Heaven (En vivo en KEXP)",
 "s": 275,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "VwvFYt9Wrzw",
@@ -15442,7 +15405,7 @@
 "id": "yEXjYxGPCtI",
 "t": "Imany - Baloise Session 2026 - ARTE Concert",
 "s": 4572,
-"p": 1796584921
+"p": 1796603133
 },
 {
 "id": "hRx7EAV42_U",
@@ -15488,7 +15451,7 @@
 "id": "QXl7X7Y41Lk",
 "t": "Grace Cummings - I'm Not Crazy (En vivo en KEXP)",
 "s": 197,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "UtAbIAWjugY",
@@ -15509,7 +15472,7 @@
 "id": "TTZY4JWKwAA",
 "t": "15 15, live at the Prix Joséphine 2026 - ARTE Concert",
 "s": 338,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "bNUiBQTJw_o",
@@ -15555,7 +15518,7 @@
 "id": "WNH3c8_Gjzc",
 "t": "Grace Cummings - Fly A Kite (En vivo en KEXP)",
 "s": 269,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "nvV28qb8los",
@@ -15576,7 +15539,7 @@
 "id": "ZcKmgYIz2aY",
 "t": "\"Un réquiem alemán\" – Brahms revisitado por David Bobée y Laurence Equilbey – ARTE Concert",
 "s": 5187,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "maukzHU-i-4",
@@ -15622,7 +15585,7 @@
 "id": "PpC3Filq5Ek",
 "t": "Grace Cummings - ¡BRUJA! ¡BRUJA! ¡BRUJA! (En vivo en KEXP)",
 "s": 222,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "7tIC16OCb0k",
@@ -15643,7 +15606,7 @@
 "id": "RrSqQVBA_b4",
 "t": "Moha MMZ - ARTE Dans le Club - ARTE Concert",
 "s": 2384,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "xdT9a26qthI",
@@ -15689,7 +15652,7 @@
 "id": "hsv3pf6A8PA",
 "t": "Grace Cummings - Mi isla y yo (En vivo en KEXP)",
 "s": 277,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "BqClh8IvVMQ",
@@ -15710,7 +15673,7 @@
 "id": "a1eDCPuKn3k",
 "t": "Fatoumata Diawara - Festival de jazz de Leverkusen 2026 - ARTE Concert",
 "s": 4068,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "p4TXdrwv558",
@@ -15756,7 +15719,7 @@
 "id": "iOGsEY2Bl38",
 "t": "Grace Cummings - Bloodhorse! (En vivo en KEXP)",
 "s": 191,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "slpAIQlA2fQ",
@@ -15777,7 +15740,7 @@
 "id": "6p369sbEEZo",
 "t": "Tori Kelly - Baloise Session 2026 - ARTE Concert",
 "s": 3930,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "ZNuJUvgb-KE",
@@ -15823,7 +15786,7 @@
 "id": "XqRnlLE9ivc",
 "t": "Grace Cummings - FAKE (En vivo en KEXP)",
 "s": 272,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "vazkLbRTP8g",
@@ -15844,7 +15807,7 @@
 "id": "TKuZ0IRwSzk",
 "t": "In Extremo - M' era Luna 2026 - ARTE Concert",
 "s": 4508,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "jji29Dmmey0",
@@ -15890,7 +15853,7 @@
 "id": "9keYiV0-WNU",
 "t": "Grace Cummings - My God (En vivo en KEXP)",
 "s": 228,
-"p": 1797016914
+"p": 1797035126
 },
 {
 "id": "QbV_LwxmaOM",
@@ -15911,7 +15874,7 @@
 "id": "76C0opax6zg",
 "t": "Incognito - Festival de jazz de Leverkusen 2026 - ARTE Concert",
 "s": 6053,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "B-pngd1ZA1A",
@@ -15957,7 +15920,7 @@
 "id": "N5xsxi9FO5s",
 "t": "Messa - Presentación completa (En vivo en KEXP)",
 "s": 1767,
-"p": 1796930514
+"p": 1796948726
 },
 {
 "id": "JZ2g7tgJ-EY",
@@ -15978,7 +15941,7 @@
 "id": "m8uccMTdljM",
 "t": "23wa, live at the Prix Joséphine 2026 - ARTE Concert",
 "s": 533,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "vtq1FLytbow",
@@ -16024,7 +15987,7 @@
 "id": "9TgCpwCz7Mw",
 "t": "Messa - At Races (Live on KEXP)",
 "s": 377,
-"p": 1796930514
+"p": 1796948726
 },
 {
 "id": "MuON78nIJ8c",
@@ -16045,7 +16008,7 @@
 "id": "a3pubiMPTIc",
 "t": "The Brand New Heavies - Festival de jazz de Leverkusen 2026 - ARTE Concert",
 "s": 5071,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "OzDuxDIdLXc",
@@ -16091,7 +16054,7 @@
 "id": "d5G5jM_Dy5o",
 "t": "Messa - Reveal (Live on KEXP)",
 "s": 294,
-"p": 1796930514
+"p": 1796948726
 },
 {
 "id": "APOOfwImatw",
@@ -16112,7 +16075,7 @@
 "id": "OGe4qelr09c",
 "t": "The Psychotic Monks \"Vitamin C\" (Can Cover) by The Psychotic Monks - ARTE Concert",
 "s": 300,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "UPmCMQvCRbQ",
@@ -16158,7 +16121,7 @@
 "id": "lLCqYpcYnjo",
 "t": "Messa - The Dress (En vivo en KEXP)",
 "s": 497,
-"p": 1796930514
+"p": 1796948726
 },
 {
 "id": "g95qpG98gEc",
@@ -16179,7 +16142,7 @@
 "id": "aN5Fg_pjDgY",
 "t": "Calum Scott - Baloise Session 2026 - ARTE Concert",
 "s": 5273,
-"p": 1795980121
+"p": 1795998333
 },
 {
 "id": "w_fL_csWv24",
@@ -16225,7 +16188,7 @@
 "id": "0G5syXXbEDo",
 "t": "Messa - Immolation (En vivo en KEXP)",
 "s": 294,
-"p": 1796930514
+"p": 1796948726
 },
 {
 "id": "QcyhEOCMJ6g",
@@ -16246,7 +16209,7 @@
 "id": "y0CrLNH2sKg",
 "t": "BERWYN - Braths Sessions - ARTE Concert",
 "s": 661,
-"p": 1795375321
+"p": 1795393533
 },
 {
 "id": "X0hm1_35PWM",
@@ -16292,7 +16255,7 @@
 "id": "cM-Ys-qeERo",
 "t": "Sababa 5 - Full Performance (Live on KEXP)",
 "s": 2015,
-"p": 1796757714
+"p": 1796775926
 },
 {
 "id": "KTUaOkPaeR0",
@@ -16313,7 +16276,7 @@
 "id": "bSzd9OOA1ZI",
 "t": "Jowee Omicil, live at the Prix Joséphine 2026 - ARTE Concert",
 "s": 614,
-"p": 1795375321
+"p": 1795393533
 },
 {
 "id": "n1XGfKXJvJ8",
@@ -16354,7 +16317,7 @@
 "id": "DuHiIR2j3D0",
 "t": "Sababa 5 - Pur (LIVE ON KEXP)",
 "s": 239,
-"p": 1796757714
+"p": 1796775926
 },
 {
 "id": "a8S1zDsR5kM",
@@ -16375,7 +16338,7 @@
 "id": "9BwV1K2wQLY",
 "t": "Rick Astley - Baloise Session 2026 - ARTE Concert",
 "s": 4610,
-"p": 1795375321
+"p": 1795393533
 },
 {
 "id": "iJxTVrYTcGQ",
@@ -16416,7 +16379,7 @@
 "id": "R-eAAZ9FDQQ",
 "t": "Sababa 5 - Pouf (LIVE ON KEXP)",
 "s": 157,
-"p": 1796757714
+"p": 1796775926
 },
 {
 "id": "FtTMRIqmjFw",
@@ -16477,7 +16440,7 @@
 "id": "Dr6PTHXk__o",
 "t": "Sababa 5 - Bienvenue (Live on KEXP)",
 "s": 349,
-"p": 1796757714
+"p": 1796775926
 },
 {
 "id": "o-oeK-LVqoI",
@@ -16538,7 +16501,7 @@
 "id": "0CNUDKQP0r0",
 "t": "Sababa 5 - Ça va Ça va / Zingaro / I M (Live on KEXP)",
 "s": 619,
-"p": 1796757714
+"p": 1796775926
 },
 {
 "id": "F827iMjacfM",
@@ -16599,7 +16562,7 @@
 "id": "MDcDXzkODBI",
 "t": "The Animeros - Full Performance (Live on KEXP)",
 "s": 1238,
-"p": 1796671314
+"p": 1796689526
 },
 {
 "id": "feF0g6Z5Esc",
@@ -16660,7 +16623,7 @@
 "id": "d4Ahl66ZtP8",
 "t": "The Animeros - Danza de Los Saguaros (Live on KEXP)",
 "s": 169,
-"p": 1796671314
+"p": 1796689526
 },
 {
 "id": "Kp9jroKpcNU",
@@ -16721,7 +16684,7 @@
 "id": "tOyYlpvS79Q",
 "t": "The Animeros - Ponchote de Ritmo (Live on KEXP)",
 "s": 270,
-"p": 1796671314
+"p": 1796689526
 },
 {
 "id": "r8r-r8L2Sw8",
@@ -16782,7 +16745,7 @@
 "id": "ePSkkM3U2HU",
 "t": "The Animeros - La Camita (En vivo en KEXP)",
 "s": 213,
-"p": 1796671314
+"p": 1796689526
 },
 {
 "id": "7iXTAVW3Ejc",
@@ -16843,7 +16806,7 @@
 "id": "2ff94j7NKnQ",
 "t": "The Animeros - Mamba Mambo (Live on KEXP)",
 "s": 256,
-"p": 1796671314
+"p": 1796689526
 },
 {
 "id": "qC_BGCweA4Q",
@@ -16904,7 +16867,7 @@
 "id": "ZlzHXgDY2mU",
 "t": "Nick Hakim - Actuación completa (En vivo en KEXP)",
 "s": 1769,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "72tzkwZt7Rw",
@@ -16965,7 +16928,7 @@
 "id": "pFWY3SNIhaQ",
 "t": "Nick Hakim - I Can See (En vivo en KEXP)",
 "s": 321,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "RpWjVw3p-8k",
@@ -17026,7 +16989,7 @@
 "id": "GOuxL2xLhzc",
 "t": "Nick Hakim 01 La Razón",
 "s": 344,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "wqqmse0A5mA",
@@ -17087,7 +17050,7 @@
 "id": "KrMbLnCGEpY",
 "t": "Nick Hakim - Barii (En vivo en KEXP)",
 "s": 230,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "3K4TLcTWi4I",
@@ -17148,7 +17111,7 @@
 "id": "MtsKYpBKH1E",
 "t": "Nick Hakim - Know My Name (En vivo en KEXP)",
 "s": 296,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "F0IgmOGrci0",
@@ -17209,7 +17172,7 @@
 "id": "J5vFMnMvW78",
 "t": "Chanel Beads - Actuación completa (En vivo en KEXP)",
 "s": 1580,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "6WE5EoXeyQ4",
@@ -17270,7 +17233,7 @@
 "id": "69B5PdQnBSU",
 "t": "Chanel Beads - Tyler Richard (En vivo en KEXP)",
 "s": 191,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "fu4aUnTG2Iw",
@@ -17331,7 +17294,7 @@
 "id": "HwuEnJiV59E",
 "t": "Chanel Beads - Outside Your Life (Live on KEXP)",
 "s": 286,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "tZu8aZjhfdI",
@@ -17392,7 +17355,7 @@
 "id": "tn6ygtdJviQ",
 "t": "Chanel Beads - Canción para el mensajero (En vivo en KEXP)",
 "s": 190,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "pdYdZY_ZRUo",
@@ -17453,7 +17416,7 @@
 "id": "KrfgOz2lDAE",
 "t": "Chanel Beads - El cobarde olvida su pesadilla (En vivo en KEXP)",
 "s": 221,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "dPQPM8NS8eo",
@@ -17514,7 +17477,7 @@
 "id": "kHqrxX2aVy8",
 "t": "Chanel Beads - Urn (Live on KEXP)",
 "s": 335,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "U2LrguefuqY",
@@ -17575,7 +17538,7 @@
 "id": "xJ_bscYABVY",
 "t": "dälek - Presentación completa (En vivo en KEXP)",
 "s": 1621,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "xhVrVRtkaI0",
@@ -17636,7 +17599,7 @@
 "id": "DzbzJKVU4ak",
 "t": "dälek - Ever Somber (En vivo en KEXP)",
 "s": 311,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "gZXQJAvyvfA",
@@ -17697,7 +17660,7 @@
 "id": "I1pC1iQulrc",
 "t": "dälek - Ecos de... (En vivo en KEXP)",
 "s": 235,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "9u_pnVCiR7c",
@@ -17758,7 +17721,7 @@
 "id": "x0DqWSAg-J0",
 "t": "dälek - Decimation (Dis Nation) (Live on KEXP)",
 "s": 224,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "9TjF0s59mDQ",
@@ -17819,7 +17782,7 @@
 "id": "7rQOAjrGVIw",
 "t": "dälek - Better Than (En vivo en KEXP)",
 "s": 266,
-"p": 1796584914
+"p": 1796603126
 },
 {
 "id": "YgaK6B1usDA",
@@ -17880,7 +17843,7 @@
 "id": "7_0iN8skvJc",
 "t": "Hermanos Gutiérrez - Full Performance (Live on KEXP)",
 "s": 1683,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "QMY5yE6hyio",
@@ -17941,7 +17904,7 @@
 "id": "lBLAHe4CmbE",
 "t": "Hermanos Gutiérrez - Dios De La Paz (Live on KEXP)",
 "s": 154,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "sA1D1BHcTrE",
@@ -18002,7 +17965,7 @@
 "id": "kXxFrMOslNE",
 "t": "Hermanos Gutiérrez - Alma Mia (Live on KEXP)",
 "s": 204,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "fDcoe4vu2CM",
@@ -18063,7 +18026,7 @@
 "id": "L-vaq1xTPIM",
 "t": "Hermanos Gutiérrez - Los Ojos Del Cóndor (Live on KEXP)",
 "s": 369,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "olipGG7qByY",
@@ -18124,7 +18087,7 @@
 "id": "fJ7lbMkoqEY",
 "t": "Hermanos Gutiérrez - Los Andes (Live on KEXP)",
 "s": 232,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "2QwDb6v4FVA",
@@ -18185,7 +18148,7 @@
 "id": "C9ITPEU2CHo",
 "t": "Hermanos Gutiérrez - Canto Andino (Live on KEXP)",
 "s": 161,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "wR061jZahp4",
@@ -18246,7 +18209,7 @@
 "id": "tMJbTmNbeMc",
 "t": "Chat Pile - Full Performance (Live on KEXP)",
 "s": 1857,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "0MQuPGyJ8ho",
@@ -18307,7 +18270,7 @@
 "id": "NdBUsMpuuO0",
 "t": "Chat Pile - Family Funeral (En vivo en KEXP)",
 "s": 315,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "Zt65NTaEgbY",
@@ -18368,7 +18331,7 @@
 "id": "dqVI3REzKLE",
 "t": "Chat Pile - Dallas Beltway (En vivo en KEXP)",
 "s": 271,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "tKWv2dD28lA",
@@ -18429,7 +18392,7 @@
 "id": "3nM5NzcX1os",
 "t": "Chat Pile - Tropical Beaches, Inc. (En vivo en KEXP)",
 "s": 225,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "MCBW2qsmeOc",
@@ -18490,7 +18453,7 @@
 "id": "34HJsluhDOQ",
 "t": "Chat Pile - Funny Man (En vivo en KEXP)",
 "s": 226,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "tTJhecxHTC4",
@@ -18551,7 +18514,7 @@
 "id": "AX5puxAsFuI",
 "t": "Chat Pile - Pen I S Mall (Live on KEXP)",
 "s": 294,
-"p": 1795980114
+"p": 1795998326
 },
 {
 "id": "G63mWTzen1Q",
@@ -20035,7 +19998,7 @@
 "id": "clCGRIznpQs",
 "t": "What Cuba’s Hunger Crisis Looks Like Under Trump’s Fuel Blockade",
 "s": 258,
-"p": 1797448910
+"p": 1797467121
 },
 {
 "id": "VRtwUd0jwZA",
@@ -20065,7 +20028,7 @@
 "id": "aMUMhrKieu0",
 "t": "Lamorne Morris califica lasañas | Battle Bites",
 "s": 437,
-"p": 1797448922
+"p": 1797380731
 },
 {
 "id": "1MNtfa4Vz3A",
@@ -20131,7 +20094,7 @@
 "id": "5AR4RNu0478",
 "t": "Videos Show ICE Keeps Chasing Cars. The Agency Keeps Denying It.",
 "s": 1003,
-"p": 1797016910
+"p": 1797035121
 },
 {
 "id": "XYDRMyo50eY",
@@ -20143,7 +20106,7 @@
 "id": "cqTCuAQdMyg",
 "t": "Los clubes de motociclistas más peligrosos de Estados Unidos | Hells Angels: En guerra (Episodio 4)",
 "s": 2682,
-"p": 1796844115
+"p": 1796862325
 },
 {
 "id": "zYLb-NUa4eE",
@@ -20160,7 +20123,7 @@
 "id": "K6OHJArs8iU",
 "t": "Una niña fue a hacer la compra: ahora dos chefs deben preparar un postre navideño",
 "s": 959,
-"p": 1797103322
+"p": 1797121531
 },
 {
 "id": "r8fCHfCYDM8",
@@ -20219,13 +20182,13 @@
 "id": "U26Ps1b-kuU",
 "t": "Se fue a ANDORRA por los IMPUESTOS… ¿vive mejor que en ESPAÑA?",
 "s": 4075,
-"p": 1796584907
+"p": 1796603117
 },
 {
 "id": "qkTzdt3UIMU",
 "t": "What If Being Single Is the Happy Ending?",
 "s": 2954,
-"p": 1796844110
+"p": 1796862321
 },
 {
 "id": "_XmkT6CEWUA",
@@ -20237,7 +20200,7 @@
 "id": "duubi6pgZfM",
 "t": "Cómo los Mongols desafiaron a los Hells Angels y a la Mafia Mexicana | Hells Angels: En guerra (E...",
 "s": 2677,
-"p": 1795980115
+"p": 1795998325
 },
 {
 "id": "8p9Ba2fvizM",
@@ -20254,7 +20217,7 @@
 "id": "DmyX35QEXZI",
 "t": "Oklahoma podría tener la mejor comida reconfortante de Estados Unidos | Mi estado, mi plato",
 "s": 192,
-"p": 1796584922
+"p": 1796603131
 },
 {
 "id": "wynxywGRI4s",
@@ -20306,25 +20269,25 @@
 "id": "BINjzWr2B40",
 "t": "Breaking Down My $150,000 Income in Queens, New York City | The Pay Check",
 "s": 830,
-"p": 1797362505
+"p": 1797294315
 },
 {
 "id": "NoJTVctugkM",
 "t": "¿Cuánto DINERO tiene AHORRADO la gente en BARCELONA?",
 "s": 1230,
-"p": 1796584907
+"p": 1796603117
 },
 {
 "id": "KJBqxfYdtqA",
 "t": "What Amanda Seyfried Was Really Thinking During ‘You Can See Everything’",
 "s": 1588,
-"p": 1796757710
+"p": 1796775921
 },
 {
 "id": "ldmIpC5tqqw",
 "t": "Por qué sentimos tanta nostalgia por las luces de Navidad clásicas",
 "s": 658,
-"p": 1797339317
+"p": 1797380723
 },
 {
 "id": "nYYY0aDfy8g",
@@ -20346,7 +20309,7 @@
 "id": "9FxjT-Ix-Ik",
 "t": "¿Es vegano? Comidas reconfortantes y acogedoras",
 "s": 588,
-"p": 1796584922
+"p": 1796603131
 },
 {
 "id": "yD5jWchlMJU",
@@ -20397,25 +20360,25 @@
 "id": "XxTvJbD2w8Y",
 "t": "I Visited The Vast Meta Data Center Dividing Local Opinion | View From Above",
 "s": 2245,
-"p": 1797189705
+"p": 1797207915
 },
 {
 "id": "Kv8pjpmqXeM",
 "t": "Un ROLEX sí, un PISO no: así vive la CLASE MEDIA en España",
 "s": 1272,
-"p": 1795980107
+"p": 1795998317
 },
 {
 "id": "7uE8ElAMn5Y",
 "t": "The Truth About Trump’s $1.4 Billion Crypto Empire",
 "s": 3866,
-"p": 1796584910
+"p": 1796603121
 },
 {
 "id": "B_Z-1QjKLc4",
 "t": "El significado real en el mundo ficticio de GTA VI | The Gray Area",
 "s": 3892,
-"p": 1797276112
+"p": 1797294323
 },
 {
 "id": "RCL7vC8_m7w",
@@ -20437,7 +20400,7 @@
 "id": "3nPOkOq8b88",
 "t": "Little Debbie-Inspired Christmas Tree Cakes",
 "s": 272,
-"p": 1796584922
+"p": 1796603131
 },
 {
 "id": "pNfgQ-KqHR4",
@@ -20454,7 +20417,7 @@
 "id": "iNGzdhMtw80",
 "t": "La siguiente fase de la IA ya está aquí. ¿Está listo su negocio? | Fast Company",
 "s": 1333,
-"p": 1796671327
+"p": 1796689535
 },
 {
 "id": "_dCzY4jNK2E",
@@ -20488,25 +20451,25 @@
 "id": "JySJYLNCUXo",
 "t": "Why Americans Can't Afford To Die | So Expensive",
 "s": 1376,
-"p": 1797103305
+"p": 1797121515
 },
 {
 "id": "G4pP_pu-1bU",
 "t": "La CRUDA REALIDAD de EMIGRAR a SUIZA en 2026",
 "s": 4184,
-"p": 1795375307
+"p": 1795393517
 },
 {
 "id": "Gx4ds5GatZk",
 "t": "ICE Deported Their Mom to a Country She’d Never Been To",
 "s": 211,
-"p": 1796584910
+"p": 1796603121
 },
 {
 "id": "nhMIXoVRv5E",
 "t": "¿Qué les debemos a nuestros padres? | The Gray Area",
 "s": 2952,
-"p": 1797016912
+"p": 1797035123
 },
 {
 "id": "fXYodLK8j5Q",
@@ -20528,7 +20491,7 @@
 "id": "0SZWRVzBREQ",
 "t": "Duelo de bocados con el elenco de Yellowjackets",
 "s": 787,
-"p": 1796584922
+"p": 1796603131
 },
 {
 "id": "LqdgTsCjrJk",
@@ -20545,7 +20508,7 @@
 "id": "PyYX8nMRZU8",
 "t": "Mona Chalabi sobre por qué todos sienten inseguridad con su dinero | Fast Company",
 "s": 3951,
-"p": 1796584927
+"p": 1796603135
 },
 {
 "id": "z-EJYA5HYqw",
@@ -20565,7 +20528,7 @@
 },
 {
 "id": "w78xMLVEj5I",
-"t": "Inside Beverly Downen's Baldur's Gate Armor Build",
+"t": "Adam Savage Inspects an Incredible Baldur's Gate 3 Cosplay!",
 "s": 1178,
 "p": 1797260425
 },
@@ -20579,7 +20542,7 @@
 "id": "MpNQWQQeMaI",
 "t": "How Unlocking The Power Of AI Can Create Zero Distance To The Patient",
 "s": 323,
-"p": 1797103305
+"p": 1797035115
 },
 {
 "id": "IiovWmULhus",
@@ -20590,13 +20553,13 @@
 "id": "NhhNU5EHok4",
 "t": "Defending Aden, Yemen’s Holdout Against the Houthis",
 "s": 222,
-"p": 1795980110
+"p": 1795998321
 },
 {
 "id": "tFHOzuW8Fio",
 "t": "Vancouverism, explicado",
 "s": 569,
-"p": 1796930512
+"p": 1796948723
 },
 {
 "id": "nBZBfJcvAPs",
@@ -20618,7 +20581,7 @@
 "id": "6Zw9mTpeX_U",
 "t": "Un niño eligió los ingredientes: ¿podrán dos chefs preparar el banquete otoñal definitivo?",
 "s": 767,
-"p": 1795375322
+"p": 1795393531
 },
 {
 "id": "vpn48TGRBeA",
@@ -20635,7 +20598,7 @@
 "id": "6Zi6NSD2hFU",
 "t": "Por qué un gemelo digital de ciclo de vida es el futuro de la infraestructura | Fast Company",
 "s": 1133,
-"p": 1796584927
+"p": 1796603135
 },
 {
 "id": "ttPaV8W4OcQ",
@@ -20646,7 +20609,7 @@
 "id": "P3XCPywlXBI",
 "t": "Cómo hacer un radiocasete inteligente de 20 dólares",
 "s": 511,
-"p": 1796066530
+"p": 1796084737
 },
 {
 "id": "GTl001mDa5A",
@@ -20670,7 +20633,7 @@
 "id": "47MF7lN5BrQ",
 "t": "How Christmas Bells Are Made | Small Business",
 "s": 651,
-"p": 1797016905
+"p": 1796948715
 },
 {
 "id": "zxLaxj_9ClA",
@@ -20681,13 +20644,13 @@
 "id": "W4q9KCe3zMM",
 "t": "A Palestinian American Critiques Our Headlines",
 "s": 779,
-"p": 1795980110
+"p": 1795998321
 },
 {
 "id": "K4ebQeLcWLY",
 "t": "¿Cuánto dinero necesitas realmente? (ft. Elizabeth Wilkins) | Best of Luck con Kyla Scanlon",
 "s": 3413,
-"p": 1796757712
+"p": 1796775923
 },
 {
 "id": "zbZFC6X2Sdw",
@@ -20725,7 +20688,7 @@
 "id": "aCgXujAF7DE",
 "t": "Por qué esta tipografía se siente tan millennial",
 "s": 231,
-"p": 1796584927
+"p": 1796603135
 },
 {
 "id": "A48Xf8i3pZI",
@@ -20759,7 +20722,7 @@
 "id": "nIfg0JPcNqA",
 "t": "How Porsche's $2 Billion Factory Paints 600 Cars A Day | AI In Action",
 "s": 728,
-"p": 1796757705
+"p": 1796775915
 },
 {
 "id": "njghcNsYcmY",
@@ -20770,13 +20733,13 @@
 "id": "H5-OqZSicDU",
 "t": "The U.A.E. Quietly Built Two Bases in Somalia. Now the U.S. Is Eyeing Them.",
 "s": 294,
-"p": 1795375310
+"p": 1795393521
 },
 {
 "id": "wFPjQ0QD6bw",
 "t": "El desafío espiritual y moral de la IA | The Gray Area",
 "s": 3087,
-"p": 1796671312
+"p": 1796689523
 },
 {
 "id": "h9XNPZZK7Rk",
@@ -20814,7 +20777,7 @@
 "id": "wYgfyE_khFk",
 "t": "La tipografía Round Condensed es lo más millennial que existe porque es condenadamente optimista ...",
 "s": 231,
-"p": 1796584927
+"p": 1796603135
 },
 {
 "id": "Qv0fOAYZ1rQ",
@@ -20848,7 +20811,7 @@
 "id": "R7LZ-v1v6Lo",
 "t": "Why WorldHotels Is Betting Big On The Future Of Travel",
 "s": 198,
-"p": 1796584905
+"p": 1796603115
 },
 {
 "id": "9hwpIAlxviA",
@@ -20864,7 +20827,7 @@
 "id": "NbvuDgxnTRg",
 "t": "El orden mundial post-Estados Unidos y post-Trump | The Gray Area",
 "s": 2636,
-"p": 1796584912
+"p": 1796603123
 },
 {
 "id": "GhX-yry1L6Q",
@@ -20902,7 +20865,7 @@
 "id": "djCaosIo8E4",
 "t": "Cómo Tyra Banks convirtió 'Modelland' de un fracaso en un feroz segundo acto | Fast Company",
 "s": 2727,
-"p": 1796584927
+"p": 1796603135
 },
 {
 "id": "C2EP9xEHkeo",
@@ -20936,7 +20899,7 @@
 "id": "78t7VrFCBIM",
 "t": "How I Survive In NYC Making $2,300 A Month Busking | The Pay Check",
 "s": 800,
-"p": 1796584905
+"p": 1796603115
 },
 {
 "id": "GH9PKpJ5SAc",
@@ -20952,7 +20915,7 @@
 "id": "7liX4xtQw9k",
 "t": "Tienes más tiempo del que crees (ft. Ben Cahn y Emil DeRosa) | Best of Luck con Kyla Scanlon",
 "s": 2873,
-"p": 1796584912
+"p": 1796603123
 },
 {
 "id": "3JHLl7ppYaA",
@@ -20990,7 +20953,7 @@
 "id": "X6dhQGMSeVs",
 "t": "Karl-Anthony Towns juega un partido más grande fuera de la cancha | Fast Company",
 "s": 219,
-"p": 1796584927
+"p": 1796603135
 },
 {
 "id": "JsOtCzJz8wM",
@@ -21024,7 +20987,7 @@
 "id": "2QH7N6cJ5Qo",
 "t": "How Japan Turns Toxic Plants Into 'Miracle Noodles'",
 "s": 888,
-"p": 1795980105
+"p": 1795998315
 },
 {
 "id": "t57XJR9e_pc",
@@ -21040,7 +21003,7 @@
 "id": "3MUBLhWdBro",
 "t": "La IA se comió las matemáticas",
 "s": 3009,
-"p": 1795980112
+"p": 1795998323
 },
 {
 "id": "7r316WW5nCM",
@@ -21078,7 +21041,7 @@
 "id": "8vqMdkYibcU",
 "t": "La tecnología para desastres ofrece una ventaja | Fast Company",
 "s": 1225,
-"p": 1795980127
+"p": 1795998335
 },
 {
 "id": "KyIJRbBPzHg",
@@ -21112,7 +21075,7 @@
 "id": "KOS2z8mnupw",
 "t": "How 70, 80, And 90-Year Olds Compete For Gold At The Senior Games",
 "s": 1550,
-"p": 1795980105
+"p": 1795998315
 },
 {
 "id": "oJvBQQbe_9s",
@@ -21128,7 +21091,7 @@
 "id": "X9hUgEy__ZE",
 "t": "La paradoja de los agentes latinos de ICE",
 "s": 624,
-"p": 1795980112
+"p": 1795998323
 },
 {
 "id": "5quhKYyEK0E",
@@ -21187,7 +21150,7 @@
 "id": "BlXIeqYsa6I",
 "t": "Adam Savage Builds a Rube Goldberg Machine!",
 "s": 2040,
-"p": 1796671335
+"p": 1796689541
 },
 {
 "id": "AdJkqGo_9Qk",
@@ -21199,7 +21162,7 @@
 "id": "l-Qm2FvOXa8",
 "t": "How Recycling Your Fast Fashion Is Risking Lives | Risky Business",
 "s": 960,
-"p": 1795375305
+"p": 1795393515
 },
 {
 "id": "P_qz-dt93Hg",
@@ -21215,7 +21178,7 @@
 "id": "LOPbztZftWE",
 "t": "Por qué Chris Van Hollen quiere reemplazar a Chuck Schumer | America, Actually",
 "s": 1453,
-"p": 1795980112
+"p": 1795998323
 },
 {
 "id": "MsK-z-N8Nb0",
@@ -21274,7 +21237,7 @@
 "id": "v3zaBcieYhg",
 "t": "Movies Adam Savage Wishes He Could See Again for the First Time",
 "s": 769,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "dcU2idUSRAA",
@@ -21284,8 +21247,7 @@
 {
 "id": "3tzsuxfHeAU",
 "t": "I Quit My 9-5 To Start A Soap Business. I'm On Track To Make $175,000",
-"s": 511,
-"p": 1795375305
+"s": 511
 },
 {
 "id": "xuFn36sGx6U",
@@ -21301,7 +21263,7 @@
 "id": "KeRRQsHc8z4",
 "t": "Tienes permiso para cambiar tus sueños (con Hank Green) | Best of Luck con Kyla Scanlon",
 "s": 3073,
-"p": 1795980112
+"p": 1795998323
 },
 {
 "id": "38r14UAaEv8",
@@ -21357,7 +21319,7 @@
 "id": "9CX6Sx_Z3ow",
 "t": "Adam Savage Tried Using AI in His Art. Here Are His Thoughts",
 "s": 666,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "-oJh_0Wb-go",
@@ -21383,7 +21345,7 @@
 "id": "5E1XYAxTmvI",
 "t": "Cómo un ex rehén perdonó a sus captores | The Gray Area",
 "s": 2780,
-"p": 1795980112
+"p": 1795998323
 },
 {
 "id": "KXphHsO821Q",
@@ -21439,7 +21401,7 @@
 "id": "Ns04U_LTGvQ",
 "t": "Why Adam Savage was Stunned by this 3D Print",
 "s": 2140,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "5zduXt1UQ8Y",
@@ -21465,7 +21427,7 @@
 "id": "JpCFZNcVjFs",
 "t": "Fuimos en busca del próximo presidente demócrata | America, Actually",
 "s": 1750,
-"p": 1795375312
+"p": 1795393523
 },
 {
 "id": "fDgvk_VZvzg",
@@ -21521,7 +21483,7 @@
 "id": "JMRtYMCPfuo",
 "t": "The Surprising Materials Hidden Inside Degas' Little Dancer",
 "s": 732,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "e-lL8hlZoXc",
@@ -21602,7 +21564,7 @@
 "id": "O3kXgdjNmHQ",
 "t": "How Marvel's Life-Size Infinity Gauntlet Was Made",
 "s": 1331,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "iIvl78qm9dw",
@@ -21683,7 +21645,7 @@
 "id": "L0MBFZIDsUo",
 "t": "Indiana Jones' Grail Props Finally Surface",
 "s": 1278,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "-7KfhmvkJkI",
@@ -21764,7 +21726,7 @@
 "id": "77j7HD_VH-A",
 "t": "Adam Savage's Favorite Things of 2026!",
 "s": 1538,
-"p": 1796584935
+"p": 1796603141
 },
 {
 "id": "JMDM_8pmOXw",
@@ -21830,7 +21792,7 @@
 "id": "_wi5gkVM-Pw",
 "t": "Me imprimí en 3D para hacer esta tarea por mí",
 "s": 829,
-"p": 1797535329
+"p": 1797553536
 },
 {
 "id": "EQJfDLENYnU",
@@ -21846,7 +21808,7 @@
 "id": "2Va7kExh6PM",
 "t": "Adam Savage’s Golden Rule for Shop Scrap Bins",
 "s": 669,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "HEMlIn6MDD8",
@@ -21927,7 +21889,7 @@
 "id": "u0n2MO91teU",
 "t": "The Skill That Accidentally Made Adam Savage Ambidextrous",
 "s": 641,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "lU-Eya4ZoYU",
@@ -22008,7 +21970,7 @@
 "id": "bcw9uV0t5Mc",
 "t": "The Odd Item(s) Adam Savage Never Travels Without",
 "s": 529,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "xsxkjcn01E0",
@@ -22089,7 +22051,7 @@
 "id": "qOelXBLzQbI",
 "t": "The Race to Digitize Millions of Analog Tapes (at Library of Congress)",
 "s": 1386,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "zlBIWbEPKQc",
@@ -22170,7 +22132,7 @@
 "id": "GHBobFO0rGc",
 "t": "Inside LAIKA Studios' 3D Printing Factory",
 "s": 1840,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "BpFICzqZM88",
@@ -22251,7 +22213,7 @@
 "id": "m9byODr2v0g",
 "t": "Bambu Lab P3C 3D Printer Review",
 "s": 1199,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "rRtGxJSCGCI",
@@ -22332,7 +22294,7 @@
 "id": "zH9hpYjcDz0",
 "t": "When a Film Prop Can Pass for an Original",
 "s": 913,
-"p": 1795980135
+"p": 1795998341
 },
 {
 "id": "Sdutcv1adDA",
@@ -22413,7 +22375,7 @@
 "id": "hOZuuVVkz3Y",
 "t": "This Myth Was SO Stressful to Film on MythBusters",
 "s": 538,
-"p": 1795375335
+"p": 1795393541
 },
 {
 "id": "PxDzmnLov10",
@@ -22494,7 +22456,7 @@
 "id": "RsvgtjYgWUI",
 "t": "Adam Savage on Modern Tools He Wishes He Had Earlier",
 "s": 507,
-"p": 1795375335
+"p": 1795393541
 },
 {
 "id": "qk8pNOtZhaU",
@@ -22660,7 +22622,7 @@
 "id": "k8L9knyPXhs",
 "t": "Cómo hacer un cambio de motor sencillo en 48 horas",
 "s": 1819,
-"p": 1797621737
+"p": 1797639942
 },
 {
 "id": "Aaj6INQWA_8",
@@ -24706,7 +24668,7 @@
 "id": "O2ta3YaR7gs",
 "t": "10 hábitos que desearía haber adoptado hace 10 años",
 "s": 1034,
-"p": 1797758537
+"p": 1797776742
 },
 {
 "id": "vgA0CE7XP2k",
@@ -27648,7 +27610,7 @@
 },
 {
 "id": "GZ5yON9Bhpk",
-"t": "Big New Announcement with Anthropic's Dario Amodei (EXCLUSIVE)",
+"t": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
 "s": 3597,
 "p": 1797527352
 },
@@ -27738,7 +27700,7 @@
 "id": "my-iJ1aQWM8",
 "t": "Lo mejor de All Things Mobile: ¿Fue 2026 nuestro año más ajetreado? (Maratón de video)",
 "s": 2144,
-"p": 1797276124
+"p": 1797294334
 },
 {
 "id": "YkEwyFpxWFc",
@@ -27761,7 +27723,7 @@
 "id": "rmq92Y_-9PE",
 "t": "Robots que rompen récords: el año de los humanoides",
 "s": 237,
-"p": 1797189724
+"p": 1797207934
 },
 {
 "id": "1LRvMRC_pfY",
@@ -27783,7 +27745,7 @@
 "id": "4R-6NPTbJkk",
 "t": "Productos de Apple que llegarán en 2027: ¡gafas, robots y iPhone 20!",
 "s": 397,
-"p": 1797016924
+"p": 1797035134
 },
 {
 "id": "eNkxTjirY-Q",
@@ -27805,7 +27767,7 @@
 "id": "MhmAyljIo4s",
 "t": "Probé los nuevos lentes con IA de Google: cómo se comparan con los de Meta",
 "s": 715,
-"p": 1796930524
+"p": 1796948734
 },
 {
 "id": "yWgHx0HE8m8",
@@ -27827,7 +27789,7 @@
 "id": "d5ARF4wHE0I",
 "t": "Dentro de la transmisión secreta de la NFL en Amazon",
 "s": 630,
-"p": 1796930524
+"p": 1796948734
 },
 {
 "id": "GjDlPhwsdCs",
@@ -27849,7 +27811,7 @@
 "id": "TFEo0XX-PEA",
 "t": "Dentro del auge de la neurotecnología de consumo | Tech Today",
 "s": 357,
-"p": 1796930524
+"p": 1796862334
 },
 {
 "id": "HKJC84RLhyU",
@@ -27871,7 +27833,7 @@
 "id": "LxiPE6gcVyY",
 "t": "Final de combate de robots REK",
 "s": 278,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "K-o0r2zSgCE",
@@ -27892,7 +27854,7 @@
 "id": "VPQEG8AUinc",
 "t": "Los mejores accesorios para MacBook Neo e iPhone que probé este año",
 "s": 577,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "XfGEMCb6BQU",
@@ -27913,7 +27875,7 @@
 "id": "m1wB2DVKxhg",
 "t": "Reunión de accionistas de Tesla 2026: Todos los anuncios importantes en 8 minutos",
 "s": 483,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "0g97kzzldgw",
@@ -27934,7 +27896,7 @@
 "id": "ra2AqnezNcY",
 "t": "Testimonio de Jensen Huang ante el Senado: Mira los momentos destacados en 20 minutos",
 "s": 1227,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "C0gErQtnNFE",
@@ -27955,7 +27917,7 @@
 "id": "0okL3jDeOcE",
 "t": "Los mejores juguetes tecnológicos para cada niño en tu lista de regalos | Horario de oficina para...",
 "s": 711,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "0HlLwG2xN_c",
@@ -27976,7 +27938,7 @@
 "id": "9DMFTUEn9Q0",
 "t": "Todas las grandes novedades de Nvidia GTC DC 2026 en 12 minutos",
 "s": 725,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "p60I9LNHNxg",
@@ -27997,7 +27959,7 @@
 "id": "Wdbf0-gq6Hg",
 "t": "Saqué el Xiaomi 18 Pro Max a caminar por París para tomar fotos y me encantaron los resultados",
 "s": 606,
-"p": 1796584924
+"p": 1796603134
 },
 {
 "id": "kr3iXUcNt2g",
@@ -28018,7 +27980,7 @@
 "id": "b4kY0knwvrI",
 "t": "Los mejores regalos tecnológicos para las fiestas: plegables, teléfonos de $449 y relojes intelig...",
 "s": 927,
-"p": 1795980124
+"p": 1795998334
 },
 {
 "id": "LOn-mmezykQ",
@@ -28039,7 +28001,7 @@
 "id": "u0FYoYfrFzs",
 "t": "Los únicos 3 relojes inteligentes que vale la pena comprar en 2026",
 "s": 554,
-"p": 1795980124
+"p": 1795998334
 },
 {
 "id": "iX6w1P60m8M",
@@ -28055,7 +28017,7 @@
 "id": "Ov_QmM3lS7s",
 "t": "8 Hours of iPhone Duo Fold-a-Phone ASMR",
 "s": 28835,
-"p": 1795375324
+"p": 1795393534
 },
 {
 "id": "qmQ_lQOBdq4",
@@ -28846,7 +28808,7 @@
 "id": "RCTYyo82UAA",
 "t": "Qualcomm Snapdragon Summit 2026: Todo lo anunciado en 15 minutos",
 "s": 923,
-"p": 1797793624
+"p": 1797811834
 },
 {
 "id": "rU9aqBv0YdY",
@@ -29549,7 +29511,7 @@
 "id": "uOwXisPtU-0",
 "t": "Housing crisis despite empty homes | DW Documentary",
 "s": 1712,
-"p": 1796757733
+"p": 1796775945
 },
 {
 "id": "2lS2AZC6g4k",
@@ -29583,7 +29545,7 @@
 "id": "Mtc413WusxA",
 "t": "Renaturing a river - Can the Lech be brought back to life? | DW Documentary",
 "s": 1621,
-"p": 1796584933
+"p": 1796603145
 },
 {
 "id": "AS02Q4v7rVs",
@@ -29616,7 +29578,7 @@
 "id": "SBqa2Plno8A",
 "t": "Brazil: The power of the evangelicals | DW Documentary",
 "s": 3062,
-"p": 1796584933
+"p": 1796603145
 },
 {
 "id": "OA_Add6mdhE",
@@ -29649,7 +29611,7 @@
 "id": "KH35GrWN9Gg",
 "t": "Confessions of a money launderer | DW Documentary",
 "s": 2592,
-"p": 1796584933
+"p": 1796603145
 },
 {
 "id": "3u2ABgMyGz0",
@@ -29682,7 +29644,7 @@
 "id": "p-OZbIDCFJA",
 "t": "The Fichtelberg sell-off - Balancing tradition, money and power | DW Documentary",
 "s": 2576,
-"p": 1796584933
+"p": 1796603145
 },
 {
 "id": "8uOk_VVei9Q",
@@ -29713,7 +29675,7 @@
 "id": "Vy1i8-kOCPg",
 "t": "From overwhelm to hope - Families struggling for support with disabilities | DW Documentary",
 "s": 3162,
-"p": 1796584933
+"p": 1796603145
 },
 {
 "id": "OBIR9rbxOmk",
@@ -29744,7 +29706,7 @@
 "id": "bmYc2hUcxaM",
 "t": "Flashpoint North Atlantic: The Faroe Islands and the Arctic power struggle | DW Documentary",
 "s": 1661,
-"p": 1796584933
+"p": 1796603145
 },
 {
 "id": "12QG748LZkM",
@@ -29775,7 +29737,7 @@
 "id": "SN_JTajRpBo",
 "t": "Young Roma - Between heritage and future | DW Documentary",
 "s": 1702,
-"p": 1795980133
+"p": 1795998345
 },
 {
 "id": "MwWt8RLbejE",
@@ -29806,7 +29768,7 @@
 "id": "IJmCmU8XZQs",
 "t": "Inside Gaza - Journalists in the danger zone | DW Documentary",
 "s": 3501,
-"p": 1795980133
+"p": 1795998345
 },
 {
 "id": "vqphgWu1Is8",
@@ -29837,7 +29799,7 @@
 "id": "hB7dGK8kbC4",
 "t": "Private jets - How the richest travel | DW Documentary",
 "s": 3072,
-"p": 1795980133
+"p": 1795998345
 },
 {
 "id": "k1lF_BnUw_w",
@@ -29868,7 +29830,7 @@
 "id": "sNQ64HKouOw",
 "t": "Domestic violence and psychological terror | DW Documentary",
 "s": 2632,
-"p": 1795980133
+"p": 1795998345
 },
 {
 "id": "-1l5JBOUJGM",
@@ -29899,7 +29861,7 @@
 "id": "GC7w_HFW64I",
 "t": "Space power struggle: Is a new space race looming? | DW Documentary",
 "s": 1686,
-"p": 1795980133
+"p": 1795998345
 },
 {
 "id": "sry4IpUeOvc",
@@ -29930,7 +29892,7 @@
 "id": "k0qYVy8Qc2Q",
 "t": "From the Netherlands to Colombia - Tanja's fight in the FARC | DW Documentary",
 "s": 5146,
-"p": 1795375333
+"p": 1795393545
 },
 {
 "id": "tfiCYtDmHrU",
@@ -29961,7 +29923,7 @@
 "id": "2I4qMBiK6hg",
 "t": "AI out of control? - Why Artificial Intelligence experts are sounding the alarm | DW Documentary",
 "s": 5332,
-"p": 1795375333
+"p": 1795393545
 },
 {
 "id": "zHwXdPV_-Gg",
@@ -31693,7 +31655,7 @@
 "id": "6TEFZmaQUMU",
 "t": "Eduard Fernández: Del mimo a ganar los goya | #LaRevuelta 16.12.2026",
 "s": 1378,
-"p": 1797535333
+"p": 1797553544
 },
 {
 "id": "spY_9p3uWSo",
@@ -31711,7 +31673,7 @@
 "id": "iNsqHYFHul4",
 "t": "Metrika viene con sus demonias | #LaRevuelta 16.12.2026",
 "s": 1352,
-"p": 1797535333
+"p": 1797553544
 },
 {
 "id": "pgRAxneRq_s",
@@ -31729,7 +31691,7 @@
 "id": "1z4hJK9CUO8",
 "t": "Bayona dirige la entrevista | #LaRevuelta 14.12.2026",
 "s": 1116,
-"p": 1797362533
+"p": 1797380744
 },
 {
 "id": "C5JimplUseI",
@@ -31747,7 +31709,7 @@
 "id": "Rw62Nae0KsY",
 "t": "El reparto de la sociedad de la nieve va más allá | #LaRevuelta 14.12.2026",
 "s": 1607,
-"p": 1797362533
+"p": 1797380744
 },
 {
 "id": "efHUoMgCT6s",
@@ -31765,13 +31727,13 @@
 "id": "5Hxkep9i3Nk",
 "t": "GTA VI: La Revuelta Edition | #LaRevuelta 10.12.2026",
 "s": 1098,
-"p": 1797016933
+"p": 1797035144
 },
 {
 "id": "8eKRl3d0djM",
 "t": "Gianmarco Soresi Stand-Up: ChatGPT, Musical Theater Major | The Tonight Show Starring Jimmy Fallon",
 "s": 376,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "-7qOHVEoKR0",
@@ -31783,13 +31745,13 @@
 "id": "o6tuSvkNXHs",
 "t": "Supersubmarina vuelve a los escenarios | #LaRevuelta 10.12.2026",
 "s": 1345,
-"p": 1797016933
+"p": 1797035144
 },
 {
 "id": "RcfXAfckyHg",
 "t": "Letitia Wright Reveals the Avengers: Doomsday Audience Was \"Literally Speechless\" at Film's Premiere",
 "s": 419,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "ckBP_Wx-R-4",
@@ -31801,13 +31763,13 @@
 "id": "4r2kofF8i_0",
 "t": "Nativel Preciado repasa los últimos 50 años de la historia de España | #LaRevuelta 09.12.2026",
 "s": 1742,
-"p": 1796930533
+"p": 1796948744
 },
 {
 "id": "rcouo4oBwRo",
 "t": "Jason Momoa Invented a New Comfort Food Called \"Eggs on Eggs,\" Filmed Dune: Part Three with His Son",
 "s": 488,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "4ZWU4xwzejY",
@@ -31819,13 +31781,13 @@
 "id": "wnE0WWnjncg",
 "t": "Nos han contado la dictadura de franco | #LaRevuelta 09.12.2026",
 "s": 452,
-"p": 1796930533
+"p": 1796948744
 },
 {
 "id": "q5we0FsKkSM",
 "t": "Tonight Show Stocking Stuffers 2026: Therabody TheraFace Mask | The Tonight Show",
 "s": 91,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "Zdrwm2rkIow",
@@ -31837,13 +31799,13 @@
 "id": "ktVBOH34yJo",
 "t": "Los dientes perfectos de Adriana Torrebejano | #LaRevuelta 08.12.2026",
 "s": 818,
-"p": 1796844133
+"p": 1796862344
 },
 {
 "id": "44asD-k1p8g",
 "t": "8 Days of Christmas Sweaters 2026: Day 7 | The Tonight Show Starring Jimmy Fallon",
 "s": 183,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "Fkb1EQhPdPU",
@@ -31855,307 +31817,307 @@
 "id": "rOvQNwaHbmk",
 "t": "Carlos Castillo: El salvador de las especies en peligro de extinción | #LaRevuelta 08.12.2026",
 "s": 818,
-"p": 1796844133
+"p": 1796862344
 },
 {
 "id": "0SrIcMPo5Cc",
 "t": "Robert Downey Jr. and the Avengers Read 'Twas the Night Before Doomsday | The Tonight Show",
 "s": 116,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "WrCshg2H3Y8",
 "t": "Chris Evans & Chris Hemsworth on Avengers: Doomsday & They Surprise a Family with a Holiday Photo!",
 "s": 1017,
-"p": 1797362531
+"p": 1797380743
 },
 {
 "id": "Uu_PX9amthM",
 "t": "Lionel Corral: la relación padre e hijo más peculiar | #LaRevuelta 07.12.2026",
 "s": 1547,
-"p": 1796757733
+"p": 1796775944
 },
 {
 "id": "3PhHtSait1c",
 "t": "Trump Declares Iran Is \"On the Balls of Their Ass\" and America Is \"On Incline\" During G20 Summit",
 "s": 486,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "ihtoO5-UbWg",
 "t": "Trump Forces World Leaders to Visit His Golf Course, Brags Nonstop & Marital Tension with Melania?",
 "s": 861,
-"p": 1797362531
+"p": 1797380743
 },
 {
 "id": "S5mS7hBRKsE",
 "t": "Candela Peña se viste de azul por el nuevo gobierno | #LaRevuelta 07.12.2026",
 "s": 763,
-"p": 1796757733
+"p": 1796775944
 },
 {
 "id": "p7QBRM55GkA",
 "t": "The Westminster Thrust Ensemble Performs \"Jingle Bells\" with Jason Momoa | The Tonight Show",
 "s": 71,
-"p": 1797535329
+"p": 1797553540
 },
 {
 "id": "aEihqoikJZ0",
 "t": "Anthony Mackie on Traveling with Avengers Cast, Taking His Kids to Premiere & Crazy Night in Vegas",
 "s": 954,
-"p": 1797016931
+"p": 1797035143
 },
 {
 "id": "Kz-f-qdw8Nw",
 "t": "Carmen Machi es la puta ama y va a más | #LaRevuelta 03.12.2026",
 "s": 1004,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "-9ac2DQA_XA",
 "t": "Hans Zimmer: Desert Chant from Dune: Part Three | The Tonight Show Starring Jimmy Fallon",
 "s": 220,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "aS24M5Ll5cs",
 "t": "Jimmy Kimmel’s Holiday Gift Exchange with Guillermo & Lou - Sponsored by Wendy’s",
 "s": 102,
-"p": 1797016931
+"p": 1797035143
 },
 {
 "id": "S58q-PP0MKs",
 "t": "La Revuelta se pasa al misterio | #LaRevuelta 03.12.2026",
 "s": 642,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "3KAtDyJD-Uo",
 "t": "Andrew Rannells Reveals He's in a Girls Cast Group Chat, Discusses Filming the Show | Tonight Show",
 "s": 545,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "xOaGMFT2TAM",
 "t": "Aaron Taylor-Johnson on Filming Naked in the Cold for Werwulf & Family Gingerbread Competition",
 "s": 475,
-"p": 1797016931
+"p": 1797035143
 },
 {
 "id": "oM5jHYgkxj4",
 "t": "Don Pimpón conoce a Carmen Machi | #LaRevuelta 03.12.2026",
 "s": 1308,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "O_BqgXh99ZM",
 "t": "Dwayne Johnson Crashes Kevin Hart's Interview with a Retaliatory Wax Figure Surprise | Tonight Show",
 "s": 889,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "4gQkXameTNQ",
 "t": "Trump to Hire Foreign Workers, Gets Pretend Special Agent Award & Right Wing Outrage Over Frosty!",
 "s": 886,
-"p": 1797016931
+"p": 1797035143
 },
 {
 "id": "U-_5RKvdxwU",
 "t": "Gabriela Andrada adora a los mapaches | #LaRevuelta 02.12.2026",
 "s": 1453,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "8lv1gchbkH8",
 "t": "Hoops of Insanity (In Partnership with State Farm) | The Tonight Show Starring Jimmy Fallon",
 "s": 605,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "KS3VsjfHPDg",
 "t": "David Letterman Takes Over",
 "s": 1900,
-"p": 1796930531
+"p": 1796948743
 },
 {
 "id": "6pfc4uT3gaw",
 "t": "Karla Sofía Gascón está harta de todo | #LaRevuelta 02.12.2026",
 "s": 1515,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "NihdzFW9-4w",
 "t": "Tonight Show Stocking Stuffers 2026: JBL Tour One M3 Headphones | The Tonight Show",
 "s": 93,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "t2f2kw2-vQg",
 "t": "Phoebe Bridgers with Punch Brothers – Kill Me",
 "s": 289,
-"p": 1796930531
+"p": 1796948743
 },
 {
 "id": "4QdlvjCfQ6I",
 "t": "Jorge Ponce se pasa a profesor de inglés | #LaRevuelta 01.12.2026",
 "s": 438,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "bG6Huh_TZig",
 "t": "8 Days of Christmas Sweaters 2026: Day 6 | The Tonight Show Starring Jimmy Fallon",
 "s": 164,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "FckRJLqJgho",
 "t": "Trump Details Missing from Epstein Files, He Bullies the Fed & Jimmy Kimmel Adopts a Highway",
 "s": 992,
-"p": 1796930531
+"p": 1796948743
 },
 {
 "id": "cy7VZSAapMk",
 "t": "Lalachus pide el óscar para \"La bola negra\" | #LaRevuelta 01.12.2026",
 "s": 872,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "qkbPE-VyWGM",
 "t": "Trump Announces He Doesn't Respect Some World Leaders \"In the Slightest\" at Mar-a-Lago Dinner",
 "s": 415,
-"p": 1797448929
+"p": 1797467140
 },
 {
 "id": "L80qz4TprwI",
 "t": "Jesse Eisenberg on Golden Globe Noms, Competing Against Taylor Swift & Disliking the Holidays",
 "s": 725,
-"p": 1796844131
+"p": 1796862343
 },
 {
 "id": "YJ1uALPr9BI",
 "t": "Los tres alpinistas españoles que han hecho historia | #LaRevuelta 01.12.2026",
 "s": 1253,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "DjPxw89fEUs",
 "t": "Noga Erez: People, I hope you know the world is ending./Call Your Mommy | The Tonight Show",
 "s": 268,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "KoVDWBqWBFA",
 "t": "T.I. – Let ‘Em Know",
 "s": 224,
-"p": 1796844131
+"p": 1796862343
 },
 {
 "id": "kweNRxkWCfM",
 "t": "El creador del reloj más preciso del planeta | #LaRevuelta 30.11.2026",
 "s": 356,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "AncTVl1Rsd8",
 "t": "Dominic McLaughlin, Arabella Stanton and Alastair Stout Reveal If They Are Harry Potter Fans",
 "s": 419,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "eLA0pqMGGSM",
 "t": "Lily-Rose Depp on Hating Cheese, Being From America and France & New Movie Werwulf",
 "s": 490,
-"p": 1796844131
+"p": 1796862343
 },
 {
 "id": "QyKJc7PMcZQ",
 "t": "Jose Ignacio Latorre explica los pros y contras de la IA | #LaRevuelta 30.11.2026",
 "s": 1522,
-"p": 1796584933
+"p": 1796603144
 },
 {
 "id": "N8ZXCWyJRco",
 "t": "Kevin Hart Crashes the Best Friends Challenge with Dwayne Johnson | The Tonight Show",
 "s": 416,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "0MEi2Bopnx8",
 "t": "Trump’s Desperate to Put His Name on Kennedy Center, New Trump Tower in Vietnam & RFK's Measles Mess",
 "s": 978,
-"p": 1796844131
+"p": 1796862343
 },
 {
 "id": "JMTG3V8Ldpo",
 "t": "Los ataques de risa de Eva Isanta y Luis Merlo rodando ANHQV | #LaRevuelta 25.11.2026",
 "s": 1383,
-"p": 1795980133
+"p": 1795998344
 },
 {
 "id": "tKYzmmdcwl8",
 "t": "Dwayne Johnson Brought His Mom to WWE Anniversary Show, Flubbed His Words Meeting Robin Williams",
 "s": 894,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "N6TKZZDhRwo",
 "t": "Mark Wahlberg on Matt Damon Turning Down Ted, Fans Quoting His Movies & Friendship with Larry David",
 "s": 770,
-"p": 1796757731
+"p": 1796775943
 },
 {
 "id": "N_PVf-gYCDo",
 "t": "Homenaje a la Democracia | #LaRevuelta 25.11.2026",
 "s": 582,
-"p": 1795980133
+"p": 1795998344
 },
 {
 "id": "y96zKlAuH6c",
 "t": "Tonight Show Wrap Battle (In Partnership with Walmart) | The Tonight Show Starring Jimmy Fallon",
 "s": 326,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "yRxUryJ7msI",
 "t": "Lamorne Morris on Bet with LA Lakers Star Austin Reaves, His Problem with Santa & Playing Garfield",
 "s": 597,
-"p": 1796757731
+"p": 1796775943
 },
 {
 "id": "vEz35vvaego",
 "t": "Elena Amaya y Emma Suárez conciencia sobre los abusos sexuales | #LaRevuelta 24.11.2026",
 "s": 1407,
-"p": 1795980133
+"p": 1795998344
 },
 {
 "id": "flg8yWzgWU8",
 "t": "8 Days of Christmas Sweaters 2026: Day 5 | The Tonight Show Starring Jimmy Fallon",
 "s": 171,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "kiK_3lWTHtM",
 "t": "Trump Defends Racist John Wayne, Dodges Epstein File Release & Larry David Meets the Chanucorn!",
 "s": 1077,
-"p": 1796757731
+"p": 1796775943
 },
 {
 "id": "ulK-Dvra8fw",
 "t": "Lalachus y Broncano comentan el GTA VI | #LaRevuelta 24.11.2026",
 "s": 693,
-"p": 1795980133
+"p": 1795998344
 },
 {
 "id": "IHUL0Cbm6Gc",
 "t": "MrBeast Handcuffs Himself to Jimmy During His Monologue | The Tonight Show Starring Jimmy Fallon",
 "s": 192,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "zPxhRSTuTy8",
 "t": "This Week in Unnecessary Censorship",
 "s": 84,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "SQpP_Hjbim8",
@@ -32166,13 +32128,13 @@
 "id": "ilomdVa056s",
 "t": "MrBeast Interrupts Jimmy's Monologue, Trump Gifts World Leaders Personalized Golf Clubs",
 "s": 638,
-"p": 1797362529
+"p": 1797380740
 },
 {
 "id": "GMElpANYYyA",
 "t": "Amble – Church Bells",
 "s": 221,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "bWyguCSqPDk",
@@ -32183,13 +32145,13 @@
 "id": "Owc1CXdjOCs",
 "t": "Cynthia Erivo Talks Wicked, Recreates Her Viral Meme and Plays Musical Genre Challenge",
 "s": 1346,
-"p": 1796930529
+"p": 1796948740
 },
 {
 "id": "PmE_T-ge7EI",
 "t": "Beanie Feldstein on Working with De Niro, Her Mom “Stealing” Her Baby & Meeting Her Wife’s Family",
 "s": 493,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "qmQGFNJLpCo",
@@ -32200,13 +32162,13 @@
 "id": "ouOTbO1NGQg",
 "t": "Jennifer Lawrence Didn't Realize Hunger Games Fans Were Screaming for Her | Fallon Flashback",
 "s": 317,
-"p": 1796671329
+"p": 1796689540
 },
 {
 "id": "BlIqUnraGnA",
 "t": "Gwyneth Paltrow on Cooking Topless, Note from Madonna, Interviewing Robert Downey Jr & Goop Gifts",
 "s": 771,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "UpcBuPCzbb8",
@@ -32217,13 +32179,13 @@
 "id": "dPikvZ8ruIM",
 "t": "Justin Timberlake Performs The History of Party Songs, Reminisces on \"SexyBack\" and More",
 "s": 1754,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "XVXJYwQ9I9c",
 "t": "Trump Goes on Crazy Rant Over Nobel Peace Prize & Nvidia CEO Jensen Huang Gets Spanking by Congress",
 "s": 924,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "-kG2E33bOuA",
@@ -32234,13 +32196,13 @@
 "id": "DL1sIAJs_kA",
 "t": "The ABCs of Dune | The Tonight Show Starring Jimmy Fallon",
 "s": 77,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "2OCSqXXSE5w",
 "t": "Florence Pugh on Dune: Part Three, Wardrobe Malfunction Before Kimmel & Avengers: Doomsday Spoilers",
 "s": 854,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "0Sy01tVkj1E",
@@ -32251,13 +32213,13 @@
 "id": "1tkDmhIOmCk",
 "t": "Rufus & Martha Wainwright: Christmas is Not a Good Time | The Tonight Show Starring Jimmy Fallon",
 "s": 272,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Bw34PvxIxSw",
 "t": "Lizzy McAlpine – Over Country",
 "s": 231,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "4PKplX_qtJ8",
@@ -32268,13 +32230,13 @@
 "id": "uUj0Ypb9lT8",
 "t": "David Corenswet Reveals He Created His Own A Capella Group, Talks Superman and Mr. Irrelevant",
 "s": 537,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "tPoNKWxAUe0",
 "t": "Yahya Abdul-Mateen II on Spending Thanksgiving Alone & Working with David Fincher on New Film",
 "s": 517,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "3g7EzCXXtF8",
@@ -32285,13 +32247,13 @@
 "id": "2CaqlLDrspQ",
 "t": "Emma Corrin Recites Song Lyrics Like a Jane Austen Character, Talks Netflix's Pride and Prejudice",
 "s": 404,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "-pASejKU7Ww",
 "t": "Trump's Too Busy with Doorknobs to Focus on Healthcare & Republicans Against Releasing Epstein Files",
 "s": 862,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "x0g7Zs-yHbg",
@@ -32302,13 +32264,13 @@
 "id": "lPM__UkmFTo",
 "t": "Musical Genre Challenge - Holiday Edition with Cynthia Erivo | The Tonight Show",
 "s": 303,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "2GT5gwKhFg4",
 "t": "Zendaya on Dune Coming to an End, Dancing with the Stars Loss & Huge Spider in Hotel Room",
 "s": 881,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "fLF1gFLcM1U",
@@ -32319,13 +32281,13 @@
 "id": "tKBSGIbydzQ",
 "t": "Tonight Show Stocking Stuffers 2026: WHOOP MG and 12 Month Life Membership | The Tonight Show",
 "s": 92,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "YUbnPCGBSig",
 "t": "Ezra Frech on Dancing with the Stars Win, Prosthetic Leg Falling Off in Finale & Bestie Guillermo",
 "s": 530,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "7OGGjn8hjSo",
@@ -32336,13 +32298,13 @@
 "id": "P6LrAyYUvLc",
 "t": "8 Days of Christmas Sweaters 2026: Day 4 | The Tonight Show Starring Jimmy Fallon",
 "s": 182,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "QWYH78SCHcM",
 "t": "Trump’s Deep Ties to Nvidia Exposed, He Blames the Scandal on Biden & the MAGA-Verse's Newest Star",
 "s": 819,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "tZeBj9MS9RQ",
@@ -32353,13 +32315,13 @@
 "id": "gwyYulk9Qkc",
 "t": "Cynthia Erivo Wants to Sing in a James Bond Film, Performs Whistle Version of \"The Christmas Song\"",
 "s": 487,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "HWSL6tfPpTo",
 "t": "Timothée Chalamet on LOVING the Knicks, Dune: Part Three & He Rips Milk Duds with Jimmy Kimmel",
 "s": 1011,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "wIKaqVcTZio",
@@ -32370,13 +32332,13 @@
 "id": "kWAWB-rKkBk",
 "t": "Trump Lights National Christmas Tree at the White House, Jensen Huang Testifies Before Senate",
 "s": 614,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Pw0pnKH6brQ",
 "t": "Guillermo Goes Shopping Using His Dune Medallion - Sponsored by Block, Inc.",
 "s": 66,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "5x4Jwe9KtDE",
@@ -32387,13 +32349,13 @@
 "id": "KhxGVh2xUFY",
 "t": "Oz Pearlman Shocks Jimmy and the Tonight Show Audience with His Mind-Reading Abilities",
 "s": 498,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Rj9-MRsDwX0",
 "t": "Snoop Dogg on Making His Biopic, Meeting Jimmy Kimmel 30 Years Ago & Christmas with Grandkids",
 "s": 649,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "zcK6Re7wPa8",
@@ -32404,13 +32366,13 @@
 "id": "up2ELsKNJ-A",
 "t": "John Papsidera Talks Casting Modern-Day Gods and Goddesses in The Odyssey | The Tonight Show",
 "s": 490,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "ykcEX0Bz49A",
 "t": "Jimmy Kimmel Wins Bigly in ABC Lawsuit Against FCC, Trump’s Wild Thanksgiving Post & LA Earthquakes",
 "s": 866,
-"p": 1796584931
+"p": 1796603143
 },
 {
 "id": "9Hw25ScBLIA",
@@ -32421,13 +32383,13 @@
 "id": "OyL3OUgHzv4",
 "t": "Jack Lowden Got a Joint Email from Colin Firth and Matthew Macfadyen After Being Cast as Mr. Darcy",
 "s": 444,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Eikc6-ww2Dg",
 "t": "Travis Barker on Inducting Phil Collins into Rock Hall of Fame & Overcoming Fear After Plane Crash",
 "s": 616,
-"p": 1795980131
+"p": 1795998343
 },
 {
 "id": "cdII10jpxdg",
@@ -32438,13 +32400,13 @@
 "id": "elI_YDS3gOw",
 "t": "Arnold Schwarzenegger Tried to Get Rid of His Iconic Accent with Accent Removal Classes",
 "s": 534,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "AhCGY_KlFlg",
 "t": "Joel McHale on His Wife’s Love is Blind Scandal, Being an NFL Photographer & Hosting Thanksgiving",
 "s": 884,
-"p": 1795980131
+"p": 1795998343
 },
 {
 "id": "RKDi1nryzc4",
@@ -32455,13 +32417,13 @@
 "id": "G5zFWeHRZLw",
 "t": "Tonight Show Stocking Stuffers 2026: YETI Roadie 32 Wheeled Cooler | The Tonight Show",
 "s": 89,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "MGX7JYXr7X0",
 "t": "Trump Makes Millions Off Huang’s Return to Nvidia, Gives Giuliani Medal of Freedom & Pardons Turkeys",
 "s": 723,
-"p": 1795980131
+"p": 1795998343
 },
 {
 "id": "-8dk8sJ2pjQ",
@@ -32472,13 +32434,13 @@
 "id": "LBpjrtWBgns",
 "t": "8 Days of Christmas Sweaters 2026: Day 3 | The Tonight Show Starring Jimmy Fallon",
 "s": 151,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "0sL--EvgJfU",
 "t": "David Sedaris on Lying to Strangers, Mishap at the Oscars & Being One of Vogue’s Best Dressed",
 "s": 580,
-"p": 1795980131
+"p": 1795998343
 },
 {
 "id": "rSP1sF8N55E",
@@ -32489,13 +32451,13 @@
 "id": "-61A1A3yC8w",
 "t": "Professional Gift-Giving Expert Julio Torres Shares His Holiday Gift Ideas | The Tonight Show",
 "s": 331,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "btccAp5SeP8",
 "t": "Jason Bateman on Thanksgiving with Jimmy Kimmel, Liking His Food HOT & SmartLess at Hollywood Bowl",
 "s": 962,
-"p": 1795980131
+"p": 1795998343
 },
 {
 "id": "nkL4oCKN3bE",
@@ -32506,13 +32468,13 @@
 "id": "JNcpwg33LkQ",
 "t": "Trump Hosts White House Christmas Party, Huang Grilled by Congress Over Affair with Alleged Spy",
 "s": 593,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Qll1Uo7J49E",
 "t": "Trump Pressures Nvidia to Reinstate CEO Jensen Huang & He Tries to Explain Calling Putin His Friend",
 "s": 841,
-"p": 1795980131
+"p": 1795998343
 },
 {
 "id": "flIp3a69Kmk",
@@ -32523,7 +32485,7 @@
 "id": "EtuBcAXBM9k",
 "t": "2 Chainz: Special ft. Mary J. Blige | The Tonight Show Starring Jimmy Fallon",
 "s": 286,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "mhOaFKtehhA",
@@ -32539,7 +32501,7 @@
 "id": "GN1tg5sVDaY",
 "t": "Druski on His Viral SNL Sketch with Marcello Hernández \"I Don’t Wanna Pay Full Price\" | Tonight Show",
 "s": 344,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "H18aztcCFao",
@@ -32555,7 +32517,7 @@
 "id": "-_POJD_q5uk",
 "t": "Claire Foy Challenges Jimmy to a Game of Two Truths and a Lie and Talks Becoming a Falconer for Ink",
 "s": 586,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "UG84NoEtt9o",
@@ -32571,7 +32533,7 @@
 "id": "z7PImHYhGZs",
 "t": "Pedro Pascal Had No Idea He Was Going to Be in Bad Bunny's Super Bowl Halftime Show | Tonight Show",
 "s": 790,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "sFFFFIWyu68",
@@ -32587,7 +32549,7 @@
 "id": "UKr2r_3WiSQ",
 "t": "Hoops of Insanity (In Partnership with State Farm) | The Tonight Show Starring Jimmy Fallon",
 "s": 518,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Qo7G-yZfPwI",
@@ -32603,7 +32565,7 @@
 "id": "L650CSc6M8M",
 "t": "8 Days of Christmas Sweaters 2026: Day 2 | The Tonight Show Starring Jimmy Fallon",
 "s": 236,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "J7F_L3h5Osw",
@@ -32619,7 +32581,7 @@
 "id": "V5YbgVwkWvU",
 "t": "Trump Receives Rug with His Face on It, Chuck Schumer Reelected as Senate Majority Leader",
 "s": 427,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "SOlfON1opQk",
@@ -32635,7 +32597,7 @@
 "id": "NwKDMjZrFlc",
 "t": "Busta Rhymes: This Woman/What We Got in Common Medley ft. Common and Jon Batiste | The Tonight Show",
 "s": 306,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "VZzLqOx73Go",
@@ -32651,7 +32613,7 @@
 "id": "JToD0V_j_iA",
 "t": "Fran Lebowitz Reveals Her Secret to a Great Thanksgiving and the Most Important Item on Her Rider",
 "s": 506,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "bdImaHPjPBg",
@@ -32667,7 +32629,7 @@
 "id": "sZhMJett1Yg",
 "t": "Hunter Schafer Says She's Ready to Kick Butt in an Action Role, Talks Blade Runner 2099",
 "s": 574,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "FHNPFiDJdFo",
@@ -32683,7 +32645,7 @@
 "id": "qpYFkqAMu4w",
 "t": "\"I Feel Like I Got Kicked Out of Comedy\": Will Arnett on His Dramatic Roles, Starring in Behemoth!",
 "s": 623,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "iT_D8-XqSso",
@@ -32699,7 +32661,7 @@
 "id": "op3jRC0tyx0",
 "t": "8 Days of Christmas Sweaters 2026: Day 1 | The Tonight Show Starring Jimmy Fallon",
 "s": 182,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "2I3e49KpD2w",
@@ -32715,7 +32677,7 @@
 "id": "CSNVnJevOlo",
 "t": "Trump Sparks Concern with Sweaty Thanksgiving Photo, Melania's Hologram Christmas Tree Chaos",
 "s": 736,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "Up8Yblwsqgk",
@@ -32731,7 +32693,7 @@
 "id": "fvDRTpZGA2g",
 "t": "Will Arnett and Jimmy Did Not Watch The Hunting Wives Season 2 (Cold Open) | The Tonight Show",
 "s": 76,
-"p": 1796584929
+"p": 1796603140
 },
 {
 "id": "AzKVdh032qU",
@@ -32747,7 +32709,7 @@
 "id": "a7XJkiQQOk8",
 "t": "Justin Timberlake: LoveStoned, Until the End of Time, What Goes Around…/...Comes Around",
 "s": 556,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "_9kMK6lMMiw",
@@ -32763,7 +32725,7 @@
 "id": "Twp8idelw4o",
 "t": "Justin Timberlake Explains Who Is Bringing \"SexyBack,\" Celebrates 20 Years of FutureSex/LoveSounds",
 "s": 826,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "Tv8ry5-H41U",
@@ -32779,7 +32741,7 @@
 "id": "9xaVuDSH1ec",
 "t": "Sexy Butterball Hotline with Justin Timberlake | The Tonight Show Starring Jimmy Fallon",
 "s": 164,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "IOoA2QhuqWM",
@@ -32795,7 +32757,7 @@
 "id": "AukTkKCE-N8",
 "t": "Camp Winnipesaukee with Justin Timberlake | The Tonight Show Starring Jimmy Fallon",
 "s": 353,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "yiprvoKiXAQ",
@@ -32811,7 +32773,7 @@
 "id": "-da6-tmRXaM",
 "t": "Justin Timberlake: FutureSex / LoveSound, SexyBack, Summer Love, My Love | The Tonight Show",
 "s": 570,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "pdJELD-D6bs",
@@ -32827,7 +32789,7 @@
 "id": "38K-EHqFPMg",
 "t": "The History of Party Songs with Justin Timberlake | The Tonight Show Starring Jimmy Fallon",
 "s": 467,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "yxOC3xlazYc",
@@ -32843,7 +32805,7 @@
 "id": "gkpalJHHJZo",
 "t": "Aaron Weber Stand-Up: Good Vibes, Joking with Nurses | The Tonight Show Starring Jimmy Fallon",
 "s": 360,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "6-wBsmF74N8",
@@ -32859,7 +32821,7 @@
 "id": "pWLay9O8J0c",
 "t": "John Stamos Urges The Hunting Wives' Fans to Not Watch with Their Families | The Tonight Show",
 "s": 526,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "RSqnUT1nJfE",
@@ -32875,7 +32837,7 @@
 "id": "iZmtUUobd5I",
 "t": "Nate Bargatze and Jimmy Act Out a Dramatic Scene They've Written Together (In Partnership with Ford)",
 "s": 640,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "JTac8nEJFtg",
@@ -32891,7 +32853,7 @@
 "id": "GZ3Q27Yp9UE",
 "t": "Nate Bargatze Was His School's Class Clown Runner-Up, Calls Himself a Thanksgiving \"Ham Guy\"",
 "s": 664,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "qSiIvZX00ZU",
@@ -32907,7 +32869,7 @@
 "id": "C7og4Y1-OEA",
 "t": "Trump Celebrates Thanksgiving at Mar-a-Lago | The Tonight Show Starring Jimmy Fallon",
 "s": 564,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "CJ2MwO6lnWg",
@@ -32923,7 +32885,7 @@
 "id": "mF7udGvNRJQ",
 "t": "Erykah Badu: Breezy | The Tonight Show Starring Jimmy Fallon",
 "s": 289,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "uQL4-SO-dRw",
@@ -32939,7 +32901,7 @@
 "id": "8gFX622lD1E",
 "t": "Amelia Dimoldenberg Talks Chicken Shop Date, Viral Red Carpet Interviews and Casting Her New Rom-Com",
 "s": 638,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "Ikg9oHVLDMQ",
@@ -32955,7 +32917,7 @@
 "id": "BsPtwzmQVts",
 "t": "Amanda Seyfried Told \"A Lot of People\" About You Can See Everything Without It Leaking",
 "s": 491,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "XMRsPleHZ4s",
@@ -32971,7 +32933,7 @@
 "id": "8Sju2XxqNBc",
 "t": "Tim Allen Gets Competitive About Playing Santa Claus, Talks Return to Buzz Lightyear in Toy Story 5",
 "s": 705,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "TTzta6J30eo",
@@ -32987,7 +32949,7 @@
 "id": "DDiumI2A8L4",
 "t": "Hoops of Insanity (In Partnership with State Farm) | The Tonight Show Starring Jimmy Fallon",
 "s": 469,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "rd2qzmINQCU",
@@ -33003,7 +32965,7 @@
 "id": "-fOopt9ugzw",
 "t": "Jimmy Announces His New Book \"The Path of a Pencil\" | The Tonight Show Starring Jimmy Fallon",
 "s": 232,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "UWDWyXvHo90",
@@ -33019,7 +32981,7 @@
 "id": "ZL81l3xirDY",
 "t": "Trump Hosts Annual White House Turkey Pardon | The Tonight Show Starring Jimmy Fallon",
 "s": 571,
-"p": 1795980129
+"p": 1795998340
 },
 {
 "id": "DBcBmzz8Bf4",
@@ -33035,7 +32997,7 @@
 "id": "FuHYxIRQUhQ",
 "t": "Jennifer Lopez Talks New Music and The JLO Show, Performs \"Winter Wonderland\" with Jimmy",
 "s": 686,
-"p": 1795375329
+"p": 1795393540
 },
 {
 "id": "Dp_bpfEvvoQ",
@@ -33540,13 +33502,13 @@
 "id": "J8VmmdOsF6E",
 "t": "La casa de los horrores que destrozó a esta familia | The Dead Files | Travel Channel",
 "s": 645,
-"p": 1796757738
+"p": 1796775950
 },
 {
 "id": "RIfuqKy8Rvw",
 "t": "Bourdain Discovers a Different World in the Streets of Morocco | Anthony Bourdain Parts Unknown",
 "s": 1221,
-"p": 1796844140
+"p": 1796862352
 },
 {
 "id": "Wj8lKdCGpY0",
@@ -33564,13 +33526,13 @@
 "id": "bGglGE54v0U",
 "t": "Desafíos que te congelan el cerebro | Man v. Food | Travel Channel",
 "s": 939,
-"p": 1796671338
+"p": 1796689550
 },
 {
 "id": "NMChYNMHCA0",
 "t": "Tony Discovers a Side of Bogotá the World Rarely Sees | Anthony Bourdain Parts Unknown",
 "s": 1337,
-"p": 1796757740
+"p": 1796775952
 },
 {
 "id": "EuYZ5aczu40",
@@ -33588,13 +33550,13 @@
 "id": "W-Aak5tPTao",
 "t": "Cómo se fabrica realmente el inhundible Boston Whaler | Hecho en Estados Unidos | Travel Channel",
 "s": 496,
-"p": 1796671338
+"p": 1796689550
 },
 {
 "id": "V69X00ix6FM",
 "t": "Bourdain Explores the World's Most Dangerous Country | Anthony Bourdain Parts Unknown",
 "s": 1231,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "kaXyaZFvfxQ",
@@ -33611,13 +33573,13 @@
 "id": "3Y-gWU8yUlY",
 "t": "Los mejores bares del mundo | No Reservations | Travel Channel",
 "s": 3348,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "tVfR-wyH0tE",
 "t": "Anthony Bourdain Discovers The Most Tourists Never See in LA | Parts Unknown",
 "s": 1254,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "iqA6Lc55B40",
@@ -33634,13 +33596,13 @@
 "id": "dw6VClKnpJA",
 "t": "El equipo de Destination Fear se encuentra cara a cara con espíritus juguetones | Destination Fea...",
 "s": 567,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "ofq-ekm5Feg",
 "t": "Anthony Bourdain in Search For The Best Cacao in Peru | Anthony Bourdain Parts Unknown",
 "s": 1205,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "ubPaOdvq9jk",
@@ -33657,13 +33619,13 @@
 "id": "BJ9KpyfKIGI",
 "t": "Los fantasmas bajo el pueblo minero olvidado de Estados Unidos | Pueblos embrujados | Travel Channel",
 "s": 762,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "qYAExVaIsfs",
 "t": "Bourdain Explores the Ancient Kingdom of Buddhism | Anthony Bourdain Parts Unknown",
 "s": 1259,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "pwpKAw0vvy0",
@@ -33679,13 +33641,13 @@
 "id": "9xsx0sWuTyI",
 "t": "Los encuentros paranormales más aterradores de Jack Osbourne | Travel Channel",
 "s": 3301,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "OrKkX8f8kyI",
 "t": "Bourdain's Final Journey Through Indonesia's Hidden Culture | Anthony Bourdain: Parts Unknown",
 "s": 1370,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "OcpfpxL-RW8",
@@ -33701,13 +33663,13 @@
 "id": "KqrYmkGs2ig",
 "t": "La oración empeoró las cosas para esta familia | The Dead Files | Travel Channel",
 "s": 567,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "jIejALNXQuc",
 "t": "The Quiet Heart Behind the Swagger | Anthony Bourdain Parts Unknown",
 "s": 1505,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "8XMMV8Mz4SQ",
@@ -33723,13 +33685,13 @@
 "id": "JRctkf8s-KM",
 "t": "| Travel Channel",
 "s": 1124,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "3K7HOisjHqw",
 "t": "From West Texas Borders to Spain’s Coast with José Andrés | Anthony Bourdain Parts Unknown",
 "s": 1246,
-"p": 1796584940
+"p": 1796603152
 },
 {
 "id": "kxiNScAz8vo",
@@ -33745,13 +33707,13 @@
 "id": "BFCUMZZW0bk",
 "t": "Las marcas detrás de las grandes aventuras al aire libre | Hecho en Estados Unidos | Travel Channel",
 "s": 667,
-"p": 1796584938
+"p": 1796603150
 },
 {
 "id": "LErC8slWBkM",
 "t": "What Happened to the Bali Bourdain Remembered? | Anthony Bourdain Parts Unknown",
 "s": 1593,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "XzJ30xVrZ8c",
@@ -33767,13 +33729,13 @@
 "id": "zLW0COjEEfk",
 "t": "Regreso al lugar embrujado donde todo comenzó | Destination Fear | Travel Channel",
 "s": 768,
-"p": 1795980138
+"p": 1795998350
 },
 {
 "id": "fotCTAoqvVs",
 "t": "West Texas Cowboys and New York Punks Through Bourdain’s Eyes | Anthony Bourdain Parts Unknown",
 "s": 1510,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "p_A4jgtZ7jU",
@@ -33789,13 +33751,13 @@
 "id": "kKty0VerPac",
 "t": "| Travel Channel",
 "s": 1216,
-"p": 1795980138
+"p": 1795998350
 },
 {
 "id": "W5Qmps-oaJI",
 "t": "Anthony Bourdain: Parts Unknown Season 3 | All Episodes",
 "s": 20369,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "MhMaOKRp1xk",
@@ -33811,13 +33773,13 @@
 "id": "g4-f2N6qthA",
 "t": "El campo de batalla más embrujado de Estados Unidos | Pueblos embrujados | Travel Channel",
 "s": 608,
-"p": 1795980138
+"p": 1795998350
 },
 {
 "id": "8yQBwm9rGCA",
 "t": "Life Only Starts at the Edge of the Unknown | Anthony Bourdain Parts Unknown",
 "s": 1395,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "KX9lTBliMgc",
@@ -33833,13 +33795,13 @@
 "id": "-MR4E49KMzo",
 "t": "Dueño de restaurante hizo exhumar el cuerpo de una víctima de asesinato de hace décadas | The Dea...",
 "s": 761,
-"p": 1795980138
+"p": 1795998350
 },
 {
 "id": "kZuLXZ1ttzw",
 "t": "Haute Cuisine in a Freezing Quebec Shack | Anthony Bourdain Parts Unknown",
 "s": 7544,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "UCblnnl5PNc",
@@ -33855,13 +33817,13 @@
 "id": "LiVun8P9fcA",
 "t": "Dulces y golosinas | Comidas extrañas con Andrew Zimmern | Travel Channel",
 "s": 3614,
-"p": 1795980138
+"p": 1795998350
 },
 {
 "id": "klsLnEmtimg",
 "t": "The Final Chapter of Anthony Bourdain’s Unforgettable Journey | Anthony Bourdain Parts Unknown",
 "s": 2516,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "YmTRiVKaw-w",
@@ -33877,13 +33839,13 @@
 "id": "5cDprkUFvlg",
 "t": "The Makers of Mack Trucks | Made in America | Travel Channel",
 "s": 497,
-"p": 1795980138
+"p": 1795998350
 },
 {
 "id": "1hWS_qEJa0U",
 "t": "What Anthony Bourdain Was Really Like When the Cameras Stopped | Anthony Bourdain Parts Unknown",
 "s": 2525,
-"p": 1795980140
+"p": 1795998352
 },
 {
 "id": "IckC6OjtIMw",
@@ -33899,13 +33861,13 @@
 "id": "Hvn3JXTe8cg",
 "t": "Compilación Anti-Acogedora | Destination Fear | Travel Channel",
 "s": 3363,
-"p": 1795375338
+"p": 1795393550
 },
 {
 "id": "Np9tdsUzYrg",
 "t": "The Last Journey with His Closest Friend... | Anthony Bourdain Parts Unknown",
 "s": 2516,
-"p": 1795375340
+"p": 1795393552
 },
 {
 "id": "Iv77Fm9D6nk",
@@ -33921,7 +33883,7 @@
 "id": "rdEhRbipCho",
 "t": "La historia de los sucesos paranormales en la Winchester Mystery House | Destination Fear | Trave...",
 "s": 608,
-"p": 1795375338
+"p": 1795393550
 },
 {
 "id": "2RdjZ52GwfE",
@@ -35478,7 +35440,7 @@
 "id": "gIozVS_3NfY",
 "t": "Architect Turns Awkward Triangular Plot into Clever Small Home, London 39sqm/420sqft",
 "s": 902,
-"p": 1796584949
+"p": 1796603147
 },
 {
 "id": "h350yabyw8w",
@@ -35525,7 +35487,7 @@
 "id": "lvxFSHdAYMg",
 "t": "Inside the Life of Two Japanese Designers Raising a Family in Tokyo",
 "s": 1365,
-"p": 1795980149
+"p": 1795998347
 },
 {
 "id": "zE5R6yTV6mw",
@@ -39449,7 +39411,7 @@
 },
 {
 "id": "Mnsl9ehk0XU",
-"t": "Las Comidas De Navidad A Través De La Historia",
+"t": "Así Han Cambiado Las Comidas De Navidad En 2000 Años",
 "s": 1470,
 "p": 1797532000
 },
@@ -39491,8 +39453,8 @@
 },
 {
 "id": "xea_LPUu1QE",
-"t": "¿Por qué vale la pena seguirte?",
-"s": 654,
+"t": "¿Qué hace que valga la pena seguirte?",
+"s": 587,
 "p": 1797519610
 },
 {
@@ -40798,7 +40760,7 @@
 "id": "oDZ0kyltz5Y",
 "t": "9 hábitos minimalistas que pueden hacerte rico sin esfuerzo",
 "s": 816,
-"p": 1797762147
+"p": 1797780355
 },
 {
 "id": "Z9iksIAXcbk",
@@ -43499,7 +43461,7 @@
 "id": "feM3hlS8GnM",
 "t": "Cómo hacer salmón ahumado mantecoso en menos de 15 minutos: ¡con una freidora de aire!",
 "s": 497,
-"p": 1797793651
+"p": 1797811858
 },
 {
 "id": "uoJwt9l-XhQ",
@@ -44123,7 +44085,7 @@
 },
 {
 "id": "HWCcsJsVTbk",
-"t": "How Do Polar Bears and Arctic Animals Survive Extreme Cold? | MEGA Episode | Nat Geo Animals",
+"t": "Raising Babies in the Deadliest Frozen Wilderness on Earth | Nat Geo Animals",
 "s": 7991,
 "p": 1797595235
 },
@@ -44203,73 +44165,73 @@
 "id": "MrnPP9Fr6Hk",
 "t": "Las niñeras de tiburones más dedicadas del océano | Planeta Azul III | 4K | BBC Earth",
 "s": 188,
-"p": 1796584940
+"p": 1795998355
 },
 {
 "id": "S4A6rtwRAOw",
 "t": "20+ Snakes That Can Kill You in Minutes (Full Episode) | Documentary Special | Nat Geo Animals",
 "s": 2715,
-"p": 1796584942
+"p": 1796603156
 },
 {
 "id": "LiHI1h-FEU8",
 "t": "Las técnicas de caza más increíbles de la naturaleza reveladas en 4K | BBC Earth",
 "s": 2403,
-"p": 1795980140
+"p": 1795998355
 },
 {
 "id": "ioJr-PQNEk0",
 "t": "Protecting Lions, Tigers, Sea Turtles, & More | MEGA Episode Special | Nat Geo Animals",
 "s": 7940,
-"p": 1796584942
+"p": 1796603156
 },
 {
 "id": "5EJjyqLm6IA",
 "t": "El polizón más inusual del océano | Planeta Azul III | 4K | BBC Earth",
 "s": 195,
-"p": 1795980140
+"p": 1795998355
 },
 {
 "id": "cs_ZwzrXBLo",
 "t": "Animal Super Senses (Full Episode) | Superbeast | Nat Geo Animals",
 "s": 2658,
-"p": 1796584942
+"p": 1796603156
 },
 {
 "id": "XxBWSv1rTbg",
 "t": "Momentos extraordinarios del océano en 4K | BBC Earth",
 "s": 2766,
-"p": 1795980140
+"p": 1795998355
 },
 {
 "id": "VhaYBq_FswQ",
 "t": "Need to Breed: Animal Mating Behavior (Full Episode) | Great Migrations | Nat Geo Animals",
 "s": 2825,
-"p": 1795980142
+"p": 1795998356
 },
 {
 "id": "r3nAJTJevek",
 "t": "El misterioso caso de los erizos de mar que usan sombreros | Planeta Azul III | 4K | BBC Earth",
 "s": 195,
-"p": 1795980140
+"p": 1795393555
 },
 {
 "id": "tVablT_MOKM",
 "t": "Deep Sea Killers: Into the Deep (Full Episode) | SPECIAL | Nat Geo Animals",
 "s": 2665,
-"p": 1795980142
+"p": 1795998356
 },
 {
 "id": "fTQBX172_n0",
 "t": "Vida salvaje submarina sorprendente | 4K UHD | BBC Earth",
 "s": 2622,
-"p": 1795375340
+"p": 1795393555
 },
 {
 "id": "xjanUfey_Vg",
 "t": "Exploring Alaska's Untamed Wilderness | MEGA Episode | Nat Geo Animals",
 "s": 7940,
-"p": 1795980142
+"p": 1795998356
 },
 {
 "id": "lwXglE0ZDKo",
@@ -44278,9 +44240,9 @@
 },
 {
 "id": "g-LE2LbIgfQ",
-"t": "Chapter Two: A Band of Brothers (Full Episode) | Lion | Nat Geo Animals",
+"t": "We Filmed One Lion's Entire Life From Birth to Death | Ep. 2",
 "s": 2350,
-"p": 1795980142
+"p": 1795998356
 },
 {
 "id": "kLbnahmm4NY",
@@ -44291,7 +44253,7 @@
 "id": "xedOXCVF8M8",
 "t": "Bloodlines (Full Episode) | Super/Natural Narrated by Benedict Cumberbatch | Nat Geo Animals",
 "s": 2791,
-"p": 1795375342
+"p": 1795393556
 },
 {
 "id": "vZnMcN1fz_4",
@@ -44302,7 +44264,7 @@
 "id": "V54MQzp9_fg",
 "t": "Kingdom of the Polar Bears: The Cubs' Journey (Full Episode) | Nat Geo Animals",
 "s": 2665,
-"p": 1795375342
+"p": 1795393556
 },
 {
 "id": "RX8RSH1xGQc",
@@ -44531,7 +44493,7 @@
 },
 {
 "id": "76yuzQuhymE",
-"t": "How These Animals Survive China's Ancient Grasslands",
+"t": "The Wildlife of China's Ancient Grasslands | Documentary",
 "s": 2665
 },
 {
@@ -45141,10 +45103,10 @@
 "p": 1797440485
 },
 {
-"id": "DLYWXNPiwlg",
-"t": "The Bells of Christmas - SNL",
-"s": 330,
-"p": 1797751500
+"id": "NjYfgMOIdGw",
+"t": "Weekend Update: Pensive Boy",
+"s": 231,
+"p": 1797798602
 },
 {
 "id": "J8RV2G2Q-gY",
@@ -45158,10 +45120,10 @@
 "s": 620
 },
 {
-"id": "w5WFb7osRN4",
-"t": "Seat Buddy - SNL",
-"s": 264,
-"p": 1797750762
+"id": "DLYWXNPiwlg",
+"t": "The Bells of Christmas - SNL",
+"s": 330,
+"p": 1797751500
 },
 {
 "id": "WgF3A_XvimE",
@@ -45175,10 +45137,10 @@
 "s": 490
 },
 {
-"id": "XGrMpjNN7bI",
-"t": "A Country Christmas Wish - SNL",
-"s": 255,
-"p": 1797750188
+"id": "w5WFb7osRN4",
+"t": "Seat Buddy - SNL",
+"s": 264,
+"p": 1797750762
 },
 {
 "id": "gB0FgqeheHY",
@@ -45192,10 +45154,10 @@
 "s": 487
 },
 {
-"id": "8hRJ4niq4lQ",
-"t": "Charli xcx: Wall of Sound/House Medley (Live) - SNL",
-"s": 362,
-"p": 1797751346
+"id": "XGrMpjNN7bI",
+"t": "A Country Christmas Wish - SNL",
+"s": 255,
+"p": 1797751559
 },
 {
 "id": "czAwlnueUF8",
@@ -45209,10 +45171,10 @@
 "s": 136
 },
 {
-"id": "g7rNASlBqGU",
-"t": "Weekend Update: Tucker Carlson Shares His Thoughts on the Holiday Season - SNL",
-"s": 244,
-"p": 1797751346
+"id": "8hRJ4niq4lQ",
+"t": "Charli xcx: Wall of Sound/House Medley (Live) - SNL",
+"s": 362,
+"p": 1797751559
 },
 {
 "id": "oooL9QWmO_o",
@@ -45225,10 +45187,10 @@
 "s": 3151
 },
 {
-"id": "yYrZolhLYEg",
-"t": "Weekend Update: Lutnick Testifies on NVIDIA Scandal, Senate Overrides Trump’s Epstein Veto - SNL",
-"s": 384,
-"p": 1797751346
+"id": "g7rNASlBqGU",
+"t": "Weekend Update: Tucker Carlson Shares His Thoughts on the Holiday Season - SNL",
+"s": 244,
+"p": 1797751559
 },
 {
 "id": "B-37roeHqDk",
@@ -45241,10 +45203,10 @@
 "s": 61
 },
 {
-"id": "TF_V6N4nwbA",
-"t": "Charli xcx: Camera (Live) - SNL",
-"s": 180,
-"p": 1797751346
+"id": "yYrZolhLYEg",
+"t": "Weekend Update: Lutnick Testifies on NVIDIA Scandal, Senate Overrides Trump’s Epstein Veto - SNL",
+"s": 384,
+"p": 1797751559
 },
 {
 "id": "eCsGnruUX2w",
@@ -45257,10 +45219,10 @@
 "s": 96
 },
 {
-"id": "hcp6dUsaJoM",
-"t": "Variety's Actors on Actors - SNL",
-"s": 389,
-"p": 1797747746
+"id": "TF_V6N4nwbA",
+"t": "Charli xcx: Camera (Live) - SNL",
+"s": 180,
+"p": 1797751559
 },
 {
 "id": "pRCTZwwvz1o",
@@ -45273,10 +45235,10 @@
 "s": 31
 },
 {
-"id": "VVD-A83AMmE",
-"t": "Shop TV: Pear Tree - SNL",
-"s": 309,
-"p": 1797747746
+"id": "hcp6dUsaJoM",
+"t": "Variety's Actors on Actors - SNL",
+"s": 389,
+"p": 1797747959
 },
 {
 "id": "SiRIcrElgMM",
@@ -45289,10 +45251,10 @@
 "s": 707
 },
 {
-"id": "7JxF235L5iE",
-"t": "Reindeer - SNL",
-"s": 316,
-"p": 1797747746
+"id": "VVD-A83AMmE",
+"t": "Shop TV: Pear Tree - SNL",
+"s": 309,
+"p": 1797747959
 },
 {
 "id": "l5wdNy2qoaA",
@@ -45305,10 +45267,10 @@
 "s": 679
 },
 {
-"id": "PNzVw4tnfeM",
-"t": "Timothée Chalamet Monologue - SNL",
-"s": 319,
-"p": 1797747746
+"id": "7JxF235L5iE",
+"t": "Reindeer - SNL",
+"s": 316,
+"p": 1797747959
 },
 {
 "id": "gyavV_v19Uc",
@@ -45321,10 +45283,10 @@
 "s": 646
 },
 {
-"id": "Ghc3S7crL7M",
-"t": "Lutnick NVIDIA Cold Open - SNL",
-"s": 463,
-"p": 1797744146
+"id": "PNzVw4tnfeM",
+"t": "Timothée Chalamet Monologue - SNL",
+"s": 319,
+"p": 1797744359
 },
 {
 "id": "oLytSvYPslg",
@@ -45337,10 +45299,10 @@
 "s": 693
 },
 {
-"id": "ue067UYddAk",
-"t": "Timothée Chalamet Challenges Mikey Day to a Rap Battle - SNL",
-"s": 58,
-"p": 1797621746
+"id": "Ghc3S7crL7M",
+"t": "Lutnick NVIDIA Cold Open - SNL",
+"s": 463,
+"p": 1797744359
 },
 {
 "id": "oQkjmb3aAls",
@@ -45353,10 +45315,10 @@
 "s": 518
 },
 {
-"id": "glAF60UDVhc",
-"t": "Behind the Sketch: I Won't Be a Bitch to My Mom This Christmas ft. Slayyyter - SNL",
-"s": 140,
-"p": 1797535346
+"id": "ue067UYddAk",
+"t": "Timothée Chalamet Challenges Mikey Day to a Rap Battle - SNL",
+"s": 58,
+"p": 1797639959
 },
 {
 "id": "OKC2Nf5DkP4",
@@ -45369,10 +45331,10 @@
 "s": 1841
 },
 {
-"id": "nAEU4GuAhbw",
-"t": "Timothée Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL",
-"s": 118,
-"p": 1797448946
+"id": "glAF60UDVhc",
+"t": "Behind the Sketch: I Won't Be a Bitch to My Mom This Christmas ft. Slayyyter - SNL",
+"s": 140,
+"p": 1797553559
 },
 {
 "id": "q6wJPxnd49Y",
@@ -45385,10 +45347,10 @@
 "s": 179
 },
 {
-"id": "mOrdP-YIx5o",
-"t": "Weekend Update ft. Kenan Thompson - SNL",
-"s": 578,
-"p": 1797276146
+"id": "nAEU4GuAhbw",
+"t": "Timothée Chalamet Gets a Dune-Inspired Gift from Jeremy Culhane - SNL",
+"s": 118,
+"p": 1797467159
 },
 {
 "id": "nqoc2CCePPA",
@@ -45401,10 +45363,10 @@
 "s": 3391
 },
 {
-"id": "n2v0EvPGHTE",
-"t": "Weekend Update: Anthropic CEO Dario Amodei on Being TIME's Person of the Year - SNL",
-"s": 202,
-"p": 1797189746
+"id": "mOrdP-YIx5o",
+"t": "Weekend Update ft. Kenan Thompson - SNL",
+"s": 578,
+"p": 1797294359
 },
 {
 "id": "Jr0flqVNPK0",
@@ -45417,10 +45379,10 @@
 "s": 61
 },
 {
-"id": "3rvzNEnZ5mc",
-"t": "Art Across the Ages: Medieval Art Class - SNL",
-"s": 396,
-"p": 1797189746
+"id": "n2v0EvPGHTE",
+"t": "Weekend Update: Anthropic CEO Dario Amodei on Being TIME's Person of the Year - SNL",
+"s": 202,
+"p": 1797207959
 },
 {
 "id": "ACc6fbI7akM",
@@ -45433,10 +45395,10 @@
 "s": 159
 },
 {
-"id": "YqGGBdtoGN0",
-"t": "Grandpa - SNL",
-"s": 293,
-"p": 1797189746
+"id": "3rvzNEnZ5mc",
+"t": "Art Across the Ages: Medieval Art Class - SNL",
+"s": 396,
+"p": 1797207959
 },
 {
 "id": "A_PajWngBg4",
@@ -45449,10 +45411,10 @@
 "s": 61
 },
 {
-"id": "h2xncDgrbBY",
-"t": "The Dopest Guys in School - SNL",
-"s": 303,
-"p": 1797189746
+"id": "YqGGBdtoGN0",
+"t": "Grandpa - SNL",
+"s": 293,
+"p": 1797207959
 },
 {
 "id": "oYdPKX25ue0",
@@ -45465,10 +45427,10 @@
 "s": 62
 },
 {
-"id": "6Jcu7MkhDCY",
-"t": "Astro - SNL",
-"s": 327,
-"p": 1797189746
+"id": "h2xncDgrbBY",
+"t": "The Dopest Guys in School - SNL",
+"s": 303,
+"p": 1797207959
 },
 {
 "id": "3S5vHEozoVI",
@@ -45481,10 +45443,10 @@
 "s": 76
 },
 {
-"id": "O64gRNFS014",
-"t": "Spotify Audio Twin - SNL",
-"s": 268,
-"p": 1797189746
+"id": "6Jcu7MkhDCY",
+"t": "Astro - SNL",
+"s": 327,
+"p": 1797207959
 },
 {
 "id": "fwtwvkzeTKU",
@@ -45497,10 +45459,10 @@
 "s": 91
 },
 {
-"id": "AqtK9ie0Tqk",
-"t": "Slayyyter: CRANK (Live) - SNL",
-"s": 205,
-"p": 1797189746
+"id": "O64gRNFS014",
+"t": "Spotify Audio Twin - SNL",
+"s": 268,
+"p": 1797207959
 },
 {
 "id": "r0RO3Q63K5o",
@@ -45513,10 +45475,10 @@
 "s": 685
 },
 {
-"id": "gXPhfMUw0IY",
-"t": "Away in a Manger - SNL",
-"s": 281,
-"p": 1797189746
+"id": "AqtK9ie0Tqk",
+"t": "Slayyyter: CRANK (Live) - SNL",
+"s": 205,
+"p": 1797207959
 },
 {
 "id": "MEjWAnT2j3s",
@@ -45529,10 +45491,10 @@
 "s": 61
 },
 {
-"id": "s6jkfduyaDo",
-"t": "I Won’t Be a Bitch to My Mom This Christmas ft. Slayyyter - SNL",
-"s": 195,
-"p": 1797189746
+"id": "gXPhfMUw0IY",
+"t": "Away in a Manger - SNL",
+"s": 281,
+"p": 1797207959
 },
 {
 "id": "JspfS_xTRMM",
@@ -45545,10 +45507,10 @@
 "s": 1502
 },
 {
-"id": "ttquJJeiW3o",
-"t": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL",
-"s": 233,
-"p": 1797189746
+"id": "s6jkfduyaDo",
+"t": "I Won’t Be a Bitch to My Mom This Christmas ft. Slayyyter - SNL",
+"s": 195,
+"p": 1797207959
 },
 {
 "id": "4Z3I_0eUDsQ",
@@ -45561,10 +45523,10 @@
 "s": 1538
 },
 {
-"id": "DDBj5pQR-lA",
-"t": "Weekend Update: Trump Diverts Public Funds for D.C. Projects, Netanyahu Replaced by Eisenkot - SNL",
-"s": 356,
-"p": 1797189746
+"id": "ttquJJeiW3o",
+"t": "Weekend Update: Guy Who Accidentally Saw The Odyssey in 4D - SNL",
+"s": 233,
+"p": 1797207959
 },
 {
 "id": "5uqfx63e0KU",
@@ -45577,10 +45539,10 @@
 "s": 2210
 },
 {
-"id": "rN68AbNxdOQ",
-"t": "Slayyyter: brand new chanel$ (Live) - SNL",
-"s": 259,
-"p": 1797189746
+"id": "DDBj5pQR-lA",
+"t": "Weekend Update: Trump Diverts Public Funds for D.C. Projects, Netanyahu Replaced by Eisenkot - SNL",
+"s": 356,
+"p": 1797207959
 },
 {
 "id": "oIisw8CCdd8",
@@ -45593,10 +45555,10 @@
 "s": 1431
 },
 {
-"id": "aVx3xgrbCyQ",
-"t": "Sebastian Maniscalco: New Mall Santa - SNL",
-"s": 320,
-"p": 1797189746
+"id": "rN68AbNxdOQ",
+"t": "Slayyyter: brand new chanel$ (Live) - SNL",
+"s": 259,
+"p": 1797207959
 },
 {
 "id": "sMw001gS2Ps",
@@ -45609,10 +45571,10 @@
 "s": 2005
 },
 {
-"id": "LvXhTjHbxu4",
-"t": "You Talkin' to Me? with Bob De Niro - SNL",
-"s": 330,
-"p": 1797189746
+"id": "aVx3xgrbCyQ",
+"t": "Sebastian Maniscalco: New Mall Santa - SNL",
+"s": 320,
+"p": 1797207959
 },
 {
 "id": "Q1BaXoPvoZE",
@@ -45625,10 +45587,10 @@
 "s": 31
 },
 {
-"id": "nvOegwhfLo0",
-"t": "Robert De Niro Monologue - SNL",
-"s": 296,
-"p": 1797189746
+"id": "LvXhTjHbxu4",
+"t": "You Talkin' to Me? with Bob De Niro - SNL",
+"s": 330,
+"p": 1797207959
 },
 {
 "id": "ZLG_RWROi5I",
@@ -45641,10 +45603,10 @@
 "s": 2287
 },
 {
-"id": "14xU-A_TnQo",
-"t": "A Special Gift - SNL",
-"s": 369,
-"p": 1797189746
+"id": "nvOegwhfLo0",
+"t": "Robert De Niro Monologue - SNL",
+"s": 296,
+"p": 1797207959
 },
 {
 "id": "YdS8XFEFxWg",
@@ -45657,10 +45619,10 @@
 "s": 1362
 },
 {
-"id": "SbeNfCd5jM8",
-"t": "White House Holiday Party Cold Open - SNL",
-"s": 363,
-"p": 1797189746
+"id": "14xU-A_TnQo",
+"t": "A Special Gift - SNL",
+"s": 369,
+"p": 1797207959
 },
 {
 "id": "D1ZPrcz0P4M",
@@ -45673,10 +45635,10 @@
 "s": 1131
 },
 {
-"id": "e5Bj-6Hp4Mg",
-"t": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
-"s": 62,
-"p": 1797016946
+"id": "SbeNfCd5jM8",
+"t": "White House Holiday Party Cold Open - SNL",
+"s": 363,
+"p": 1797207959
 },
 {
 "id": "f8ZkieyFydM",
@@ -45689,10 +45651,10 @@
 "s": 151
 },
 {
-"id": "fUXBg90Q3nQ",
-"t": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
-"s": 95,
-"p": 1796844146
+"id": "e5Bj-6Hp4Mg",
+"t": "Ashley Padilla Thinks Robert De Niro and Slayyyter Are Ganging Up on Her - SNL",
+"s": 62,
+"p": 1796948759
 },
 {
 "id": "Ln6wZHDFDtg",
@@ -45705,10 +45667,10 @@
 "s": 912
 },
 {
-"id": "SBDRI_fRjyo",
-"t": "Weekend Update ft. Mikey Day and Marcello Hernández - SNL",
-"s": 704,
-"p": 1796671346
+"id": "fUXBg90Q3nQ",
+"t": "Robert De Niro Reveals Who He Dreams of Working With - SNL",
+"s": 95,
+"p": 1796862359
 },
 {
 "id": "dWMeIeLmptY",
@@ -45721,10 +45683,10 @@
 "s": 1279
 },
 {
-"id": "GdL_aIB8NKk",
-"t": "Market Talk - SNL",
-"s": 260,
-"p": 1796584946
+"id": "SBDRI_fRjyo",
+"t": "Weekend Update ft. Mikey Day and Marcello Hernández - SNL",
+"s": 704,
+"p": 1796689559
 },
 {
 "id": "kVNixOxZgtE",
@@ -45737,10 +45699,10 @@
 "s": 804
 },
 {
-"id": "u3zR0XhTT6w",
-"t": "Don Toliver: E85 (Live) - SNL",
-"s": 181,
-"p": 1796584946
+"id": "GdL_aIB8NKk",
+"t": "Market Talk - SNL",
+"s": 260,
+"p": 1796603159
 },
 {
 "id": "qw1i1GxSIaw",
@@ -45753,10 +45715,10 @@
 "s": 2211
 },
 {
-"id": "3trMIWbTwLM",
-"t": "Don Toliver: Vogue/Are You In Love? (Live) - SNL",
-"s": 240,
-"p": 1796584946
+"id": "u3zR0XhTT6w",
+"t": "Don Toliver: E85 (Live) - SNL",
+"s": 181,
+"p": 1796603159
 },
 {
 "id": "K2R1mav3sz0",
@@ -45769,10 +45731,10 @@
 "s": 70
 },
 {
-"id": "TRJknMX2IQs",
-"t": "Flight Announcement - SNL",
-"s": 295,
-"p": 1796584946
+"id": "3trMIWbTwLM",
+"t": "Don Toliver: Vogue/Are You In Love? (Live) - SNL",
+"s": 240,
+"p": 1796603159
 },
 {
 "id": "qLvxc83GrM4",
@@ -45785,10 +45747,10 @@
 "s": 130
 },
 {
-"id": "aKvSHLM0IYM",
-"t": "Horse Girl's Dream - SNL",
-"s": 304,
-"p": 1796584946
+"id": "TRJknMX2IQs",
+"t": "Flight Announcement - SNL",
+"s": 295,
+"p": 1796603159
 },
 {
 "id": "qj5scSYOD4I",
@@ -45801,10 +45763,10 @@
 "s": 1305
 },
 {
-"id": "DbSUDAKR-l4",
-"t": "Ghost Stories - SNL",
-"s": 317,
-"p": 1796584946
+"id": "aKvSHLM0IYM",
+"t": "Horse Girl's Dream - SNL",
+"s": 304,
+"p": 1796603159
 },
 {
 "id": "qL4LiFpeOZY",
@@ -45817,10 +45779,10 @@
 "s": 212
 },
 {
-"id": "1i9vLXa3cok",
-"t": "Weekend Update: Dress Pants & LEGOs on Competing as Christmas Gifts - SNL",
-"s": 311,
-"p": 1796584946
+"id": "DbSUDAKR-l4",
+"t": "Ghost Stories - SNL",
+"s": 317,
+"p": 1796603159
 },
 {
 "id": "4MYHRYbcq0c",
@@ -45833,10 +45795,10 @@
 "s": 179
 },
 {
-"id": "CztMjqaMt_k",
-"t": "Weekend Update: Trump Celebrates Spain’s Far-Right Election Win, Jensen Huang Attends Senate Hearing",
-"s": 403,
-"p": 1796584946
+"id": "1i9vLXa3cok",
+"t": "Weekend Update: Dress Pants & LEGOs on Competing as Christmas Gifts - SNL",
+"s": 311,
+"p": 1796603159
 },
 {
 "id": "0gNA7EHzmGw",
@@ -45849,10 +45811,10 @@
 "s": 217
 },
 {
-"id": "ebVruzbEZW0",
-"t": "A Touch of Class - SNL",
-"s": 256,
-"p": 1796584946
+"id": "CztMjqaMt_k",
+"t": "Weekend Update: Trump Celebrates Spain’s Far-Right Election Win, Jensen Huang Attends Senate Hearing",
+"s": 403,
+"p": 1796603159
 },
 {
 "id": "NfkPaK05iEk",
@@ -45865,10 +45827,10 @@
 "s": 202
 },
 {
-"id": "zJjKnPNgeXk",
-"t": "Bubbie - SNL",
-"s": 304,
-"p": 1796584946
+"id": "ebVruzbEZW0",
+"t": "A Touch of Class - SNL",
+"s": 256,
+"p": 1796603159
 },
 {
 "id": "aXV59Jd2PyQ",
@@ -45881,10 +45843,10 @@
 "s": 772
 },
 {
-"id": "p9B_w6KetCM",
-"t": "Middle School Concert Rehearsal - SNL",
-"s": 397,
-"p": 1796584946
+"id": "zJjKnPNgeXk",
+"t": "Bubbie - SNL",
+"s": 304,
+"p": 1796603159
 },
 {
 "id": "ZAFFBlliv70",
@@ -45897,10 +45859,10 @@
 "s": 184
 },
 {
-"id": "RgvES5zyiAM",
-"t": "Amazon Holiday Gift Ad - SNL",
-"s": 165,
-"p": 1796584946
+"id": "p9B_w6KetCM",
+"t": "Middle School Concert Rehearsal - SNL",
+"s": 397,
+"p": 1796603159
 },
 {
 "id": "7whqVDLieRs",
@@ -45913,10 +45875,10 @@
 "s": 193
 },
 {
-"id": "lbB779Nto6E",
-"t": "Amanda Seyfried Monologue - SNL",
-"s": 247,
-"p": 1796584946
+"id": "RgvES5zyiAM",
+"t": "Amazon Holiday Gift Ad - SNL",
+"s": 165,
+"p": 1796603159
 },
 {
 "id": "QN488Ao-G20",
@@ -45929,10 +45891,10 @@
 "s": 230
 },
 {
-"id": "D1G7MMopa0Y",
-"t": "Senate Hearing Cold Open - SNL",
-"s": 455,
-"p": 1796584946
+"id": "lbB779Nto6E",
+"t": "Amanda Seyfried Monologue - SNL",
+"s": 247,
+"p": 1796603159
 },
 {
 "id": "V5kzVifGYbk",
@@ -45945,10 +45907,10 @@
 "s": 198
 },
 {
-"id": "YYuHOvpLlRQ",
-"t": "Amanda Seyfried Is Bringing Her Talents to SNL",
-"s": 71,
-"p": 1796584946
+"id": "D1G7MMopa0Y",
+"t": "Senate Hearing Cold Open - SNL",
+"s": 455,
+"p": 1796603159
 },
 {
 "id": "_rpiv3yiYGs",
@@ -45961,10 +45923,10 @@
 "s": 140
 },
 {
-"id": "zHPtLxXQQk0",
-"t": "Andrew Dismukes Tells Amanda Seyfried About His Documentary Experience - SNL",
-"s": 67,
-"p": 1796584946
+"id": "YYuHOvpLlRQ",
+"t": "Amanda Seyfried Is Bringing Her Talents to SNL",
+"s": 71,
+"p": 1796603159
 },
 {
 "id": "8yiKMVG3TNw",
@@ -45977,9 +45939,10 @@
 "s": 146
 },
 {
-"id": "_1zIOETebZ8",
-"t": "Behind the Sketch: Dru Can See Everything",
-"s": 139
+"id": "zHPtLxXQQk0",
+"t": "Andrew Dismukes Tells Amanda Seyfried About His Documentary Experience - SNL",
+"s": 67,
+"p": 1796603159
 },
 {
 "id": "HW_w6k0aOV4",
@@ -45992,9 +45955,9 @@
 "s": 1176
 },
 {
-"id": "5_yHs_TzSr4",
-"t": "Weekend Update ft. Tommy Brennan - SNL",
-"s": 639
+"id": "_1zIOETebZ8",
+"t": "Behind the Sketch: Dru Can See Everything",
+"s": 139
 },
 {
 "id": "iiJmrrXwJAg",
@@ -46007,9 +45970,9 @@
 "s": 186
 },
 {
-"id": "q5L47J-JNik",
-"t": "Bob Dylan & The Pope - SNL",
-"s": 261
+"id": "5_yHs_TzSr4",
+"t": "Weekend Update ft. Tommy Brennan - SNL",
+"s": 639
 },
 {
 "id": "iW1CLKxdLwQ",
@@ -46022,9 +45985,9 @@
 "s": 133
 },
 {
-"id": "Q6CW-vkS-x0",
-"t": "Weekend Update: Mississippi's First Black Senator Hiram Revels Discusses the 2026 Midterms - SNL",
-"s": 210
+"id": "q5L47J-JNik",
+"t": "Bob Dylan & The Pope - SNL",
+"s": 261
 },
 {
 "id": "yRRQNzGv6Ec",
@@ -46037,9 +46000,9 @@
 "s": 115
 },
 {
-"id": "k-4sSm-OFYw",
-"t": "Weekend Update: Svetlana and Kurt on Being a Couple Who Tell Each Other Everything - SNL",
-"s": 334
+"id": "Q6CW-vkS-x0",
+"t": "Weekend Update: Mississippi's First Black Senator Hiram Revels Discusses the 2026 Midterms - SNL",
+"s": 210
 },
 {
 "id": "fwczhLCz7-Y",
@@ -46052,9 +46015,9 @@
 "s": 1456
 },
 {
-"id": "UrEbWMtkkDI",
-"t": "Kathy - Coworker Drinks - SNL",
-"s": 339
+"id": "k-4sSm-OFYw",
+"t": "Weekend Update: Svetlana and Kurt on Being a Couple Who Tell Each Other Everything - SNL",
+"s": 334
 },
 {
 "id": "17R3JjrsiZw",
@@ -46067,9 +46030,9 @@
 "s": 216
 },
 {
-"id": "Lug5Tj1iGiE",
-"t": "Woodstock - SNL",
-"s": 233
+"id": "UrEbWMtkkDI",
+"t": "Kathy - Coworker Drinks - SNL",
+"s": 339
 },
 {
 "id": "CoFjr3pgjCg",
@@ -46082,9 +46045,9 @@
 "s": 130
 },
 {
-"id": "j3ciKOrWPO4",
-"t": "Central Park Horse & Carriage Ride - SNL",
-"s": 537
+"id": "Lug5Tj1iGiE",
+"t": "Woodstock - SNL",
+"s": 233
 },
 {
 "id": "5xFrbWVZHL4",
@@ -46097,9 +46060,9 @@
 "s": 111
 },
 {
-"id": "n6z70aaezd8",
-"t": "Weekend Update: Trump Admin Comments on FAA Outage, Biden Writes Memoir About His Presidency - SNL",
-"s": 434
+"id": "j3ciKOrWPO4",
+"t": "Central Park Horse & Carriage Ride - SNL",
+"s": 537
 },
 {
 "id": "R27ghfDIeLQ",
@@ -46112,9 +46075,9 @@
 "s": 135
 },
 {
-"id": "H7Q_wnltz0w",
-"t": "Weekend Update: Tommy Brennan Performs an Original Thanksgiving Song - SNL",
-"s": 215
+"id": "n6z70aaezd8",
+"t": "Weekend Update: Trump Admin Comments on FAA Outage, Biden Writes Memoir About His Presidency - SNL",
+"s": 434
 },
 {
 "id": "tEv0uUMyVQI",
@@ -46127,9 +46090,9 @@
 "s": 214
 },
 {
-"id": "-X9dxL17t1k",
-"t": "Sister - SNL",
-"s": 179
+"id": "H7Q_wnltz0w",
+"t": "Weekend Update: Tommy Brennan Performs an Original Thanksgiving Song - SNL",
+"s": 215
 },
 {
 "id": "S8nJo3jOM9E",
@@ -46142,9 +46105,9 @@
 "s": 83
 },
 {
-"id": "S3KDPLMYu9I",
-"t": "Gettin' It Done - SNL",
-"s": 257
+"id": "-X9dxL17t1k",
+"t": "Sister - SNL",
+"s": 179
 },
 {
 "id": "gxiMcGWYIc0",
@@ -46157,9 +46120,9 @@
 "s": 982
 },
 {
-"id": "T8j9WpcbKWU",
-"t": "Plane Crash - SNL",
-"s": 330
+"id": "S3KDPLMYu9I",
+"t": "Gettin' It Done - SNL",
+"s": 257
 },
 {
 "id": "McKiGAkzza4",
@@ -46172,9 +46135,9 @@
 "s": 296
 },
 {
-"id": "9tyxwb3LZzM",
-"t": "John Mulaney Stand-Up Monologue - SNL",
-"s": 562
+"id": "T8j9WpcbKWU",
+"t": "Plane Crash - SNL",
+"s": 330
 },
 {
 "id": "aEFMrCGGZRw",
@@ -46187,9 +46150,9 @@
 "s": 180
 },
 {
-"id": "R_8UPhJNrZ4",
-"t": "CIA Meeting Cold Open - SNL",
-"s": 360
+"id": "9tyxwb3LZzM",
+"t": "John Mulaney Stand-Up Monologue - SNL",
+"s": 562
 },
 {
 "id": "VMrUgV35UIo",
@@ -46202,9 +46165,9 @@
 "s": 148
 },
 {
-"id": "grfzEXnbtXA",
-"t": "Ben Marshall Thinks John Mulaney Is Roasting Him - SNL",
-"s": 81
+"id": "R_8UPhJNrZ4",
+"t": "CIA Meeting Cold Open - SNL",
+"s": 360
 },
 {
 "id": "g9v7lZYK9Ak",
@@ -46217,9 +46180,9 @@
 "s": 101
 },
 {
-"id": "1mM5FFlfe6E",
-"t": "Behind the Sketch: Birthday Girl - SNL",
-"s": 108
+"id": "grfzEXnbtXA",
+"t": "Ben Marshall Thinks John Mulaney Is Roasting Him - SNL",
+"s": 81
 },
 {
 "id": "PDTmRgc2zQc",
@@ -46232,9 +46195,9 @@
 "s": 1155
 },
 {
-"id": "1UWLtymkTUs",
-"t": "John Mulaney Just Wants to Promote SNL",
-"s": 105
+"id": "1mM5FFlfe6E",
+"t": "Behind the Sketch: Birthday Girl - SNL",
+"s": 108
 },
 {
 "id": "UNpR_qGBIEY",
@@ -46247,9 +46210,9 @@
 "s": 100
 },
 {
-"id": "9naAIkGI41c",
-"t": "Weekend Update ft. Jeremy Culhane, Andrew Dismukes and Ashley Padilla - SNL",
-"s": 904
+"id": "1UWLtymkTUs",
+"t": "John Mulaney Just Wants to Promote SNL",
+"s": 105
 },
 {
 "id": "E0QPROP3wHc",
@@ -46262,9 +46225,9 @@
 "s": 168
 },
 {
-"id": "Wb8KSed6Zhc",
-"t": "Post-Election Ad - SNL",
-"s": 140
+"id": "9naAIkGI41c",
+"t": "Weekend Update ft. Jeremy Culhane, Andrew Dismukes and Ashley Padilla - SNL",
+"s": 904
 },
 {
 "id": "WD6EoVuGLlI",
@@ -46277,9 +46240,9 @@
 "s": 178
 },
 {
-"id": "YRVKmQEgL48",
-"t": "Golden Age of Hip-Hop - SNL",
-"s": 170
+"id": "Wb8KSed6Zhc",
+"t": "Post-Election Ad - SNL",
+"s": 140
 },
 {
 "id": "_59QcRvs-7U",
@@ -46292,9 +46255,9 @@
 "s": 124
 },
 {
-"id": "-W47zrSTCpY",
-"t": "Wedding Photographers - SNL",
-"s": 236
+"id": "YRVKmQEgL48",
+"t": "Golden Age of Hip-Hop - SNL",
+"s": 170
 },
 {
 "id": "O3Yn95prMas",
@@ -46307,9 +46270,9 @@
 "s": 127
 },
 {
-"id": "b84KRcISOl8",
-"t": "Proposal - SNL",
-"s": 300
+"id": "-W47zrSTCpY",
+"t": "Wedding Photographers - SNL",
+"s": 236
 },
 {
 "id": "DbUa4VbEhjM",
@@ -46322,9 +46285,9 @@
 "s": 93
 },
 {
-"id": "ljMvm20rg-4",
-"t": "Weekend Update: Two People Who Just Hooked Up on the Midterms - SNL",
-"s": 251
+"id": "b84KRcISOl8",
+"t": "Proposal - SNL",
+"s": 300
 },
 {
 "id": "wRWFAnMKsME",
@@ -46337,9 +46300,9 @@
 "s": 1347
 },
 {
-"id": "N5Ws09EYV3s",
-"t": "Weekend Update: Elon Musk on His Tough Week After Midterms - SNL",
-"s": 266
+"id": "ljMvm20rg-4",
+"t": "Weekend Update: Two People Who Just Hooked Up on the Midterms - SNL",
+"s": 251
 },
 {
 "id": "k_fcdIRVmMs",
@@ -46352,9 +46315,9 @@
 "s": 226
 },
 {
-"id": "lw99lLIkcTg",
-"t": "Weekend Update: Bob Dylan Meets with Pope Leo, Martha Stewart Apologizes for Halloween Costume - SNL",
-"s": 150
+"id": "N5Ws09EYV3s",
+"t": "Weekend Update: Elon Musk on His Tough Week After Midterms - SNL",
+"s": 266
 },
 {
 "id": "wjxOiQG3DTA",
@@ -46367,9 +46330,9 @@
 "s": 156
 },
 {
-"id": "NB15mTMlKck",
-"t": "Weekend Update: Democrats Win Control of Congress, Trump Blames Poor Quality GOP Candidates - SNL",
-"s": 265
+"id": "lw99lLIkcTg",
+"t": "Weekend Update: Bob Dylan Meets with Pope Leo, Martha Stewart Apologizes for Halloween Costume - SNL",
+"s": 150
 },
 {
 "id": "B8orrfIBKdw",
@@ -46382,9 +46345,9 @@
 "s": 318
 },
 {
-"id": "8cfZQ5Njnb8",
-"t": "New Health Tracker - SNL",
-"s": 162
+"id": "NB15mTMlKck",
+"t": "Weekend Update: Democrats Win Control of Congress, Trump Blames Poor Quality GOP Candidates - SNL",
+"s": 265
 },
 {
 "id": "XWxs_e7uOtI",
@@ -46397,9 +46360,9 @@
 "s": 141
 },
 {
-"id": "fNWgcwrK4hI",
-"t": "Birthday Girl - SNL",
-"s": 267
+"id": "8cfZQ5Njnb8",
+"t": "New Health Tracker - SNL",
+"s": 162
 },
 {
 "id": "xbRqLTZR0fY",
@@ -46412,9 +46375,9 @@
 "s": 966
 },
 {
-"id": "8YBeaoF_zLE",
-"t": "Bubu Mobile - SNL",
-"s": 291
+"id": "fNWgcwrK4hI",
+"t": "Birthday Girl - SNL",
+"s": 267
 },
 {
 "id": "DMxwU1ZYcRA",
@@ -46427,9 +46390,9 @@
 "s": 318
 },
 {
-"id": "war5ANHUpiA",
-"t": "Dru Can See Everything - SNL",
-"s": 243
+"id": "8YBeaoF_zLE",
+"t": "Bubu Mobile - SNL",
+"s": 291
 },
 {
 "id": "TNb6Tbp3DGU",
@@ -46442,9 +46405,9 @@
 "s": 793
 },
 {
-"id": "KQ7bqXzrD0g",
-"t": "Washington in Focus - SNL",
-"s": 227
+"id": "war5ANHUpiA",
+"t": "Dru Can See Everything - SNL",
+"s": 243
 },
 {
 "id": "Zz-J_xnGSAk",
@@ -46457,9 +46420,9 @@
 "s": 1321
 },
 {
-"id": "A_McuuSsNiI",
-"t": "Druski Monologue - SNL",
-"s": 236
+"id": "KQ7bqXzrD0g",
+"t": "Washington in Focus - SNL",
+"s": 227
 },
 {
 "id": "M8kcjRrroOE",
@@ -46472,9 +46435,9 @@
 "s": 795
 },
 {
-"id": "3Bl6gav2Ofg",
-"t": "Post-Midterm Cold Open - SNL",
-"s": 408
+"id": "A_McuuSsNiI",
+"t": "Druski Monologue - SNL",
+"s": 236
 },
 {
 "id": "56483TG5DZ0",
@@ -46487,9 +46450,9 @@
 "s": 1248
 },
 {
-"id": "BEALU2ChgQw",
-"t": "SNL Host Druski Does an Impression of The Strokes",
-"s": 79
+"id": "3Bl6gav2Ofg",
+"t": "Post-Midterm Cold Open - SNL",
+"s": 408
 },
 {
 "id": "NXew6tJcFGQ",
@@ -46502,9 +46465,9 @@
 "s": 1163
 },
 {
-"id": "qyAvZgmoVCU",
-"t": "Druski Says Hosting SNL Is Even Better Than His Childhood Dream",
-"s": 83
+"id": "BEALU2ChgQw",
+"t": "SNL Host Druski Does an Impression of The Strokes",
+"s": 79
 },
 {
 "id": "OZBaIrMOoBg",
@@ -46517,9 +46480,9 @@
 "s": 158
 },
 {
-"id": "N-9_-VwQZQk",
-"t": "Weekend Update ft. Ben Marshall and Bobby Moynihan - SNL",
-"s": 851
+"id": "qyAvZgmoVCU",
+"t": "Druski Says Hosting SNL Is Even Better Than His Childhood Dream",
+"s": 83
 },
 {
 "id": "8bpDAoH5Nu0",
@@ -46532,9 +46495,9 @@
 "s": 77
 },
 {
-"id": "gupSBX7S9_k",
-"t": "The Inventor's Wife - SNL",
-"s": 318
+"id": "N-9_-VwQZQk",
+"t": "Weekend Update ft. Ben Marshall and Bobby Moynihan - SNL",
+"s": 851
 },
 {
 "id": "GCThLOXqsqc",
@@ -46547,9 +46510,9 @@
 "s": 818
 },
 {
-"id": "AKWh8D8bSR0",
-"t": "Plates - SNL",
-"s": 272
+"id": "gupSBX7S9_k",
+"t": "The Inventor's Wife - SNL",
+"s": 318
 },
 {
 "id": "-eAdqq_3ccw",
@@ -46562,9 +46525,9 @@
 "s": 82
 },
 {
-"id": "Zl2IRCXSYyo",
-"t": "Paw Patrol: Special Victims Unit - SNL",
-"s": 216
+"id": "AKWh8D8bSR0",
+"t": "Plates - SNL",
+"s": 272
 },
 {
 "id": "vj6ilAuswWo",
@@ -46577,9 +46540,9 @@
 "s": 233
 },
 {
-"id": "-FWFoEgSPs8",
-"t": "Weekend Update: Drunk Uncle on the Milwaukee Brewers' World Series Win - SNL",
-"s": 250
+"id": "Zl2IRCXSYyo",
+"t": "Paw Patrol: Special Victims Unit - SNL",
+"s": 216
 },
 {
 "id": "UNZBmBTm8CY",
@@ -46592,9 +46555,9 @@
 "s": 988
 },
 {
-"id": "-2wEs1EQaI4",
-"t": "Weekend Update: Pennywise the Clown on Gen Z Wellness Parties - SNL",
-"s": 171
+"id": "-FWFoEgSPs8",
+"t": "Weekend Update: Drunk Uncle on the Milwaukee Brewers' World Series Win - SNL",
+"s": 250
 },
 {
 "id": "RUfjOTY0Fz8",
@@ -46607,9 +46570,9 @@
 "s": 1132
 },
 {
-"id": "FjOMK0_nZ3o",
-"t": "Weekend Update: Scotland Opens Epstein & Prince Andrew Investigation, NYC Bans Horse-Drawn Carriages",
-"s": 206
+"id": "-2wEs1EQaI4",
+"t": "Weekend Update: Pennywise the Clown on Gen Z Wellness Parties - SNL",
+"s": 171
 },
 {
 "id": "ObpZjJTOP5o",
@@ -46622,9 +46585,9 @@
 "s": 255
 },
 {
-"id": "DkPdyivhrfo",
-"t": "Weekend Update: Trump Obsesses Over Men's Asses & Ramps Up Attacks on Abdul El-Sayed - SNL",
-"s": 255
+"id": "FjOMK0_nZ3o",
+"t": "Weekend Update: Scotland Opens Epstein & Prince Andrew Investigation, NYC Bans Horse-Drawn Carriages",
+"s": 206
 },
 {
 "id": "HBFMysfLlJU",
@@ -46637,9 +46600,9 @@
 "s": 61
 },
 {
-"id": "mqqX9i-q3qs",
-"t": "Telenovela: El Corazón Que No Siente - SNL",
-"s": 339
+"id": "DkPdyivhrfo",
+"t": "Weekend Update: Trump Obsesses Over Men's Asses & Ramps Up Attacks on Abdul El-Sayed - SNL",
+"s": 255
 },
 {
 "id": "UaJM7DRsWyk",
@@ -46652,9 +46615,9 @@
 "s": 850
 },
 {
-"id": "KksrucAkrIw",
-"t": "Uninterested Woman Game Show - SNL",
-"s": 268
+"id": "mqqX9i-q3qs",
+"t": "Telenovela: El Corazón Que No Siente - SNL",
+"s": 339
 },
 {
 "id": "FIGbegFyMxY",
@@ -46667,9 +46630,9 @@
 "s": 1091
 },
 {
-"id": "QFR2QTNf2rA",
-"t": "New Airline Class - SNL",
-"s": 157
+"id": "KksrucAkrIw",
+"t": "Uninterested Woman Game Show - SNL",
+"s": 268
 },
 {
 "id": "HtGd5EimYi0",
@@ -46682,9 +46645,9 @@
 "s": 94
 },
 {
-"id": "v2zdpuLkW1Y",
-"t": "Queen Mary Ghosts - SNL",
-"s": 284
+"id": "QFR2QTNf2rA",
+"t": "New Airline Class - SNL",
+"s": 157
 },
 {
 "id": "hhCo51aH2Dg",
@@ -50846,7 +50809,7 @@
 "id": "5GQH6AWY6ko",
 "t": "Cómo hacer pastel de plátano con 1 huevo :: Pan de plátano en sartén",
 "s": 219,
-"p": 1797790956
+"p": 1797809169
 },
 {
 "id": "c9rQnS1ci0w",
@@ -51327,7 +51290,7 @@
 "id": "ppyQiNvbETo",
 "t": "¡El legendario pan de ajo dulce coreano en Seúl! La gente hace cola 3 horas antes de abrir",
 "s": 785,
-"p": 1797783749
+"p": 1797801959
 },
 {
 "id": "9vy5PNKntog",
@@ -51498,7 +51461,7 @@
 "id": "7J7hgKEK9mY",
 "t": "Puedes hacer gimbap con solo 3 huevos :: Gimbap con forma de flor de huevo",
 "s": 208,
-"p": 1797783756
+"p": 1797801969
 },
 {
 "id": "3F80tPBJJWw",
@@ -54655,7 +54618,7 @@
 "id": "BPhl5VhrrzM",
 "t": "Kiyoshi Kurosawa’s Closet Picks",
 "s": 322,
-"p": 1796584955
+"p": 1796603164
 },
 {
 "id": "iiH6p6MORbY",
@@ -54666,7 +54629,7 @@
 "id": "KbW61Bk5sk4",
 "t": "Amy Poehler’s Closet Picks",
 "s": 492,
-"p": 1795980155
+"p": 1795998364
 },
 {
 "id": "RoldOz5YyAw",
@@ -54677,7 +54640,7 @@
 "id": "HEZN5dmG8L0",
 "t": "Pedro Almodóvar’s Closet Picks",
 "s": 362,
-"p": 1795980155
+"p": 1795998364
 },
 {
 "id": "9L57Hy1yk9g",
@@ -54688,7 +54651,7 @@
 "id": "hw5iQqPIoy0",
 "t": "Sound Designers Re-Watch THE RIGHT STUFF | Mark Berger and Randy Thom | Special Feature (Excerpt)",
 "s": 364,
-"p": 1795980155
+"p": 1795998364
 },
 {
 "id": "cJrHPnILejw",
@@ -54699,7 +54662,7 @@
 "id": "HvI220WUu7M",
 "t": "Caleb Deschanel’s Closet Picks",
 "s": 289,
-"p": 1795980155
+"p": 1795998364
 },
 {
 "id": "_SEQyhir4iE",
