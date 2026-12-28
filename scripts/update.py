@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Lee canales.json y genera data.json, que es lo que reproduce la tele."""
 import json, random, re, sys, time, urllib.parse, urllib.request
+from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -171,7 +172,10 @@ def build(ch):
     src, errors = [], []
     for s in ch["fuentes"]:
         try:
-            src.append(read_source(s))
+            info = read_source(s)
+            # De qué fuente sale cada vídeo, para poder quitarla desde la tele.
+            info["vids"] = [{**v, "f": len(src)} for v in info["vids"]]
+            src.append({**info, "url": s["url"]})
         except Exception as e:
             errors.append(f"{s['url']}: {e}")
     for e in errors:
@@ -179,7 +183,8 @@ def build(ch):
     if not src:
         raise RuntimeError("ninguna fuente ha respondido")
     who = names(src)
-    out = {"num": ch["num"], "name": ch["name"], "hours": ch.get("hours", []), "sourceName": who, "tagline": who}
+    out = {"num": ch["num"], "name": ch["name"], "hours": ch.get("hours", []), "sourceName": who, "tagline": who,
+           "src": [{"u": s["url"], "n": unescape(s["name"])} for s in src]}
     if ch.get("serie"):
         out["serie"] = ch["serie"]
     if ch.get("noche"):
