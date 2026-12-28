@@ -164,7 +164,7 @@ def mix(lists):
     return out
 
 def names(sources):
-    got = [s["name"] for s in sources if s["name"]]
+    got = [unescape(s["name"]) for s in sources if s["name"]]
     return ", ".join(got[:-1]) + " y " + got[-1] if len(got) > 1 else "".join(got)
 
 def build(ch):
