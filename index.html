@@ -1041,17 +1041,39 @@ function setVol(d){vol=Math.max(0,Math.min(100,vol+d));muted=false;paintMute();i
 /* iPads antiguos: sin unidades de contenedor, el tamaño del vídeo se calcula aquí. */
 const OLD=!(window.CSS&&CSS.supports&&CSS.supports("aspect-ratio","1/1")&&CSS.supports("width","1cqw"));
 if(OLD) document.documentElement.classList.add("old");
+/* Reproductor grande: YouTube elige la calidad según el tamaño del reproductor, así que se le da uno de
+   1920 px y se encoge a la vista. Solo si se activa en la prueba de calidad (?calidad). */
+const BIG_W=1920;
+let big=!!store("sintonia_big");
 function fitPicture(){
-  if(!OLD) return;
+  if(!OLD&&!big){ const q=document.querySelector(".pic");q.style.width=q.style.height=q.style.transform=""; return; }
   const t=document.querySelector(".tube"),pic=document.querySelector(".pic");
   if(!window.CSS||!CSS.supports("aspect-ratio","1/1")){
     const tall=matchMedia("(max-aspect-ratio:1/1)").matches&&!$("set").classList.contains("cine");
     t.style.height=tall?Math.round(t.offsetWidth*9/16)+"px":"";
   }
   const r=t.getBoundingClientRect(),w=($("frame").classList.contains("zoom")?Math.max:Math.min)(r.width,r.height*16/9);
-  pic.style.width=w+"px";pic.style.height=w*9/16+"px";
+  const k=big&&w>0&&w<BIG_W?w/BIG_W:1;
+  pic.style.width=w/k+"px";pic.style.height=w/k*9/16+"px";pic.style.transform=k<1?"translate(-50%,-50%) scale("+k+")":"";
 }
 addEventListener("resize",fitPicture);addEventListener("orientationchange",()=>setTimeout(fitPicture,300));fitPicture();
+/* Prueba de calidad: abre la app con ?calidad y dice qué está dando YouTube. */
+if(/[?&]calidad/.test(location.search)){
+  const Q={highres:"más de 4K",hd2160:"4K",hd1440:"1440p",hd1080:"1080p",hd720:"720p",large:"480p",medium:"360p",small:"240p",tiny:"144p"};
+  const box=document.createElement("div"),tx=document.createElement("span"),bt=document.createElement("button");
+  box.className="toast";box.style.bottom="auto";box.style.top="5%";box.append(tx,bt);document.querySelector(".tube").append(box);
+  const paint=()=>{
+    let q="",all=[];try{q=player.getPlaybackQuality();all=player.getAvailableQualityLevels()||[];}catch(e){}
+    tx.textContent=!isOn||!everPlayed?"Prueba de calidad: enciende la tele.":"Calidad: "+(Q[q]||"YouTube no la dice"+(q?" ("+q+")":""))+(all.length?" · Disponibles: "+all.map(x=>Q[x]||x).join(", "):"");
+    bt.textContent=big?"Volver al normal":"Probar calidad alta";
+  };
+  bt.onclick=()=>{
+    const d=ready&&isOn?player.getVideoData():null,t=d?player.getCurrentTime():0;
+    big=!big;store("sintonia_big",big);fitPicture();paint();
+    if(d&&d.video_id) setTimeout(()=>player.loadVideoById({videoId:d.video_id,startSeconds:Math.floor(t)}),300);
+  };
+  setTimeout(()=>{paint();setInterval(paint,2000);},0);
+}
 $("zoomBtn").onclick=()=>{$("frame").classList.toggle("zoom");fitPicture();};
 function setCine(on){
   $("set").classList.toggle("cine",on);
