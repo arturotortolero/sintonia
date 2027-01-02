@@ -264,6 +264,7 @@ html.old .osd .num{font-size:64px}
 html.old .osd .info{font-size:24px}
 html.old .off .now{font-size:22px}
 html.old .chin{grid-column-gap:16px}
+html.old .toast>*+*{margin-left:12px}
 html.old .chlist button{display:block;line-height:50px}
 html.old .chlist b{display:inline-block;vertical-align:middle;line-height:1}
 /* A medias, y el aviso de "no me interesa" */
@@ -585,7 +586,7 @@ function noCaptions(){
 function onState(e){
   if(!isOn) return;
   if(e.data===YT.PlayerState.PAUSED&&!leftForYT&&!paused){ paused=true; paintPause(); }
-  if(e.data===YT.PlayerState.PLAYING){ if(paused){paused=false;paintPause();$("osd").classList.remove("on");} playing=true; failures=0; refreshGuide(); noCaptions(); showPicture(); burstUntil=Math.min(burstUntil,performance.now()+160); const d=player.getVideoData(); if(d&&d.title) flashOsd(d.title); }
+  if(e.data===YT.PlayerState.PLAYING){ if(paused){paused=false;paintPause();$("osd").classList.remove("on");} playing=true; failures=0; if(!everPlayed){everPlayed=true;clearTimeout(startTimer);hideToast();} refreshGuide(); noCaptions(); showPicture(); burstUntil=Math.min(burstUntil,performance.now()+160); const d=player.getVideoData(); if(d&&d.title) flashOsd(d.title); }
   if(e.data===YT.PlayerState.ENDED){ nextUp(); }
 }
 function onError(){
@@ -790,9 +791,22 @@ function powerOn(){
   try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();audio.resume();}catch(e){}
   isOn=true; $("off").hidden=true; $("set").classList.add("on");
   const t=$("tube");t.classList.remove("warm");void t.offsetWidth;t.classList.add("warm");
-  crtFade(); if(ready){ player.setVolume(vol); tune(cur,true); clack(); } else { pendingOn=true; }
+  crtFade(); if(ready){ player.setVolume(vol); tune(cur,true); clack(); } else { pendingOn=true; } watchStart();
+}
+/* Si YouTube no arranca (pasa en aparatos antiguos), lo dice en vez de quedarse con las barras. */
+let startTimer,everPlayed=false;
+function watchStart(){
+  clearTimeout(startTimer); if(everPlayed) return;
+  startTimer=setTimeout(()=>{
+    if(!isOn||everPlayed||paused) return;
+    const st=ready&&player.getPlayerState?player.getPlayerState():null,c=CHANNELS[cur];
+    if(ready&&st!==-1&&st!==null) return;
+    const a=c.kind==="latest"?null:nowOn(c),v=a&&a.list[a.index];
+    toast(ready?"El vídeo no arranca. Toca la pantalla o ábrelo en YouTube.":"YouTube no carga en este dispositivo.",v?[["Abrir en YouTube",()=>{location.href="https://www.youtube.com/watch?v="+v.id+"&t="+a.offset+"s";}]]:[],60000);
+  },15000);
 }
 function powerOff(){
+  clearTimeout(startTimer);
   hideToast();
   $("epCard").hidden=true;
   paused=false; paintPause();
